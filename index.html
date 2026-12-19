@@ -2683,6 +2683,58 @@ body {
 }
 .shop-note b { font-family: var(--disp); font-weight: 400; color: var(--sage-deep); }
 
+/* 오늘의 진열대 · 새벽잡화점 채널 링크 */
+.shelf {
+  margin-top: 14px; padding: 16px 13px 13px; border-radius: 26px; background: var(--d-card); border: 0;
+  box-shadow: 0 14px 30px rgba(150, 115, 85, .10), 0 5px 0 var(--v-lip), inset 0 1.5px 0 rgba(255, 255, 255, .95);
+}
+:root[data-theme="dark"] .shelf { box-shadow: 0 14px 30px rgba(0, 0, 0, .4), 0 5px 0 var(--v-lip); }
+.shelf-head { text-align: center; margin-bottom: 12px; }
+.shelf-kicker {
+  display: inline-block; margin: 0 0 5px; padding: 2px 10px; border-radius: 999px;
+  font-family: var(--disp); font-size: 10.5px; letter-spacing: .02em;
+  background: var(--moon-soft); color: var(--moon-ink);
+}
+.shelf-title { font-family: var(--disp); font-weight: 400; font-size: 19px; letter-spacing: -.2px; color: var(--ink); margin: 0; }
+.shelf-sub { margin: 4px 0 0; font-size: 11px; line-height: 1.5; color: var(--ink-2); }
+.shelf-picks { display: grid; gap: 8px; }
+.shelf-pick {
+  display: flex; align-items: center; gap: 10px; padding: 10px 11px; border-radius: 20px;
+  text-decoration: none; color: inherit; border: 1.5px solid var(--line);
+  background: linear-gradient(140deg, #FFF6E4 0%, #FFFFFF 62%);
+  box-shadow: 0 3px 0 var(--v-lip);
+  transition: transform .35s var(--v-boing), box-shadow .2s;
+}
+:root[data-theme="dark"] .shelf-pick { background: linear-gradient(140deg, #342C4C 0%, #2A2540 100%); border-color: #3D3559; }
+.shelf-pick:active { transform: translateY(3px); box-shadow: 0 0 0 var(--v-lip); }
+@media (hover: hover) { .shelf-pick:hover { transform: translateY(-2px) rotate(-.4deg); } }
+.shelf-pick .sh-ico {
+  flex: none; width: 44px; height: 44px; border-radius: 15px; display: grid; place-items: center;
+  font-size: 22px; line-height: 1; background: var(--tint, var(--v-yellow-soft));
+  box-shadow: inset 0 -3px 0 rgba(160, 130, 110, .12), 0 2px 0 rgba(160, 130, 110, .10);
+}
+.shelf-pick .sh-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.shelf-pick .sh-tag { font-family: var(--disp); font-size: 9.5px; letter-spacing: .01em; color: var(--sage-deep); }
+.shelf-pick .sh-txt b { font-family: var(--disp); font-weight: 400; font-size: 14px; letter-spacing: -.2px; line-height: 1.3; color: var(--ink); }
+.shelf-pick .sh-txt small { font-size: 10.5px; line-height: 1.45; color: var(--ink-2); }
+.shelf-pick .sh-arrow { flex: none; font-size: 20px; line-height: 1; color: var(--lav); }
+.shelf-channels { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-top: 10px; }
+.shelf-ch {
+  display: flex; align-items: center; gap: 7px; min-width: 0; padding: 8px 9px; border-radius: 16px;
+  text-decoration: none; color: inherit; background: var(--paper-3);
+  transition: transform .3s var(--v-boing);
+}
+:root[data-theme="dark"] .shelf-ch { background: rgba(255, 255, 255, .05); }
+.shelf-ch:active { transform: scale(.96); }
+.shelf-ch .sh-cico {
+  flex: none; width: 28px; height: 28px; border-radius: 10px; display: grid; place-items: center;
+  font-size: 14px; line-height: 1; background: var(--d-card); box-shadow: 0 2px 0 rgba(160, 130, 110, .14);
+}
+.shelf-ch .sh-ctxt { min-width: 0; display: flex; flex-direction: column; gap: 1px; line-height: 1.15; }
+.shelf-ch b { font-family: var(--disp); font-weight: 400; font-size: 11.5px; color: var(--ink); white-space: nowrap; }
+.shelf-ch small { font-size: 9.5px; color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.shelf-note { margin: 10px 2px 0; font-size: 9.5px; line-height: 1.55; color: var(--ink-3); text-align: center; }
+
 /* ------------------------------------------------------------ 16. 발 */
 .foot {
   margin-top: 0; padding: 22px 0 calc(30px + env(safe-area-inset-bottom));
@@ -2911,6 +2963,55 @@ body {
         <p>스마트스토어가 문을 열면 이 진열대에서 바로 만나요.</p>
       </div>
     </div>
+
+    <section class="shelf" id="dawnLinks" aria-label="오늘의 진열대 · 새벽잡화점 채널">
+      <div class="shelf-head">
+        <p class="shelf-kicker">🌙 오늘의 진열대</p>
+        <h2 class="shelf-title">새벽잡화점 채널</h2>
+        <p class="shelf-sub">점장이 오늘 진열대에 올린 잡화와 새벽 소식이에요.</p>
+      </div>
+
+      <div class="shelf-picks">
+        <a class="shelf-pick" href="https://dawnselectmaster.tistory.com/3" target="_blank" rel="noopener">
+          <span class="sh-ico" style="--tint:var(--moon-soft)" aria-hidden="true">🕯️</span>
+          <span class="sh-txt">
+            <span class="sh-tag">오늘의 진열대 · 조명 2종</span>
+            <b>밤에 켜 두는 작은 불</b>
+            <small>큐티 병아리 무드등 · 레토 클립형 무선 LED 스탠드</small>
+          </span>
+          <span class="sh-arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="shelf-pick" href="https://dawnselectmaster.tistory.com/4" target="_blank" rel="noopener">
+          <span class="sh-ico" style="--tint:var(--sage-soft)" aria-hidden="true">🧺</span>
+          <span class="sh-txt">
+            <span class="sh-tag">오늘의 진열대 · 자취잡화 3종</span>
+            <b>자취방 생활 잡화 세 가지</b>
+            <small>샤워기 헤드 · 논슬립 옷걸이 · 호텔우드 디퓨저</small>
+          </span>
+          <span class="sh-arrow" aria-hidden="true">›</span>
+        </a>
+      </div>
+
+      <div class="shelf-channels">
+        <a class="shelf-ch" href="https://dawnselectmaster.tistory.com/" target="_blank" rel="noopener">
+          <span class="sh-cico" aria-hidden="true">📝</span>
+          <span class="sh-ctxt"><b>티스토리</b><small>새벽잡화점</small></span>
+        </a>
+        <a class="shelf-ch" href="https://blog.naver.com/dawnselect" target="_blank" rel="noopener">
+          <span class="sh-cico" aria-hidden="true">💚</span>
+          <span class="sh-ctxt"><b>네이버 블로그</b><small>새벽잡화점</small></span>
+        </a>
+        <a class="shelf-ch" href="https://www.instagram.com/dawnselect/" target="_blank" rel="noopener">
+          <span class="sh-cico" aria-hidden="true">📸</span>
+          <span class="sh-ctxt"><b>인스타그램</b><small>@dawnselect</small></span>
+        </a>
+        <a class="shelf-ch" href="https://www.threads.com/@dawnselect" target="_blank" rel="noopener">
+          <span class="sh-cico" aria-hidden="true">🧵</span>
+          <span class="sh-ctxt"><b>스레드</b><small>@dawnselect</small></span>
+        </a>
+      </div>
+      <p class="shelf-note">상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    </section>
 
     <div class="goods" id="goodsList">
       <button class="shop-good" type="button" data-good="달빛 무드등" style="--tint:var(--moon-soft)">
