@@ -348,6 +348,33 @@ img { display: block; max-width: 100%; }
 .sheet-post-note { margin-top: 7px; text-align: center; font-size: 11px; color: var(--ink-3); }
 .sheet-disc { margin-top: 12px; font-size: 10px; line-height: 1.65; color: var(--ink-3); }
 
+/* ------------------------------------------- 크리스마스 시즌 큐레이션 (2026-12-19) */
+.xmas-shelf { border: 1px solid rgba(242, 178, 92, .34); }
+.xmas-shelf .shelf-kicker { letter-spacing: .22em; }
+.xmas-shelf .shelf-title { font-family: var(--serif); font-weight: 800; letter-spacing: .01em; }
+.xmas-tabs { flex-wrap: wrap; }
+.xmas-shelf .p-badge { background: rgba(122, 28, 28, .92); color: #ffe1bd; }
+.xmas-shelf .p-badge i { color: #f3c08a; }
+.x-media { position: relative; }
+.x-link { display: block; text-decoration: none; border-radius: 16px; }
+.x-link .p-thumb { display: block; }
+.x-link:focus-visible { outline: 2px solid var(--amber-deep); outline-offset: 4px; }
+.x-more {
+  position: absolute; right: 8px; bottom: 8px; z-index: 3;
+  width: 30px; height: 30px; padding: 0; border: 0; border-radius: 50%; cursor: pointer;
+  display: grid; place-items: center;
+  background: rgba(255, 255, 255, .95); color: var(--ink);
+  font-size: 15px; font-weight: 500; line-height: 1;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .18);
+  transition: transform .2s ease, background .2s ease;
+}
+.x-more:hover { transform: scale(1.08); background: var(--amber); }
+.x-more:focus-visible { outline: 2px solid var(--amber-deep); outline-offset: 2px; }
+.x-name { text-decoration: none; }
+.x-name:hover { text-decoration: underline; text-underline-offset: 2px; }
+.x-hint { margin-top: 12px; text-align: center; font-size: 10.5px; line-height: 1.6; color: var(--ink-3); }
+.x-hint b { font-weight: 600; color: var(--ink-2); }
+
 /* --------------------------------------------------------------- 반응형 */
 @media (min-width: 620px) {
   .hero { padding-top: 56px; }
@@ -425,6 +452,187 @@ img { display: block; max-width: 100%; }
 </nav>
 
 <main id="main">
+  <section class="shelf xmas-shelf" id="xmasShelf" aria-labelledby="xmasTitle">
+    <div class="shelf-head">
+      <p class="shelf-kicker">CHRISTMAS · 6 DAYS LEFT</p>
+      <h2 class="shelf-title" id="xmasTitle">크리스마스 6일 전,<br>실패 없는 선물·홈파티 10선</h2>
+      <p class="shelf-sub">12. 19 쿠팡 판매량 베스트 기준 · 로켓배송 내일(12/20) 도착 확인<br>사진을 누르면 쿠팡으로 이동해요 · ＋는 자세히 보기</p>
+    </div>
+
+    <div class="tabs xmas-tabs" id="xmasTabs" role="group" aria-label="상황별 필터">
+      <button class="tab" type="button" data-xcat="all" aria-pressed="true">전체 10</button>
+      <button class="tab" type="button" data-xcat="room" aria-pressed="false">자취방</button>
+      <button class="tab" type="button" data-xcat="party" aria-pressed="false">홈파티</button>
+      <button class="tab" type="button" data-xcat="gift" aria-pressed="false">선물</button>
+    </div>
+
+    <div class="grid" id="xmasGrid">
+
+      <article class="p-card" data-x="X1" data-xcats="room party">
+        <div class="x-media">
+          <a class="x-link" href="https://link.coupang.com/a/jBxZEwVrwa" target="_blank" rel="noopener noreferrer" aria-label="01 미니 크리스마스 트리 풀세트 28cm — 쿠팡에서 보기">
+            <span class="p-thumb">
+              <img src="assets/christmas/01.jpg" alt="금색 리본을 단 28cm 미니 크리스마스 트리 풀세트" width="800" height="800" loading="lazy">
+              <span class="p-badge"><i>XMAS</i>01</span>
+            </span>
+          </a>
+          <button class="x-more" type="button" aria-haspopup="dialog" aria-label="01 미니 크리스마스 트리 풀세트 28cm — 상세 보기">＋</button>
+        </div>
+        <div class="p-meta">
+          <a class="p-name x-name" href="https://link.coupang.com/a/jBxZEwVrwa" target="_blank" rel="noopener noreferrer">미니 크리스마스 트리 풀세트 28cm</a>
+          <span class="p-price"><b>7,900원</b><small>쿠팡</small></span>
+        </div>
+      </article>
+
+      <article class="p-card" data-x="X2" data-xcats="party gift">
+        <div class="x-media">
+          <a class="x-link" href="https://link.coupang.com/a/jBx2HXCnpA" target="_blank" rel="noopener noreferrer" aria-label="02 LED 매직벌룬 + 아크릴 트리 세트 — 쿠팡에서 보기">
+            <span class="p-thumb">
+              <img src="assets/christmas/02.jpg" alt="LED가 들어간 골드 벌룬과 Santa is coming 아크릴 트리 세트" width="800" height="800" loading="lazy">
+              <span class="p-badge"><i>XMAS</i>02</span>
+            </span>
+          </a>
+          <button class="x-more" type="button" aria-haspopup="dialog" aria-label="02 LED 매직벌룬 + 아크릴 트리 세트 — 상세 보기">＋</button>
+        </div>
+        <div class="p-meta">
+          <a class="p-name x-name" href="https://link.coupang.com/a/jBx2HXCnpA" target="_blank" rel="noopener noreferrer">LED 매직벌룬 + 아크릴 트리 세트</a>
+          <span class="p-price"><b>33,390원</b><small>쿠팡</small></span>
+        </div>
+      </article>
+
+      <article class="p-card" data-x="X3" data-xcats="room party">
+        <div class="x-media">
+          <a class="x-link" href="https://link.coupang.com/a/jBx8xIIB5x" target="_blank" rel="noopener noreferrer" aria-label="03 엘베린 크리스마스 벽트리 풀세트 — 쿠팡에서 보기">
+            <span class="p-thumb">
+              <img src="assets/christmas/03.jpg" alt="레드 리본과 곰돌이 장식이 달린 크리스마스 벽트리 풀세트" width="800" height="800" loading="lazy">
+              <span class="p-badge"><i>XMAS</i>03</span>
+            </span>
+          </a>
+          <button class="x-more" type="button" aria-haspopup="dialog" aria-label="03 엘베린 크리스마스 벽트리 풀세트 — 상세 보기">＋</button>
+        </div>
+        <div class="p-meta">
+          <a class="p-name x-name" href="https://link.coupang.com/a/jBx8xIIB5x" target="_blank" rel="noopener noreferrer">엘베린 크리스마스 벽트리 풀세트</a>
+          <span class="p-price"><b>24,900원</b><small>쿠팡</small></span>
+        </div>
+      </article>
+
+      <article class="p-card" data-x="X4" data-xcats="room party">
+        <div class="x-media">
+          <a class="x-link" href="https://link.coupang.com/a/jBywdiFICi" target="_blank" rel="noopener noreferrer" aria-label="04 유피해피 RGB LED 줄조명 — 쿠팡에서 보기">
+            <span class="p-thumb">
+              <img src="assets/christmas/04.jpg" alt="모니터 뒤에 붙인 RGB 16색 LED 줄조명" width="800" height="800" loading="lazy">
+              <span class="p-badge"><i>XMAS</i>04</span>
+            </span>
+          </a>
+          <button class="x-more" type="button" aria-haspopup="dialog" aria-label="04 유피해피 RGB LED 줄조명 — 상세 보기">＋</button>
+        </div>
+        <div class="p-meta">
+          <a class="p-name x-name" href="https://link.coupang.com/a/jBywdiFICi" target="_blank" rel="noopener noreferrer">유피해피 RGB LED 줄조명</a>
+          <span class="p-price"><b>9,250원</b><small>쿠팡</small></span>
+        </div>
+      </article>
+
+      <article class="p-card" data-x="X5" data-xcats="party gift">
+        <div class="x-media">
+          <a class="x-link" href="https://link.coupang.com/a/jByybkcsrQ" target="_blank" rel="noopener noreferrer" aria-label="05 포트메리온 크리스마스 트리 머그세트 — 쿠팡에서 보기">
+            <span class="p-thumb">
+              <img src="assets/christmas/05.jpg" alt="크리스마스 트리 그림이 들어간 스포드 머그 기프트 세트" width="800" height="800" loading="lazy">
+              <span class="p-badge"><i>XMAS</i>05</span>
+            </span>
+          </a>
+          <button class="x-more" type="button" aria-haspopup="dialog" aria-label="05 포트메리온 크리스마스 트리 머그세트 — 상세 보기">＋</button>
+        </div>
+        <div class="p-meta">
+          <a class="p-name x-name" href="https://link.coupang.com/a/jByybkcsrQ" target="_blank" rel="noopener noreferrer">포트메리온 크리스마스 트리 머그세트</a>
+          <span class="p-price"><b>16,110원</b><small>쿠팡</small></span>
+        </div>
+      </article>
+
+      <article class="p-card" data-x="X6" data-xcats="party room">
+        <div class="x-media">
+          <a class="x-link" href="https://link.coupang.com/a/jByAvp5v4u" target="_blank" rel="noopener noreferrer" aria-label="06 모던하우스 뚱냥이 산타애옹 접시 4종 — 쿠팡에서 보기">
+            <span class="p-thumb">
+              <img src="assets/christmas/06.jpg" alt="산타 고양이 그림이 들어간 접시 4종 세트" width="800" height="800" loading="lazy">
+              <span class="p-badge"><i>XMAS</i>06</span>
+            </span>
+          </a>
+          <button class="x-more" type="button" aria-haspopup="dialog" aria-label="06 모던하우스 뚱냥이 산타애옹 접시 4종 — 상세 보기">＋</button>
+        </div>
+        <div class="p-meta">
+          <a class="p-name x-name" href="https://link.coupang.com/a/jByAvp5v4u" target="_blank" rel="noopener noreferrer">모던하우스 뚱냥이 산타애옹 접시 4종</a>
+          <span class="p-price"><b>16,180원</b><small>쿠팡</small></span>
+        </div>
+      </article>
+
+      <article class="p-card" data-x="X7" data-xcats="party gift">
+        <div class="x-media">
+          <a class="x-link" href="https://link.coupang.com/a/jByCkfrXSm" target="_blank" rel="noopener noreferrer" aria-label="07 빌레로이앤보흐 보스톤 고블렛 2p+기프트박스 — 쿠팡에서 보기">
+            <span class="p-thumb">
+              <img src="assets/christmas/07.jpg" alt="빌레로이앤보흐 보스톤 고블렛 2개와 기프트박스·쇼핑백" width="800" height="800" loading="lazy">
+              <span class="p-badge"><i>XMAS</i>07</span>
+            </span>
+          </a>
+          <button class="x-more" type="button" aria-haspopup="dialog" aria-label="07 빌레로이앤보흐 보스톤 고블렛 2p+기프트박스 — 상세 보기">＋</button>
+        </div>
+        <div class="p-meta">
+          <a class="p-name x-name" href="https://link.coupang.com/a/jByCkfrXSm" target="_blank" rel="noopener noreferrer">빌레로이앤보흐 보스톤 고블렛 2p+기프트박스</a>
+          <span class="p-price"><b>32,500원</b><small>쿠팡</small></span>
+        </div>
+      </article>
+
+      <article class="p-card" data-x="X8" data-xcats="room party gift">
+        <div class="x-media">
+          <a class="x-link" href="https://link.coupang.com/a/jByN5iamFU" target="_blank" rel="noopener noreferrer" aria-label="08 코코도르 윈터자스민 캔들 95g x4 — 쿠팡에서 보기">
+            <span class="p-thumb">
+              <img src="assets/christmas/08.jpg" alt="윈터자스민 향 코코도르 캔들 95g 4개" width="800" height="800" loading="lazy">
+              <span class="p-badge"><i>XMAS</i>08</span>
+            </span>
+          </a>
+          <button class="x-more" type="button" aria-haspopup="dialog" aria-label="08 코코도르 윈터자스민 캔들 95g x4 — 상세 보기">＋</button>
+        </div>
+        <div class="p-meta">
+          <a class="p-name x-name" href="https://link.coupang.com/a/jByN5iamFU" target="_blank" rel="noopener noreferrer">코코도르 윈터자스민 캔들 95g x4</a>
+          <span class="p-price"><b>16,910원</b><small>쿠팡</small></span>
+        </div>
+      </article>
+
+      <article class="p-card" data-x="X9" data-xcats="gift room">
+        <div class="x-media">
+          <a class="x-link" href="https://link.coupang.com/a/jByQmtHxwO" target="_blank" rel="noopener noreferrer" aria-label="09 크리스마스 나노블럭 12종세트 — 쿠팡에서 보기">
+            <span class="p-thumb">
+              <img src="assets/christmas/09.jpg" alt="산타·루돌프·트리·기차 크리스마스 나노블럭 12종 세트" width="800" height="800" loading="lazy">
+              <span class="p-badge"><i>XMAS</i>09</span>
+            </span>
+          </a>
+          <button class="x-more" type="button" aria-haspopup="dialog" aria-label="09 크리스마스 나노블럭 12종세트 — 상세 보기">＋</button>
+        </div>
+        <div class="p-meta">
+          <a class="p-name x-name" href="https://link.coupang.com/a/jByQmtHxwO" target="_blank" rel="noopener noreferrer">크리스마스 나노블럭 12종세트</a>
+          <span class="p-price"><b>15,700원</b><small>쿠팡</small></span>
+        </div>
+      </article>
+
+      <article class="p-card" data-x="X10" data-xcats="room gift">
+        <div class="x-media">
+          <a class="x-link" href="https://link.coupang.com/a/jBySXgZ7Zs" target="_blank" rel="noopener noreferrer" aria-label="10 코멧 홈 포근 플리스 똑딱이 담요 — 쿠팡에서 보기">
+            <span class="p-thumb">
+              <img src="assets/christmas/10.jpg" alt="똑딱이로 여며 입는 플리스 담요" width="800" height="800" loading="lazy">
+              <span class="p-badge"><i>XMAS</i>10</span>
+            </span>
+          </a>
+          <button class="x-more" type="button" aria-haspopup="dialog" aria-label="10 코멧 홈 포근 플리스 똑딱이 담요 — 상세 보기">＋</button>
+        </div>
+        <div class="p-meta">
+          <a class="p-name x-name" href="https://link.coupang.com/a/jBySXgZ7Zs" target="_blank" rel="noopener noreferrer">코멧 홈 포근 플리스 똑딱이 담요</a>
+          <span class="p-price"><b>6,590원</b><small>쿠팡</small></span>
+        </div>
+      </article>
+
+    </div>
+    <p class="x-hint"><b>사진 클릭 → 쿠팡 파트너스 링크</b> · ＋ 버튼 → 한줄 핵심·주의점 보기</p>
+    <p class="disc">가격·배송·재고는 2026-12-19 오후 확인 기준이며 수시로 바뀝니다. · 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+  </section>
+
   <section class="shelf" aria-labelledby="shelfTitle">
     <div class="shelf-head">
       <p class="shelf-kicker">DAWN SHELF</p>
@@ -593,7 +801,7 @@ img { display: block; max-width: 100%; }
           <p id="sheetOneText"></p>
         </div>
         <div class="sheet-review">
-          <div class="rv-head"><b>실제 체감 리뷰</b><em id="sheetRating">평점 · 리뷰</em></div>
+          <div class="rv-head"><b id="sheetRvTitle">실제 체감 리뷰</b><em id="sheetRating">평점 · 리뷰</em></div>
           <div class="rv-item good"><span class="rv-tag">좋은 점</span><p id="sheetGood"></p></div>
           <div class="rv-item warn"><span class="rv-tag">아쉬운 점</span><p id="sheetWarn"></p></div>
         </div>
@@ -692,6 +900,231 @@ img { display: block; max-width: 100%; }
     }
   };
 
+  /* ── 크리스마스 베스트 10종 (2026-12-19) ── */
+  var XMAS_PRODUCTS = {
+    X1: {
+      rank: "01",
+      badge: "XMAS",
+      cat: "트리 · 자취방",
+      name: "미니 크리스마스 트리 풀세트 28cm",
+      price: "7,900원",
+      unit: "쿠팡 · 12/19 기준",
+      img: "assets/christmas/01.jpg",
+      alt: "금색 리본을 단 28cm 미니 크리스마스 트리 풀세트",
+      fit: "cover",
+      pos: "50% 50%",
+      line: "책상 한쪽이나 창가에 올려두는 28cm 미니 트리. 엿새 남은 마음을 챙기는 제일 싼 방법.",
+      one: "트리·장식·전구가 한 세트. 28cm라 원룸 책상 위에도 들어가요.",
+      rating: "로켓배송 · 내일(12/20) 도착 확인",
+      good: "세트 하나로 트리 꾸미기가 끝나요. 소소한 집들이·선물에도 부담 없어요.",
+      warn: "28cm 미니 사이즈예요. 거실용 큰 트리 대신 책상·창가용으로 보세요. 세트 구성은 상품 페이지에서 확인하세요.",
+      href: "https://link.coupang.com/a/jBxZEwVrwa",
+      goLabel: "쿠팡에서 보기",
+      rvTitle: "사기 전 체크",
+      post: "",
+      postNote: ""
+    },
+    X2: {
+      rank: "02",
+      badge: "XMAS",
+      cat: "트리 · 홈파티",
+      name: "LED 매직벌룬 + 아크릴 트리 세트",
+      price: "33,390원",
+      unit: "쿠팡 · 12/19 기준",
+      img: "assets/christmas/02.jpg",
+      alt: "LED가 들어간 골드 벌룬과 Santa is coming 아크릴 트리 세트",
+      fit: "cover",
+      pos: "50% 50%",
+      line: "LED가 들어간 골드 벌룬과 Santa is coming 아크릴 트리. 사진이 잘 나오는 홈파티 포토존.",
+      one: "켜 두면 홈파티 배경이 바로 완성되는 벌룬 트리 세트.",
+      rating: "로켓배송 · 내일(12/20) 도착 확인",
+      good: "세워 두는 포토존 트리예요. 완제품 포장박스 구성이라 선물로도 나가요.",
+      warn: "옵션별 가격 차이가 커요(7,010원부터). 이 가격은 8산타이즈커밍 + 4골드 기준이니 결제 전 옵션을 확인하세요.",
+      href: "https://link.coupang.com/a/jBx2HXCnpA",
+      goLabel: "쿠팡에서 보기",
+      rvTitle: "사기 전 체크",
+      post: "",
+      postNote: ""
+    },
+    X3: {
+      rank: "03",
+      badge: "XMAS",
+      cat: "트리 · 자취방",
+      name: "엘베린 크리스마스 벽트리 풀세트",
+      price: "24,900원",
+      unit: "쿠팡 · 12/19 기준",
+      img: "assets/christmas/03.jpg",
+      alt: "레드 리본과 곰돌이 장식이 달린 크리스마스 벽트리 풀세트",
+      fit: "cover",
+      pos: "50% 50%",
+      line: "트리 놓을 자리가 없는 방의 해법. 벽면 하나에 크리스마스가 통째로 붙어요.",
+      one: "벽에 붙이는 대형 벽트리 풀세트. 레드리본 베어 장식까지 한 번에.",
+      rating: "로켓배송 · 내일(12/20) 도착 확인",
+      good: "바닥 자리를 차지하지 않아요. 트리 자리 때문에 고민하던 원룸에 맞아요.",
+      warn: "벽에 붙이는 방식이라 벽지와 붙이는 도구를 먼저 확인하세요. 벽면 여유 폭도 재 보고 고르세요.",
+      href: "https://link.coupang.com/a/jBx8xIIB5x",
+      goLabel: "쿠팡에서 보기",
+      rvTitle: "사기 전 체크",
+      post: "",
+      postNote: ""
+    },
+    X4: {
+      rank: "04",
+      badge: "XMAS",
+      cat: "조명 · 자취방",
+      name: "유피해피 RGB LED 줄조명",
+      price: "9,250원",
+      unit: "쿠팡 · 12/19 기준",
+      img: "assets/christmas/04.jpg",
+      alt: "모니터 뒤에 붙인 RGB 16색 LED 줄조명",
+      fit: "cover",
+      pos: "50% 50%",
+      line: "붙이는 LED 줄조명 하나로 책상 뒤가 단숨에 연말 분위기로 바뀝니다.",
+      one: "16색으로 바뀌는 붙이는 줄조명. 모니터 뒤·책상·벽트리 테두리에.",
+      rating: "로켓배송 · 내일(12/20) 도착 확인",
+      good: "9천 원대에 방 분위기를 제일 크게 바꾸는 아이템이에요.",
+      warn: "1개 구성이에요. 원하는 길이와 전원 방식은 상품 페이지에서 확인하세요.",
+      href: "https://link.coupang.com/a/jBywdiFICi",
+      goLabel: "쿠팡에서 보기",
+      rvTitle: "사기 전 체크",
+      post: "",
+      postNote: ""
+    },
+    X5: {
+      rank: "05",
+      badge: "XMAS",
+      cat: "홈파티 · 선물",
+      name: "포트메리온 크리스마스 트리 머그세트",
+      price: "16,110원",
+      unit: "쿠팡 · 12/19 기준",
+      img: "assets/christmas/05.jpg",
+      alt: "크리스마스 트리 그림이 들어간 스포드 머그 기프트 세트",
+      fit: "cover",
+      pos: "50% 50%",
+      line: "트리 그림이 들어간 스포드 머그 세트. 커피 한 잔에도 연말이 따라옵니다.",
+      one: "1만 원대 크리스마스 머그 기프트 세트. 연말 집들이·교환 선물용.",
+      rating: "로켓배송 · 내일(12/20) 도착 확인",
+      good: "세트라 선물 전달이 간단해요. 식탁 위에 두면 그 자체로 크리스마스예요.",
+      warn: "혼합색상 1세트 기준이에요. 세라믹 제품이라 받은 뒤 파손 여부를 먼저 확인하세요.",
+      href: "https://link.coupang.com/a/jByybkcsrQ",
+      goLabel: "쿠팡에서 보기",
+      rvTitle: "사기 전 체크",
+      post: "",
+      postNote: ""
+    },
+    X6: {
+      rank: "06",
+      badge: "XMAS",
+      cat: "홈파티 · 자취방",
+      name: "모던하우스 뚱냥이 산타애옹 접시 4종",
+      price: "16,180원",
+      unit: "쿠팡 · 12/19 기준",
+      img: "assets/christmas/06.jpg",
+      alt: "산타 고양이 그림이 들어간 접시 4종 세트",
+      fit: "cover",
+      pos: "50% 50%",
+      line: "산타 모자 쓴 고양이 그림 접시 네 장. 홈파티 상차림을 이 접시들로 바꿔 보세요.",
+      one: "접시 4종 세트. 놓기만 해도 테이블 위가 크리스마스가 돼요.",
+      rating: "로켓배송 · 내일(12/20) 도착 확인",
+      good: "접시마다 그림이 달라 상차림에 리듬이 생겨요. 산타 고양이 그림이 귀엽습니다.",
+      warn: "접시 4종, 화이트 기준이에요. 전자레인지·식기세척기 사용 여부는 상품 페이지에서 확인하세요.",
+      href: "https://link.coupang.com/a/jByAvp5v4u",
+      goLabel: "쿠팡에서 보기",
+      rvTitle: "사기 전 체크",
+      post: "",
+      postNote: ""
+    },
+    X7: {
+      rank: "07",
+      badge: "XMAS",
+      cat: "홈파티 · 선물",
+      name: "빌레로이앤보흐 보스톤 고블렛 2p+기프트박스",
+      price: "32,500원",
+      unit: "쿠팡 · 12/19 기준",
+      img: "assets/christmas/07.jpg",
+      alt: "빌레로이앤보흐 보스톤 고블렛 2개와 기프트박스·쇼핑백",
+      fit: "cover",
+      pos: "50% 50%",
+      line: "연말 홈파티 와인잔이자, 포장까지 끝난 선물 세트. 고블렛 두 개가 기프트박스에 들어 있어요.",
+      one: "빌레로이앤보흐 고블렛 2개 + 기프트박스 + 쇼핑백.",
+      rating: "로켓배송 · 내일(12/20) 도착 확인",
+      good: "쇼핑백까지 있어 그대로 선물로 나가요. 홈파티 테이블 격이 올라갑니다.",
+      warn: "크리스탈 소재라 식기세척기 사용 여부를 확인하세요. 손님이 많다면 두 잔으로는 부족할 수 있어요.",
+      href: "https://link.coupang.com/a/jByCkfrXSm",
+      goLabel: "쿠팡에서 보기",
+      rvTitle: "사기 전 체크",
+      post: "",
+      postNote: ""
+    },
+    X8: {
+      rank: "08",
+      badge: "XMAS",
+      cat: "캔들 · 자취방",
+      name: "코코도르 윈터자스민 캔들 95g x4",
+      price: "16,910원",
+      unit: "쿠팡 · 12/19 기준",
+      img: "assets/christmas/08.jpg",
+      alt: "윈터자스민 향 코코도르 캔들 95g 4개",
+      fit: "cover",
+      pos: "50% 50%",
+      line: "겨울 한정 윈터자스민 향. 침실이든 홈파티든 불을 붙이면 공기가 겨울이 됩니다.",
+      one: "코코도르 스몰자 캔들 95g 네 개. 겨울 한정 향.",
+      rating: "로켓배송 · 내일(12/20) 도착 확인",
+      good: "네 개라 방·욕실·현관에 나눠 두기 좋아요. 겨울 향 이름이라 시즌 선물로도.",
+      warn: "95g 작은 사이즈예요. 향은 개인차가 크니 처음엔 가까이에서 확인하세요.",
+      href: "https://link.coupang.com/a/jByN5iamFU",
+      goLabel: "쿠팡에서 보기",
+      rvTitle: "사기 전 체크",
+      post: "",
+      postNote: ""
+    },
+    X9: {
+      rank: "09",
+      badge: "XMAS",
+      cat: "선물 · 자취방",
+      name: "크리스마스 나노블럭 12종세트",
+      price: "15,700원",
+      unit: "쿠팡 · 12/19 기준",
+      img: "assets/christmas/09.jpg",
+      alt: "산타·루돌프·트리·기차 크리스마스 나노블럭 12종 세트",
+      fit: "cover",
+      pos: "50% 50%",
+      line: "산타·루돌프·트리·기차, 열두 개를 하나씩 조립해 책상 위에 세워요.",
+      one: "크리스마스 나노블럭 12종 세트. 조립해서 진열하는 데스크 소품.",
+      rating: "로켓배송 · 내일(12/20) 도착 확인",
+      good: "만들면서 기다리는 시간도 선물이 돼요. 책상·트리 밑에 진열하면 그대로 장식.",
+      warn: "작은 부품이 들어 있어요. 어린이에게 줄 거면 연령과 조립 난이도를 확인하세요.",
+      href: "https://link.coupang.com/a/jByQmtHxwO",
+      goLabel: "쿠팡에서 보기",
+      rvTitle: "사기 전 체크",
+      post: "",
+      postNote: ""
+    },
+    X10: {
+      rank: "10",
+      badge: "XMAS",
+      cat: "담요 · 자취방",
+      name: "코멧 홈 포근 플리스 똑딱이 담요",
+      price: "6,590원",
+      unit: "쿠팡 · 12/19 기준",
+      img: "assets/christmas/10.jpg",
+      alt: "똑딱이로 여며 입는 플리스 담요",
+      fit: "cover",
+      pos: "50% 50%",
+      line: "똑딱이로 여며 입는 극세사 플리스 담요. 겨울 자취방과 사무실 의자에 걸쳐 두기 좋아요.",
+      one: "6,590원 플리스 똑딱이 담요. 겨울 내내 쓰는 저가 스테디셀러.",
+      rating: "로켓배송 · 내일(12/20) 도착 확인",
+      good: "똑딱이로 여며 입을 수 있어 담요 겸 가운처럼 써요. 선물로도 실용적이에요.",
+      warn: "색상·사이즈 옵션은 상품 페이지에서 확인하세요. 목을 여미는 형태라 조임은 직접 조절해 보세요.",
+      href: "https://link.coupang.com/a/jBySXgZ7Zs",
+      goLabel: "쿠팡에서 보기",
+      rvTitle: "사기 전 체크",
+      post: "",
+      postNote: ""
+    }
+  };
+  Object.keys(XMAS_PRODUCTS).forEach(function (k) { PRODUCTS[k] = XMAS_PRODUCTS[k]; });
+
   /* ── 카테고리 필터 ── */
   var tabs = $('#catTabs');
   var cards = $$('#productGrid .p-card');
@@ -713,6 +1146,28 @@ img { display: block; max-width: 100%; }
     });
   }
 
+  /* ── 크리스마스 상황별 필터 ── */
+  var xtabs = $('#xmasTabs');
+  var xcards = $$('#xmasGrid .p-card');
+  function setXFilter(key) {
+    if (['all', 'room', 'party', 'gift'].indexOf(key) < 0) key = 'all';
+    if (!xtabs) return;
+    $$('.tab', xtabs).forEach(function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-xcat') === key ? 'true' : 'false');
+    });
+    xcards.forEach(function (c) {
+      var cats = (c.getAttribute('data-xcats') || '').split(' ');
+      c.hidden = !(key === 'all' || cats.indexOf(key) > -1);
+    });
+    xtabs.setAttribute('data-active', key);
+  }
+  if (xtabs) {
+    xtabs.addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('.tab') : null;
+      if (b) setXFilter(b.getAttribute('data-xcat'));
+    });
+  }
+
   /* ── 상세 모달 (바텀시트) ── */
   var backdrop = $('#sheetBackdrop');
   var sheet = $('#sheet');
@@ -723,7 +1178,7 @@ img { display: block; max-width: 100%; }
   function fill(key) {
     var p = PRODUCTS[key];
     if (!p) return;
-    $('#sheetBadge').innerHTML = '<i>TOP</i>' + p.rank;
+    $('#sheetBadge').innerHTML = '<i>' + (p.badge || 'TOP') + '</i>' + p.rank;
     $('#sheetCat').textContent = p.cat;
     $('#sheetTitle').textContent = p.name;
     $('#sheetPrice').textContent = p.price;
@@ -739,8 +1194,16 @@ img { display: block; max-width: 100%; }
     media.classList.toggle('contain', p.fit === 'contain');
     media.style.setProperty('--pos', p.pos);
     $('#sheetGo').href = p.href;
-    $('#sheetPost').href = p.post;
-    $('#sheetPostNote').textContent = p.postNote;
+    $('#sheetGo').innerHTML = (p.goLabel || '진열대에서 자세히 보기') + ' <span aria-hidden="true">→</span>';
+    $('#sheetRvTitle').textContent = p.rvTitle || '실제 체감 리뷰';
+    if (p.post) {
+      $('#sheetPost').style.display = '';
+      $('#sheetPost').href = p.post;
+      $('#sheetPostNote').textContent = p.postNote || '';
+    } else {
+      $('#sheetPost').style.display = 'none';
+      $('#sheetPostNote').textContent = '';
+    }
   }
 
   function focusables() {
@@ -775,6 +1238,12 @@ img { display: block; max-width: 100%; }
     if (btn) {
       var card = btn.closest('.p-card');
       openSheet(card ? card.getAttribute('data-p') : '', btn);
+      return;
+    }
+    var more = e.target.closest ? e.target.closest('.x-more') : null;
+    if (more) {
+      var xcard = more.closest('.p-card');
+      openSheet(xcard ? xcard.getAttribute('data-x') : '', more);
       return;
     }
   });
