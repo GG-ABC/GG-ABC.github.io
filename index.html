@@ -1,20 +1,21 @@
 <!doctype html>
 <!--
-  새벽잡화점 · dawnselect.com — 새 콘셉트 준비 중 클린 페이지 (2026-12-20)
-  · 갈래: 전체 · 무드등 · 단스탠드 · 인센스 · 수면 소품
-  · 기존 상품 전부 내림. 새 10종 링크가 준비되는 대로 100% 교체 진열.
-  · Google AdSense(ca-pub-2109565681802973) · Search Console 확인 메타 · PWA 링크 유지
+  새벽잡화점 · dawnselect.com — 3C 미니멀 퓨어 갤러리 (2026-12-20)
+  · 화사한 화이트/페이퍼 갤러리 (다크 배경 사진 없음)
+  · 갈래 탭: 전체 · 무드등 · 단스탠드 · 인센스 · 향 · 수면 소품 (10종)
+  · Google AdSense(ca-pub-2109565681802973) · Search Console 확인 메타 · PWA·서비스워커 유지
 -->
 <html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>새벽잡화점 · 밤과 새벽, 방의 분위기와 잠자리를 고르는 작은 셀렉트샵</title>
-<meta name="description" content="새벽잡화점(DAWN SELECT) — 밤과 새벽, 방의 분위기와 잠자리를 고르는 작은 셀렉트샵. 무드등·단스탠드·인센스·수면 소품을 새로 고르고 있습니다.">
-<meta name="theme-color" content="#1c1714">
+<meta name="color-scheme" content="light">
+<title>새벽잡화점 | DAWN SELECT — 빛과 무드를 고르는 작은 셀렉트샵</title>
+<meta name="description" content="새벽잡화점(DAWN SELECT) — 빛과 무드를 고르는 작은 셀렉트샵. 무드등·단스탠드·인센스·수면 소품 열 가지를 화사한 화이트 갤러리로 담았습니다.">
+<meta name="theme-color" content="#FFFFFF">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta property="og:title" content="새벽잡화점 · 밤과 새벽, 방의 분위기와 잠자리를 고르는 작은 셀렉트샵">
-<meta property="og:description" content="새벽잡화점(DAWN SELECT) — 밤과 새벽, 방의 분위기와 잠자리를 고르는 작은 셀렉트샵. 무드등·단스탠드·인센스·수면 소품을 새로 고르고 있습니다.">
+<meta property="og:title" content="새벽잡화점 | DAWN SELECT — 빛과 무드를 고르는 작은 셀렉트샵">
+<meta property="og:description" content="새벽잡화점(DAWN SELECT) — 빛과 무드를 고르는 작은 셀렉트샵. 무드등·단스탠드·인센스·수면 소품 열 가지를 화사한 화이트 갤러리로 담았습니다.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="새벽잡화점">
 <meta name="twitter:card" content="summary_large_image">
@@ -28,7 +29,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="application-name" content="새벽잡화점">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="새벽잡화점">
 <meta name="mobile-web-app-capable" content="yes">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -40,231 +41,276 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231c1714'/%3E%3Cpath d='M41 16a17 17 0 1 0 7 27 19 19 0 0 1-7-27z' fill='%23f2b25c'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Nanum+Myeongjo:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Sans+KR:wght@200;300;400;500&family=Nanum+Myeongjo:wght@400&display=swap">
 <style>
-:root {
-  --night: #1c1714;
-  --night-deep: #16110e;
-  --paper: #ffffff;
-  --paper-soft: #f7f3ec;
-  --line: #ece4d8;
-  --ink: #1c1713;
-  --ink-2: #5d5348;
-  --ink-3: #8a7e6f;
-  --cream: #f4ede2;
-  --amber: #f2b25c;
-  --amber-deep: #a8641c;
-  --sans: 'IBM Plex Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
-  --serif: 'Nanum Myeongjo', 'AppleMyungjo', Batang, serif;
+:root{
+  --white:#FFFFFF; --paper:#F9F8F6; --ink:#1E1C1A; --ink-2:#4C4842; --muted:#76716A; --dim:#A39E96;
+  --taupe:#8B8172; --taupe-2:#6A6256;
+  --line:rgba(30,28,26,.15); --line-2:rgba(30,28,26,.07);
+  --serif:'Cormorant Garamond','Nanum Myeongjo',serif; --sans:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;
 }
-*, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; background: var(--night-deep); }
-body {
-  margin: 0; min-height: 100vh; color: var(--cream);
-  font-family: var(--sans); font-size: 15px; line-height: 1.6;
-  -webkit-font-smoothing: antialiased; word-break: keep-all; overflow-wrap: break-word;
-  background: transparent;
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.7;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,figure{margin:0}ul{padding:0;list-style:none}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+#collection,.col,.col h2{scroll-margin-top:52px}
+
+/* full-bleed white band for header + hero */
+.top-band{background:var(--white)}
+
+/* header on white */
+.hdr{border-bottom:1px solid var(--line)}
+.hdr-in{max-width:1240px;margin:0 auto;padding:17px 22px;display:flex;align-items:center;gap:16px}
+.hdr .mark{font-family:var(--sans);font-weight:400;font-size:12px;letter-spacing:.34em;color:var(--ink);white-space:nowrap}
+.hdr .mark i{font-style:normal;color:var(--taupe)}
+.hdr .sub{display:none;font-size:9.5px;letter-spacing:.3em;color:var(--dim)}
+.hdr .meta{margin-left:auto;font-size:8.5px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase;white-space:nowrap}
+
+/* hero on white */
+.hero{padding-top:44px;padding-bottom:40px}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:28px}
+.hero-copy{padding-top:10px}
+.hero .eyebrow{font-size:10px;letter-spacing:.3em;color:var(--taupe);text-transform:uppercase}
+.hero h1{margin-top:18px;font-family:var(--sans);font-weight:200;font-size:clamp(38px,7.4vw,76px);line-height:1.16;letter-spacing:-.02em;color:var(--ink)}
+.hero h1 em{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.14em;letter-spacing:-.005em;color:var(--taupe-2)}
+.hero .rule{margin:24px 0 0;width:48px;height:1px;background:var(--ink)}
+.hero p.lede{margin-top:18px;max-width:420px;font-size:13px;line-height:1.95;color:var(--muted)}
+.hero .cta{margin-top:28px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.hero .cta a.main{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 26px;background:var(--ink);color:#fff;font-size:11.5px;font-weight:400;letter-spacing:.16em;text-transform:uppercase;transition:background .2s ease}
+.hero .cta a.main:hover{background:var(--taupe-2)}
+.hero .cta a.thin{font-size:11px;letter-spacing:.14em;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:3px}
+.hero-art{position:relative}
+.hero-art .main-img{position:relative;padding:12px;border:1px solid var(--line);background:var(--white);box-shadow:0 28px 60px rgba(30,28,26,.06)}
+.hero-art .main-img img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.hero-art .main-img figcaption{margin-top:12px;padding-top:11px;border-top:1px solid var(--line-2);font-size:9.5px;letter-spacing:.22em;color:var(--dim);text-transform:uppercase;display:flex;justify-content:space-between;gap:10px}
+.hero-art .float{display:none}
+@media(min-width:700px){
+  .hero{padding-top:60px;padding-bottom:48px}
+  .hero-grid{grid-template-columns:5.2fr 6.8fr;gap:48px;align-items:center}
+  .hero-art{margin-left:8px}
+  .hero-art .float{display:block;position:absolute;left:-46px;bottom:-28px;width:160px;padding:8px;border:1px solid var(--line);background:var(--white);box-shadow:0 22px 44px rgba(30,28,26,.10)}
+  .hero-art .float img{width:100%;aspect-ratio:1/1;object-fit:cover}
 }
-body::before {
-  content: ''; position: fixed; inset: -24px; z-index: -2;
-  background: url('assets/dawn-alley.jpg') center 40% / cover no-repeat;
-  filter: blur(2px) brightness(1.55) saturate(1); opacity: .9; transform: scale(1.03); pointer-events: none;
+
+/* filter bar */
+.bar{position:sticky;top:0;z-index:30;background:rgba(249,248,246,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1240px;margin:0 auto;padding:0 22px;display:flex;gap:28px;overflow-x:auto;scrollbar-width:none}
+.bar-in::-webkit-scrollbar{display:none}
+.bar button{flex:none;border:0;background:none;cursor:pointer;padding:16px 0 14px;font-size:11px;letter-spacing:.16em;color:var(--dim);text-transform:uppercase;border-bottom:1px solid transparent}
+.bar button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+.bar button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+
+/* gallery collection */
+.col{padding-top:38px}
+.col[hidden]{display:none}
+.col-head{display:flex;align-items:baseline;gap:16px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.col-head .no{font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(30px,4.4vw,42px);line-height:.8;color:var(--taupe);letter-spacing:-.02em}
+.col-head h2{font-family:var(--sans);font-size:clamp(19px,2.8vw,25px);font-weight:300;letter-spacing:.02em;color:var(--ink)}
+.col-head .en{margin-left:auto;font-size:9.5px;letter-spacing:.3em;color:var(--dim);text-transform:uppercase}
+.items{display:grid;grid-template-columns:1fr;gap:34px;padding:26px 0 10px}
+.it{display:flex;flex-direction:column;min-width:0}
+.it[hidden]{display:none}
+.it .frame{padding:10px;border:1px solid var(--line);background:var(--white);overflow:hidden}
+.it .frame img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.it:hover .frame img{transform:scale(1.035)}
+.it .cat{display:flex;justify-content:space-between;gap:8px;margin-top:13px;font-size:9.5px;letter-spacing:.24em;color:var(--taupe);text-transform:uppercase}
+.it .cat span{color:var(--dim)}
+.it h3{margin-top:8px;font-family:var(--sans);font-size:16.5px;font-weight:400;line-height:1.5;letter-spacing:-.005em;color:var(--ink)}
+.it .mood{margin-top:5px;font-size:12px;line-height:1.65;color:var(--taupe-2);font-weight:300}
+.it .spec{margin-top:4px;font-size:10.5px;line-height:1.6;color:var(--dim)}
+.it .row{margin-top:11px;padding-top:11px;border-top:1px solid var(--line-2);display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.it .price{font-family:var(--serif);font-weight:400;font-size:22px;letter-spacing:.01em;color:var(--ink);line-height:1}
+.it .price small{font-family:var(--sans);font-size:10px;color:var(--dim);margin-left:5px;letter-spacing:.02em}
+.it .go{font-size:10px;letter-spacing:.12em;color:var(--dim);text-transform:uppercase;border-bottom:1px solid var(--line-2);padding-bottom:2px;cursor:default}
+.qband{margin:58px 0 0;padding:48px 16px;text-align:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--white)}
+.qband p{font-family:var(--sans);font-weight:200;font-size:clamp(20px,3.2vw,30px);line-height:1.6;color:var(--ink);letter-spacing:-.01em}
+.qband small{display:block;margin-top:14px;font-size:9.5px;letter-spacing:.32em;color:var(--taupe);text-transform:uppercase}
+.disc{margin:26px 0 0;font-size:10px;line-height:1.75;color:var(--dim)}
+
+/* light footer (3C paper gallery tone) */
+.foot{margin-top:48px;padding:34px 0 calc(38px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--white)}
+.foot .wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+.foot-top{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:14px 18px}
+.foot .fb{font-family:var(--sans);font-weight:400;font-size:12px;letter-spacing:.34em;color:var(--ink)}
+.foot-desc{margin-top:6px;font-size:11.5px;line-height:1.8;color:var(--dim)}
+.foot-links{display:flex;flex-wrap:wrap;gap:16px;padding-top:2px}
+.foot-links a{font-size:11px;letter-spacing:.04em;color:var(--muted);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
+.foot-links a:hover{color:var(--ink)}
+.foot-section{margin-top:24px;padding-top:18px;border-top:1px solid var(--line-2)}
+.foot-title{font-size:10px;font-weight:400;letter-spacing:.18em;color:var(--taupe)}
+.foot-channels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.fch{display:flex;align-items:center;gap:10px;min-width:0;padding:10px 11px;border:1px solid var(--line);background:var(--paper);transition:background .2s ease,border-color .2s ease}
+.fch:hover{background:var(--white);border-color:var(--ink)}
+.fch-ico{flex:none;width:28px;height:28px;border-radius:8px;display:grid;place-items:center;color:#fff;font-family:var(--sans);font-size:11.5px;font-weight:500;letter-spacing:-.02em}
+.fch-ico.tistory{background:#ff5b47}
+.fch-ico.insta{background:linear-gradient(135deg,#f9a13f 0%,#e1306c 55%,#8134af 100%)}
+.fch-ico.threads{background:#16110f;font-size:13px}
+.fch-ico.naver{background:#03c75a}
+.fch-t{min-width:0;font-size:12px;font-weight:400;line-height:1.4;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fch-t em{display:block;font-style:normal;font-size:10px;font-weight:300;color:var(--dim);overflow:hidden;text-overflow:ellipsis}
+.foot-info{margin-top:20px;padding-top:16px;border-top:1px solid var(--line-2)}
+.foot-info p{font-size:10.5px;line-height:1.9;color:var(--muted);letter-spacing:.01em}
+.foot-info b{font-weight:400;color:var(--ink)}
+.foot-info a{color:var(--ink-2);text-decoration:underline;text-underline-offset:2px;text-decoration-color:var(--line)}
+.foot-copy{margin-top:12px;font-size:9.5px;letter-spacing:.08em;color:var(--dim)}
+.fch:focus-visible,.foot-links a:focus-visible,.foot-info a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+
+@media(min-width:560px){
+  .hdr .sub{display:inline}
+  .hdr .meta{font-size:9.5px;letter-spacing:.2em}
 }
-body::after {
-  content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none;
-  background:
-    radial-gradient(70% 42% at 50% 24%, rgba(246, 186, 104, .20) 0%, rgba(246, 186, 104, 0) 66%),
-    linear-gradient(180deg, rgba(24, 19, 15, .46) 0%, rgba(27, 22, 18, .64) 40%, rgba(22, 17, 14, .92) 100%);
+@media(min-width:620px){
+  .foot-channels{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
-h1, h2, h3, h4, p, ul, ol { margin: 0; }
-ul { padding: 0; list-style: none; }
-a { color: inherit; }
-button { font: inherit; color: inherit; }
-.skip { position: absolute; left: -9999px; top: 0; z-index: 99; background: #fff; color: #1c1713; padding: 10px 16px; border-radius: 0 0 10px 0; font-weight: 600; }
-.skip:focus { left: 0; }
-
-/* ── 마스트헤드 ── */
-.masthead { padding: 52px 20px 24px; text-align: center; }
-.masthead-wordmark { font-size: 10.5px; font-weight: 600; letter-spacing: .38em; text-indent: .38em; color: #c7b69d; }
-.masthead-title { margin-top: 12px; padding-left: .14em; font-family: var(--serif); font-weight: 800; font-size: 38px; line-height: 1.12; letter-spacing: .14em; color: #f8f1e4; text-shadow: 0 2px 26px rgba(0, 0, 0, .42); }
-.masthead-intro { margin-top: 12px; font-size: 13px; font-weight: 400; letter-spacing: .02em; color: #d8c9b4; }
-
-/* ── 갈래 탭 (스티키) ── */
-.gnav { position: sticky; top: 0; z-index: 50; background: rgba(20, 16, 13, .62); -webkit-backdrop-filter: blur(16px) saturate(1.1); backdrop-filter: blur(16px) saturate(1.1); border-top: 1px solid rgba(244, 237, 226, .09); border-bottom: 1px solid rgba(244, 237, 226, .10); }
-.gnav-inner { max-width: 1080px; margin: 0 auto; padding: 0 10px; display: flex; justify-content: center; gap: 2px; overflow-x: auto; scrollbar-width: none; }
-.gnav-inner::-webkit-scrollbar { display: none; }
-.gnav-btn { position: relative; flex: none; border: 0; background: none; cursor: pointer; padding: 15px 14px 13px; border-bottom: 2px solid transparent; font-family: var(--sans); font-size: 13.5px; font-weight: 500; letter-spacing: .02em; color: rgba(244, 237, 226, .58); white-space: nowrap; transition: color .18s ease, border-color .18s ease; }
-.gnav-btn:hover { color: #f4ede2; }
-.gnav-btn[aria-pressed="true"] { color: #fff; font-weight: 600; border-bottom-color: var(--amber); }
-.gnav-btn:focus-visible { outline: 2px solid var(--amber); outline-offset: -3px; }
-
-/* ── 진열대 (페이퍼 컨테이너) ── */
-.shelf { position: relative; max-width: 1080px; width: calc(100% - 28px); margin: 18px auto 0; padding: 34px 16px 22px; background: var(--paper); color: var(--ink); border-radius: 28px; box-shadow: 0 26px 64px rgba(0, 0, 0, .46); }
-.shelf-head { text-align: center; padding: 0 8px; }
-.shelf-kicker { font-size: 10px; font-weight: 700; letter-spacing: .24em; color: var(--amber-deep); }
-.shelf-title { margin-top: 10px; font-family: var(--serif); font-weight: 800; font-size: 23px; line-height: 1.34; color: var(--ink); }
-.shelf-sub { margin-top: 10px; font-size: 12.5px; color: var(--ink-3); line-height: 1.7; }
-
-/* 갈래 카드 4장 */
-.cat-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 22px; }
-.cat-card {
-  position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 4px;
-  width: 100%; text-align: left; cursor: pointer; appearance: none;
-  padding: 16px 16px 14px; border-radius: 18px; border: 1px solid #ece4d8; background: var(--paper-soft);
-  transition: border-color .18s ease, background .18s ease, box-shadow .18s ease, transform .12s ease;
+@media(min-width:640px){
+  .items{grid-template-columns:repeat(2,minmax(0,1fr));gap:38px 30px}
+  .it:nth-child(even){transform:translateY(18px)}
+  .col + .col{margin-top:26px}
 }
-.cat-card:hover { border-color: #d9c9b2; background: #fbf8f3; }
-.cat-card:active { transform: scale(.99); }
-.cat-card[aria-pressed="true"] { background: #fff; border-color: var(--amber-deep); box-shadow: 0 10px 26px rgba(168, 100, 28, .12); }
-.cat-card:focus-visible { outline: 2px solid var(--amber-deep); outline-offset: 2px; }
-.cat-top { display: flex; align-items: center; gap: 8px; }
-.cat-no { font-family: var(--serif); font-weight: 800; font-size: 12px; letter-spacing: .06em; color: var(--amber-deep); }
-.cat-en { font-size: 9.5px; font-weight: 700; letter-spacing: .16em; color: var(--ink-3); }
-.cat-status { margin-left: auto; font-size: 10px; font-weight: 600; letter-spacing: .04em; color: var(--amber-deep); background: rgba(242, 178, 92, .14); padding: 3px 9px; border-radius: 999px; }
-.cat-name { font-family: var(--serif); font-weight: 800; font-size: 20px; letter-spacing: .01em; color: var(--ink); }
-.cat-line { font-size: 12.5px; color: var(--ink-2); line-height: 1.6; }
-.cat-soon { margin-top: 4px; font-size: 11px; color: var(--ink-3); line-height: 1.5; }
-.cat-soon b { font-weight: 600; color: #9a8a76; margin-right: 5px; }
-
-.shelf-note { margin: 18px 4px 0; padding: 12px 14px; border-radius: 14px; background: #f7f1e7; font-size: 12px; line-height: 1.65; color: var(--ink-2); }
-.shelf-note b { color: var(--amber-deep); }
-
-/* 세 가지 약속 */
-.promise { margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--line); }
-.promise-title { text-align: center; font-size: 10px; font-weight: 700; letter-spacing: .22em; color: var(--amber-deep); }
-.promise-list { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 14px; }
-.promise-item { padding: 14px 15px; border-radius: 16px; background: #fff; border: 1px solid var(--line); }
-.promise-item b { display: block; font-family: var(--serif); font-size: 15px; font-weight: 800; color: var(--ink); }
-.promise-item span { display: block; margin-top: 4px; font-size: 12px; line-height: 1.65; color: var(--ink-2); }
-.disc { margin: 18px 4px 0; font-size: 10.5px; line-height: 1.7; color: var(--ink-3); }
-
-/* ── 푸터 ── */
-.foot { margin-top: 34px; padding: 34px 0 calc(36px + env(safe-area-inset-bottom)); border-top: 1px solid rgba(244, 237, 226, .12); background: rgba(15, 12, 10, .58); }
-.foot .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
-.foot-top { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 14px 18px; }
-.foot-kicker { font-size: 10px; font-weight: 600; letter-spacing: .3em; color: #b9a88e; }
-.foot-brand { margin-top: 5px; font-family: var(--serif); font-weight: 800; font-size: 21px; letter-spacing: .16em; color: #f5eee2; }
-.foot-desc { margin-top: 6px; font-size: 11.5px; line-height: 1.7; color: #a99b89; }
-.foot-links { display: flex; flex-wrap: wrap; gap: 14px; padding-top: 4px; }
-.foot-links a { font-size: 11px; color: #dccfbc; text-decoration: underline; text-underline-offset: 3px; }
-.foot-section { margin-top: 22px; padding-top: 18px; border-top: 1px solid rgba(244, 237, 226, .10); }
-.foot-title { font-size: 10px; font-weight: 700; letter-spacing: .18em; color: var(--amber); }
-.foot-channels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 11px; }
-.fch { display: flex; align-items: center; gap: 10px; min-width: 0; padding: 10px 11px; border-radius: 14px; background: rgba(255, 255, 255, .055); border: 1px solid rgba(244, 237, 226, .14); text-decoration: none; transition: background .2s ease, border-color .2s ease; }
-.fch:hover { background: rgba(255, 255, 255, .10); border-color: rgba(244, 237, 226, .26); }
-.fch:focus-visible, .foot-links a:focus-visible, .foot-info a:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
-.fch-ico { flex: none; width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center; color: #fff; font-family: var(--sans); font-size: 12px; font-weight: 700; letter-spacing: -.02em; }
-.fch-ico.tistory { background: #ff5b47; }
-.fch-ico.insta { background: linear-gradient(135deg, #f9a13f 0%, #e1306c 55%, #8134af 100%); }
-.fch-ico.threads { background: #14110f; font-size: 14px; }
-.fch-ico.naver { background: #03c75a; }
-.fch-t { min-width: 0; font-size: 12px; font-weight: 600; line-height: 1.35; color: #f1e9dc; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.fch-t em { display: block; font-style: normal; font-size: 10px; font-weight: 400; color: #a99b89; overflow: hidden; text-overflow: ellipsis; }
-.foot-info { margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(244, 237, 226, .10); }
-.foot-info p { font-size: 10.5px; line-height: 1.9; color: #8d7f6d; letter-spacing: .01em; }
-.foot-info b { font-weight: 600; color: #c9baa5; }
-.foot-info a { color: #c9baa5; }
-.foot-copy { margin-top: 12px; font-size: 9.5px; letter-spacing: .08em; color: #716455; }
-
-@media (min-width: 620px) {
-  .masthead { padding: 64px 24px 30px; }
-  .masthead-title { font-size: 46px; }
-  .masthead-intro { font-size: 14px; }
-  .gnav-btn { font-size: 14px; padding: 16px 20px 14px; }
-  .shelf { width: calc(100% - 40px); margin-top: 24px; padding: 44px 34px 28px; border-radius: 32px; }
-  .shelf-title { font-size: 28px; }
-  .shelf-sub { font-size: 13px; }
-  .cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 26px; }
-  .cat-card { padding: 20px 20px 18px; }
-  .cat-name { font-size: 22px; }
-  .cat-line { font-size: 13px; }
-  .promise-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-  .foot-channels { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .foot-brand { font-size: 23px; }
+@media(min-width:1024px){
+  .col{padding-top:50px}
+  .col-head{gap:20px}
 }
-@media (min-width: 1020px) {
-  .cat-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
-  .cat-card { padding: 20px 18px 18px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after { transition: none !important; animation: none !important; }
-}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">본문으로 건너뛰기</a>
-
-<header class="masthead">
-  <p class="masthead-wordmark">DAWN SELECT</p>
-  <h1 class="masthead-title">새벽잡화점</h1>
-  <p class="masthead-intro">밤과 새벽, 방의 분위기와 잠자리를 고르는 작은 셀렉트샵.</p>
-</header>
-
-<nav class="gnav" id="gnav" aria-label="진열대 갈래">
-  <div class="gnav-inner">
-    <button class="gnav-btn" type="button" data-cat="all" aria-pressed="true">전체</button>
-    <button class="gnav-btn" type="button" data-cat="mood" aria-pressed="false">무드등</button><button class="gnav-btn" type="button" data-cat="stand" aria-pressed="false">단스탠드</button><button class="gnav-btn" type="button" data-cat="incense" aria-pressed="false">인센스 · 향</button><button class="gnav-btn" type="button" data-cat="sleep" aria-pressed="false">수면 소품</button>
+<div class="top-band">
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="mark" href="#">DAWN SELECT</a>
+    <span class="sub">새벽잡화점</span>
+    <span class="meta">Collection 01 · 2026 — 준비 중</span>
   </div>
-</nav>
-
-<main id="main">
-  <section class="shelf" id="shelf" aria-labelledby="shelfTitle">
-    <div class="shelf-head">
-      <p class="shelf-kicker">DAWN SELECT · NEW SHELF</p>
-      <h2 class="shelf-title" id="shelfTitle">진열대를 새로 고치고 있습니다</h2>
-      <p class="shelf-sub">천장등을 끄고 나서의 방을 생각했습니다.<br>무드등 · 단스탠드 · 인센스 · 수면 소품, 네 갈래만 남기고 천천히 다시 채웁니다.</p>
+</header>
+<div class="wrap hero">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Gallery — 화사하게 고르는 열 가지</p>
+      <h1>빛과 무드를<br><em>고르다.</em></h1>
+      <div class="rule"></div>
+      <p class="lede">하얀 방에도, 어두운 방에도 잘 어울리는 조명과 소품. 무드등 · 단스탠드 · 인센스 · 수면 소품 열 가지를 사진이 가장 화사하게 보이도록 담았습니다.</p>
+      <div class="cta"><a class="main" href="#collection">컬렉션 보기</a><a class="thin" href="#col-mood">무드등부터 보기</a></div>
     </div>
-
-    <div class="cat-grid" id="catGrid" role="group" aria-label="갈래 고르기">
-      <button class="cat-card" type="button" data-cat="mood" aria-pressed="false">
-        <span class="cat-top"><span class="cat-no">01</span><span class="cat-en">MOOD LIGHT</span><span class="cat-status">준비 중</span></span>
-        <span class="cat-name">무드등</span>
-        <span class="cat-line">늦은 밤, 천장등 대신 켜 두는 작은 빛.</span>
-        <span class="cat-soon"><b>곧 입고</b>버섯 무드등 · 수면 무드등 · 타이머 조명</span>
-      </button>
-      <button class="cat-card" type="button" data-cat="stand" aria-pressed="false">
-        <span class="cat-top"><span class="cat-no">02</span><span class="cat-en">TABLE LAMP</span><span class="cat-status">준비 중</span></span>
-        <span class="cat-name">단스탠드</span>
-        <span class="cat-line">협탁과 책상 위, 그 자리를 채우는 갓 하나.</span>
-        <span class="cat-soon"><b>곧 입고</b>패브릭 갓 스탠드 · 무선 테이블 램프 · 머쉬룸 스탠드</span>
-      </button>
-      <button class="cat-card" type="button" data-cat="incense" aria-pressed="false">
-        <span class="cat-top"><span class="cat-no">03</span><span class="cat-en">INCENSE & SCENT</span><span class="cat-status">준비 중</span></span>
-        <span class="cat-name">인센스 · 향</span>
-        <span class="cat-line">잠들기 전, 방의 공기를 바꾸는 한 줄기 향.</span>
-        <span class="cat-soon"><b>곧 입고</b>인센스 스틱 · 필로우 미스트 · 홀더</span>
-      </button>
-      <button class="cat-card" type="button" data-cat="sleep" aria-pressed="false">
-        <span class="cat-top"><span class="cat-no">04</span><span class="cat-en">SLEEP GOODS</span><span class="cat-status">준비 중</span></span>
-        <span class="cat-name">수면 소품</span>
-        <span class="cat-line">자는 동안의 눈과 목을 편하게 해 주는 것들.</span>
-        <span class="cat-soon"><b>곧 입고</b>실크 수면안대 · 경추베개 · 수면 양털 소품</span>
-      </button>
+    <div class="hero-art">
+      <figure class="main-img"><img src="assets/products/06_stand_luaz_mushroom.jpg" alt="루아즈 LED 탁상 미니 머쉬룸 단스탠드"><figcaption><span>No. 06 — 미니 머쉬룸 단스탠드</span><span>DAWN SELECT</span></figcaption></figure>
+      <figure class="float" aria-hidden="true"><img src="assets/products/02_mood_toast.jpg" alt=""></figure>
     </div>
-
-    <p class="shelf-note" id="shelfNote" aria-live="polite"><b>준비 중</b> — 상품을 고르고 링크를 확인하는 대로, 위 갈래 탭 순서대로 차례로 이 자리에 올라옵니다.</p>
-
-    <div class="promise">
-      <p class="promise-title">새 진열대에 담을 세 가지</p>
-      <div class="promise-list">
-        <div class="promise-item"><b>밤의 빛</b><span>천장등을 끈 뒤에도 방이 캄캄하지 않도록, 작고 은은한 조명 한 점.</span></div>
-        <div class="promise-item"><b>잠들기 전 향</b><span>연기를 한 줄 피우거나 베개에 한 번 뿌리는 정도의 가벼운 향.</span></div>
-        <div class="promise-item"><b>잠자는 동안</b><span>눈을 가려 주고 목을 받쳐 주는, 자는 시간에 닿아 있는 물건들.</span></div>
-      </div>
-    </div>
-
-    <p class="disc">이 페이지의 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격·재고는 수시로 바뀝니다.</p>
-  </section>
+  </div>
+</div>
+</div>
+<nav class="bar" aria-label="갈래 필터"><div class="bar-in"><button type="button" class="ftab" data-filter data-cat="all" aria-pressed="true">전체</button><button type="button" class="ftab" data-filter data-cat="mood" aria-pressed="false">무드등</button><button type="button" class="ftab" data-filter data-cat="stand" aria-pressed="false">단스탠드</button><button type="button" class="ftab" data-filter data-cat="incense" aria-pressed="false">인센스 · 향</button><button type="button" class="ftab" data-filter data-cat="sleep" aria-pressed="false">수면 소품</button></div></nav>
+<main class="wrap" id="collection">
+<section class="col" data-group="mood" aria-labelledby="col-mood">
+  <div class="col-head"><span class="no">01</span><h2 id="col-mood">무드등</h2><span class="en">MOOD LIGHT</span></div>
+  <div class="items">
+<article class="it" data-cat="mood" data-id="mood_sleep">
+  <div class="frame"><img src="assets/products/01_mood_sleep.jpg" alt="홈플래닛 LED 수면 무드등" loading="lazy"></div>
+  <p class="cat"><span>01 — 무드등</span><span>리뷰 1,691</span></p>
+  <h3>홈플래닛 LED 수면 무드등</h3>
+  <p class="mood">뒤집어 타이머 거는 작은 수면등</p>
+  <p class="spec">8cm 미니 · 2단 밝기 · 10/20/30/60분 타이머</p>
+  <div class="row"><span class="price">₩ 15,200<small>원</small></span><a class="go" href="#soon" aria-disabled="true">링크 준비 중</a></div>
+</article>
+<article class="it" data-cat="mood" data-id="mood_toast">
+  <div class="frame"><img src="assets/products/02_mood_toast.jpg" alt="홈플래닛 토스트 LED 무드등" loading="lazy"></div>
+  <p class="cat"><span>02 — 무드등</span><span>리뷰 1,590</span></p>
+  <h3>홈플래닛 토스트 LED 무드등</h3>
+  <p class="mood">식탁 위 토스트 같은 노란 불빛</p>
+  <p class="spec">크림 옐로우 · 토스트 모양</p>
+  <div class="row"><span class="price">₩ 6,980<small>원</small></span><a class="go" href="#soon" aria-disabled="true">링크 준비 중</a></div>
+</article>
+<article class="it" data-cat="mood" data-id="mood_borme">
+  <div class="frame"><img src="assets/products/03_mood_borme.jpg" alt="보르메 무선 무드등 버섯 베이지" loading="lazy"></div>
+  <p class="cat"><span>03 — 무드등</span><span>리뷰 56</span></p>
+  <h3>보르메 무선 무드등 버섯 베이지</h3>
+  <p class="mood">베이지 버섯 갓에서 새는 은은한 빛</p>
+  <p class="spec">충전식 무선 · 버섯 베이지</p>
+  <div class="row"><span class="price">₩ 19,800<small>원</small></span><a class="go" href="#soon" aria-disabled="true">링크 준비 중</a></div>
+</article>
+  </div>
+</section>
+<section class="col" data-group="stand" aria-labelledby="col-stand">
+  <div class="col-head"><span class="no">02</span><h2 id="col-stand">단스탠드</h2><span class="en">TABLE LAMP</span></div>
+  <div class="items">
+<article class="it" data-cat="stand" data-id="stand_reto">
+  <div class="frame"><img src="assets/products/04_stand_reto.jpg" alt="레토 무선 갓 LED 스탠드 무드등" loading="lazy"></div>
+  <p class="cat"><span>04 — 단스탠드</span><span>리뷰 3,344</span></p>
+  <h3>레토 무선 갓 LED 스탠드 무드등</h3>
+  <p class="mood">천장등 대신 협탁 위에 두는 갓 스탠드</p>
+  <p class="spec">USB 충전 · 리모컨·타이머 · LML-LS27R</p>
+  <div class="row"><span class="price">₩ 9,270<small>원</small></span><a class="go" href="#soon" aria-disabled="true">링크 준비 중</a></div>
+</article>
+<article class="it" data-cat="stand" data-id="stand_luaz_fabric">
+  <div class="frame"><img src="assets/products/05_stand_luaz_fabric.jpg" alt="루아즈 패브릭 수유등 단스탠드" loading="lazy"></div>
+  <p class="cat"><span>05 — 단스탠드</span><span>리뷰 2,970</span></p>
+  <h3>루아즈 패브릭 수유등 단스탠드</h3>
+  <p class="mood">패브릭 갓 아래 은은한 취침등</p>
+  <p class="spec">패브릭 갓 · KGP-003</p>
+  <div class="row"><span class="price">₩ 6,000<small>원</small></span><a class="go" href="#soon" aria-disabled="true">링크 준비 중</a></div>
+</article>
+<article class="it" data-cat="stand" data-id="stand_luaz_mushroom">
+  <div class="frame"><img src="assets/products/06_stand_luaz_mushroom.jpg" alt="루아즈 LED 탁상 미니 머쉬룸 단스탠드" loading="lazy"></div>
+  <p class="cat"><span>06 — 단스탠드</span><span>리뷰 98</span></p>
+  <h3>루아즈 LED 탁상 미니 머쉬룸 단스탠드</h3>
+  <p class="mood">탁상 위 작은 핑크 버섯 스탠드</p>
+  <p class="spec">핑크 · 미니 머쉬룸</p>
+  <div class="row"><span class="price">₩ 7,000<small>원</small></span><a class="go" href="#soon" aria-disabled="true">링크 준비 중</a></div>
+</article>
+  </div>
+</section>
+<section class="col" data-group="incense" aria-labelledby="col-incense">
+  <div class="col-head"><span class="no">03</span><h2 id="col-incense">인센스 · 향</h2><span class="en">INCENSE &amp; SCENT</span></div>
+  <div class="items">
+<article class="it" data-cat="incense" data-id="incense_satya">
+  <div class="frame"><img src="assets/products/07_incense_satya.jpg" alt="나그참파코리아 사티아 인센스 스틱 15g x 3p" loading="lazy"></div>
+  <p class="cat"><span>07 — 인센스 · 향</span><span>리뷰 3,239</span></p>
+  <h3>나그참파코리아 사티아 인센스 스틱 15g x 3p</h3>
+  <p class="mood">하루 끝, 방에 한 줄기 숲 향</p>
+  <p class="spec">레인 포레스트 · 15g × 3p</p>
+  <div class="row"><span class="price">₩ 5,030<small>원</small></span><a class="go" href="#soon" aria-disabled="true">링크 준비 중</a></div>
+</article>
+<article class="it" data-cat="incense" data-id="incense_kundal">
+  <div class="frame"><img src="assets/products/08_incense_kundal.jpg" alt="쿤달 아로마 필로우 미스트 편백향 150ml" loading="lazy"></div>
+  <p class="cat"><span>08 — 인센스 · 향</span><span>리뷰 1,615</span></p>
+  <h3>쿤달 아로마 필로우 미스트 편백향 150ml</h3>
+  <p class="mood">베개에 칙, 잠자기 전 편백 향</p>
+  <p class="spec">편백수 68% · 150ml</p>
+  <div class="row"><span class="price">₩ 10,900<small>원</small></span><a class="go" href="#soon" aria-disabled="true">링크 준비 중</a></div>
+</article>
+  </div>
+</section>
+<section class="col" data-group="sleep" aria-labelledby="col-sleep">
+  <div class="col-head"><span class="no">04</span><h2 id="col-sleep">수면 소품</h2><span class="en">SLEEP GOODS</span></div>
+  <div class="items">
+<article class="it" data-cat="sleep" data-id="sleep_mask">
+  <div class="frame"><img src="assets/products/09_sleep_mask.jpg" alt="닥터김강 아이슬리핑 프리미엄 실크 수면안대" loading="lazy"></div>
+  <p class="cat"><span>09 — 수면 소품</span><span>리뷰 8,062</span></p>
+  <h3>닥터김강 아이슬리핑 프리미엄 실크 수면안대</h3>
+  <p class="mood">불 꺼도 남는 빛을 가려 주는 실크 한 겹</p>
+  <p class="spec">BLACK · 길이 조절 밴드</p>
+  <div class="row"><span class="price">₩ 7,990<small>원</small></span><a class="go" href="#soon" aria-disabled="true">링크 준비 중</a></div>
+</article>
+<article class="it" data-cat="sleep" data-id="sleep_pillow">
+  <div class="frame"><img src="assets/products/10_sleep_pillow.jpg" alt="무로 무중력 경추베개 + 커버 + 세탁망 세트" loading="lazy"></div>
+  <p class="cat"><span>10 — 수면 소품</span><span>리뷰 18,806</span></p>
+  <h3>무로 무중력 경추베개 + 커버 + 세탁망 세트</h3>
+  <p class="mood">목 아래를 받쳐 주는 무중력 경추베개</p>
+  <p class="spec">네이비 · 53×30×7~14cm</p>
+  <div class="row"><span class="price">₩ 23,900<small>원</small></span><a class="go" href="#soon" aria-disabled="true">링크 준비 중</a></div>
+</article>
+  </div>
+</section>
+  <div class="qband"><p>“하얀 벽 위에 빛 하나, 그게 방의 무드입니다.”</p><small>DAWN SELECT — 고르는 기준</small></div>
+  <p class="disc">이미지·가격은 2026-12-20 확인 기준 · 상품 링크는 쿠팡 파트너스 단축 링크를 준비하는 대로 연결됩니다. · 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
 </main>
-
 <footer class="foot">
   <div class="wrap">
     <div class="foot-top">
       <div>
-        <p class="foot-kicker">DAWN SELECT</p>
-        <p class="foot-brand">새벽잡화점</p>
-        <p class="foot-desc">밤과 새벽, 방의 분위기와 잠자리를 고르는 작은 셀렉트샵.<br>하나씩 직접 찾아보고, 아쉬운 점까지 함께 적어요.</p>
+        <p class="fb">DAWN SELECT</p>
+        <p class="foot-desc">빛과 소품으로 방의 무드를 고르는 작은 셀렉트샵.</p>
       </div>
       <div class="foot-links" id="legalLinks">
         <a href="terms.html">이용약관</a>
@@ -304,54 +350,29 @@ button { font: inherit; color: inherit; }
 </footer>
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"새벽잡화점","alternateName":"dawnselect","url":"https://dawnselect.com/","inLanguage":"ko","description":"새벽잡화점(DAWN SELECT) — 밤과 새벽, 방의 분위기와 잠자리를 고르는 작은 셀렉트샵. 무드등·단스탠드·인센스·수면 소품을 새로 고르고 있습니다."}
+{"@context":"https://schema.org","@type":"WebSite","name":"새벽잡화점","alternateName":"DAWN SELECT","url":"https://dawnselect.com/","inLanguage":"ko","description":"새벽잡화점(DAWN SELECT) — 빛과 무드를 고르는 작은 셀렉트샵. 무드등·단스탠드·인센스·수면 소품 열 가지를 화사한 화이트 갤러리로 담았습니다."}
 </script>
 <script>
 (function () {
-  'use strict';
-  var $ = function (s, r) { return (r || document).querySelector(s); };
-  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
-  var NOTES = {"mood": "‘무드등’ 진열대 — 늦은 밤, 천장등 대신 켜 두는 작은 빛. 상품을 고르고 링크를 확인하는 대로 이 자리에 차례로 올라옵니다.", "stand": "‘단스탠드’ 진열대 — 협탁과 책상 위, 그 자리를 채우는 갓 하나. 상품을 고르고 링크를 확인하는 대로 이 자리에 차례로 올라옵니다.", "incense": "‘인센스 · 향’ 진열대 — 잠들기 전, 방의 공기를 바꾸는 한 줄기 향. 상품을 고르고 링크를 확인하는 대로 이 자리에 차례로 올라옵니다.", "sleep": "‘수면 소품’ 진열대 — 자는 동안의 눈과 목을 편하게 해 주는 것들. 상품을 고르고 링크를 확인하는 대로 이 자리에 차례로 올라옵니다."};
-  var navBtns = $$('.gnav-btn');
-  var cards = $$('.cat-card');
-  var note = $('#shelfNote');
-  var shelf = $('#shelf');
-
-  function setCat(key) {
-    if (key !== 'all' && !NOTES[key]) key = 'all';
-    navBtns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-cat') === key ? 'true' : 'false'); });
-    cards.forEach(function (c) { c.setAttribute('aria-pressed', c.getAttribute('data-cat') === key ? 'true' : 'false'); });
-    if (key === 'all') {
-      note.innerHTML = '<b>준비 중</b> — 상품을 고르고 링크를 확인하는 대로, 위 갈래 탭 순서대로 차례로 이 자리에 올라옵니다.';
-    } else {
-      note.innerHTML = '<b>' + NOTES[key].split(' — ')[0] + '</b> — ' + NOTES[key].split(' — ').slice(1).join(' — ');
-    }
-  }
-
-  function scrollToShelf() {
-    var gnav = $('#gnav');
-    var offset = (gnav ? gnav.offsetHeight : 0) + 10;
-    var y = shelf.getBoundingClientRect().top + (window.pageYOffset || document.documentElement.scrollTop || 0) - offset;
-    if (y < 0) y = 0;
-    try { window.scrollTo({ top: y, behavior: 'smooth' }); } catch (err) { window.scrollTo(0, y); }
-  }
-
-  navBtns.forEach(function (b) {
+  var btns = Array.prototype.slice.call(document.querySelectorAll('[data-filter]'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.it[data-cat]'));
+  var cols = Array.prototype.slice.call(document.querySelectorAll('.col'));
+  btns.forEach(function (b) {
     b.addEventListener('click', function () {
       var k = b.getAttribute('data-cat');
-      setCat(k);
-      if (k === 'all') { try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (err) { window.scrollTo(0, 0); } }
-      else scrollToShelf();
+      btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      cards.forEach(function (c) { c.hidden = !(k === 'all' || c.getAttribute('data-cat') === k); });
+      cols.forEach(function (col) {
+        var vis = Array.prototype.slice.call(col.querySelectorAll('.it[data-cat]')).filter(function (c) { return !c.hidden; }).length;
+        col.hidden = vis === 0;
+      });
     });
   });
-  cards.forEach(function (c) {
-    c.addEventListener('click', function () { setCat(c.getAttribute('data-cat')); });
-  });
-
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.protocol === 'http:')) {
     window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
   }
 })();
 </script>
+
 </body>
 </html>
