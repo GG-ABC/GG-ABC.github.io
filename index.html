@@ -2,6 +2,7 @@
 <!--
   새벽잡화점 · dawnselect.com — 올리브영형 모던 커머스 화이트 (2026-12-20 배포)
   · 화이트 바탕 · 좌측 드로어 · 검색 · 스티키 탭 · 퀵카테고리 · 원형 BEST · 상품 카드 · BEST 랭킹 1~10 · PDP 모달 · 모바일 하단 탭바
+  · 2026-12-20 밤 사용자 지시로 상품 목록(10종)을 전부 비움 — 빈 상태 문구 "새 라인업 준비 중입니다 · 곧 통일된 추천템으로 채워집니다"
   · 회원가입/로그인·찜·최근 본 상품·리뷰·오늘 방문 횟수는 이 브라우저(localStorage)에만 저장됩니다.
   · Google AdSense(ca-pub-2109565681802973) · Search Console 확인 메타 · PWA·서비스워커 유지
 -->
@@ -11,11 +12,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <title>새벽잡화점 | DAWN SELECT — 빛과 무드를 고르는 작은 셀렉트샵</title>
-<meta name="description" content="새벽잡화점(DAWN SELECT) — 빛과 무드를 고르는 작은 셀렉트샵. 무드등·단스탠드·인센스·수면 소품 열 가지를 화사한 화이트 갤러리로 담았습니다.">
+<meta name="description" content="새벽잡화점(DAWN SELECT) — 빛과 무드를 고르는 작은 셀렉트샵. 지금은 새 라인업 준비 중입니다. 곧 통일된 추천템으로 채워집니다.">
 <meta name="theme-color" content="#FFFFFF">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:title" content="새벽잡화점 | DAWN SELECT — 빛과 무드를 고르는 작은 셀렉트샵">
-<meta property="og:description" content="새벽잡화점(DAWN SELECT) — 빛과 무드를 고르는 작은 셀렉트샵. 무드등·단스탠드·인센스·수면 소품 열 가지를 화사한 화이트 갤러리로 담았습니다.">
+<meta property="og:description" content="새벽잡화점(DAWN SELECT) — 빛과 무드를 고르는 작은 셀렉트샵. 지금은 새 라인업 준비 중입니다. 곧 통일된 추천템으로 채워집니다.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="새벽잡화점">
 <meta name="twitter:card" content="summary_large_image">
@@ -531,6 +532,10 @@ main{display:block;padding-bottom:26px}
   *{transition:none!important;scroll-behavior:auto!important}
 }
 
+[hidden]{display:none!important}
+.empty-lineup{padding:72px 12px 84px;border:1px dashed var(--line);border-radius:var(--r);background:var(--paper)}
+.empty-lineup b{display:block;color:var(--ink);font-size:15px;font-weight:700;line-height:1.6;word-break:keep-all}
+
 </style>
 </head>
 <body>
@@ -558,7 +563,7 @@ main{display:block;padding-bottom:26px}
       <a class="logo" href="#" aria-label="새벽잡화점 홈"><span class="logo-en">DAWN SELECT</span><span class="logo-ko">새벽잡화점</span></a>
       <div class="search-wrap">
         <form class="search" id="searchForm" role="search">
-          <input id="searchInput" type="search" placeholder="상품, 카테고리 검색 (예: 무드등, 인센스)" autocomplete="off" aria-label="상품 검색">
+          <input id="searchInput" type="search" placeholder="상품, 카테고리 검색" autocomplete="off" aria-label="상품 검색">
           <button type="submit" class="s-btn" aria-label="검색"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg></button>
         </form>
         <div class="search-drop" id="searchDrop" hidden></div>
@@ -575,7 +580,7 @@ main{display:block;padding-bottom:26px}
 
 <main>
 
-<section class="sec hero-sec" id="secHero">
+<section class="sec hero-sec" id="secHero" hidden>
   <div class="carousel-wrap">
     <div class="carousel" aria-label="추천 배너">
       <div class="hero-dots" id="heroDots"></div>
@@ -587,21 +592,9 @@ main{display:block;padding-bottom:26px}
   </div>
 </section>
 
-<section class="sec quick" id="secQuick" aria-label="빠른 카테고리">
-  <div class="quick-grid">
-<button type="button" class="qc" data-short="mood" aria-label="무드등 모아보기"><span class="qc-tile"><img src="assets/products/01_main.jpg" alt="" loading="lazy"></span><span class="qc-label">무드등</span></button>
-<button type="button" class="qc" data-short="stand" aria-label="단스탠드 모아보기"><span class="qc-tile"><img src="assets/products/04_main.jpg" alt="" loading="lazy"></span><span class="qc-label">단스탠드</span></button>
-<button type="button" class="qc" data-short="incense" aria-label="인센스·향 모아보기"><span class="qc-tile"><img src="assets/products/07_main.jpg" alt="" loading="lazy"></span><span class="qc-label">인센스</span></button>
-<button type="button" class="qc" data-short="sleep" aria-label="수면 소품 모아보기"><span class="qc-tile"><img src="assets/products/10_main.jpg" alt="" loading="lazy"></span><span class="qc-label">수면소품</span></button>
-<button type="button" class="qc" data-short="best" aria-label="BEST 랭킹 보기"><span class="qc-tile"><img src="assets/products/06_pink.jpg" alt="" loading="lazy"></span><span class="qc-label">베스트</span></button>
-<button type="button" class="qc" data-short="new" aria-label="신상순 보기"><span class="qc-tile"><img src="assets/products/03_main.jpg" alt="" loading="lazy"></span><span class="qc-label">신상</span></button>
-<button type="button" class="qc" data-short="gift" aria-label="선물 추천 보기"><span class="qc-tile"><img src="assets/products/08_main.jpg" alt="" loading="lazy"></span><span class="qc-label">선물추천</span></button>
-<button type="button" class="qc" data-short="value" aria-label="가성비순 보기"><span class="qc-tile"><img src="assets/products/02_main.jpg" alt="" loading="lazy"></span><span class="qc-label">가성비</span></button>
-  </div>
-  <div class="notice"><span class="notice-badge">안내</span><p>12월 20일 기준 가격·리뷰 확인 · 파트너스 단축 링크 순차 연결 중</p></div>
-</section>
+<section class="sec quick" id="secQuick" aria-label="빠른 카테고리" hidden></section>
 
-<section class="sec circle-wrap" id="secBestCircle">
+<section class="sec circle-wrap" id="secBestCircle" hidden>
   <div class="sec-head">
     <h2>지금, 가장 많이 찾는 무드 BEST<span class="sub">Most loved now</span></h2>
     <button type="button" class="more" data-short="best">전체보기 ›</button>
@@ -612,12 +605,12 @@ main{display:block;padding-bottom:26px}
 <section class="sec" id="secRec">
   <div class="sec-head">
     <h2>추천 상품<span class="sub" id="recQueryNote">전체</span></h2>
-    <span class="more">총 <b id="recCount">10</b>개</span>
+    <span class="more">총 <b id="recCount">0</b>개</span>
   </div>
   <div class="grid" id="cardGrid"></div>
 </section>
 
-<section class="sec" id="secBest">
+<section class="sec" id="secBest" hidden>
   <div class="sec-head">
     <h2>새벽잡화점 BEST 상품<span class="sub">Ranking 1 – 10</span></h2>
     <button type="button" class="more" data-rank-cat="all">전체보기 ›</button>
@@ -630,7 +623,7 @@ main{display:block;padding-bottom:26px}
 </section>
 
 
-<p class="disc">이미지·가격·리뷰 수는 2026-12-20 확인 기준이며 시점에 따라 달라질 수 있습니다. · 별점(≈) 표시는 원본 데이터에 평점이 없어 임시 대표값을 쓴 항목입니다. · 상품 이미지는 쿠팡·29CM·네이버 가격비교·브랜드 공식몰·다나와 등에 공개된 실제 상품 이미지를 사용했습니다. · 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+<p class="disc">새 라인업 준비 중입니다 · 곧 통일된 추천템으로 채워집니다. · 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
 </main>
 
 
@@ -717,11 +710,11 @@ main{display:block;padding-bottom:26px}
     <div id="drawerAuth" class="dr-auth"></div>
     <div class="dr-sec">
       <h4>카테고리</h4>
-      <div class="dr-cats" id="drawerCats"><button type="button" data-dr-cat="all">전체 <span>10</span></button>
-<button type="button" data-dr-cat="mood">무드등 <span>3</span></button>
-<button type="button" data-dr-cat="stand">단스탠드 <span>3</span></button>
-<button type="button" data-dr-cat="incense">인센스 · 향 <span>2</span></button>
-<button type="button" data-dr-cat="sleep">수면 소품 <span>2</span></button></div>
+      <div class="dr-cats" id="drawerCats"><button type="button" data-dr-cat="all">전체 <span>0</span></button>
+<button type="button" data-dr-cat="mood">무드등 <span>0</span></button>
+<button type="button" data-dr-cat="stand">단스탠드 <span>0</span></button>
+<button type="button" data-dr-cat="incense">인센스 · 향 <span>0</span></button>
+<button type="button" data-dr-cat="sleep">수면 소품 <span>0</span></button></div>
     </div>
     <div class="dr-sec">
       <h4>찜한 상품 <span id="wishCountDr">0</span></h4>
@@ -735,7 +728,7 @@ main{display:block;padding-bottom:26px}
   </div>
 </aside>
 
-<script>window.PRODUCTS = [{"id":"mood_sleep","rank":1,"cat":"mood","catKo":"무드등","catEn":"MOOD LIGHT","title":"홈플래닛 LED 수면 무드등, 단일색상","short":"홈플래닛 LED 수면 무드등","mood":"뒤집어 타이머 거는 8cm 수면등","price":15200,"priceNote":"타이밍 12/20 15,200원 · 로우차트 16,040원","reviewCount":1691,"rating":5.0,"ratingApprox":false,"delivery":"로켓배송","tags":["로켓배송","BEST","MD추천"],"bestBadge":"HOT","images":[{"src":"assets/products/01_main.jpg","label":"전체 연출","alt":"책 위에 올려둔 홈플래닛 LED 수면 무드등"},{"src":"assets/products/01_detail_1.jpg","label":"불빛 디테일","alt":"홈플래닛 LED 수면 무드등 불빛 확대 컷"},{"src":"assets/products/01_detail_2.jpg","label":"우드 베이스","alt":"홈플래닛 LED 수면 무드등 원목 베이스 확대 컷"}],"options":[{"name":"단일색상","img":0,"price":15200,"note":"화이트 갓 + 우드 베이스"}],"specs":[["크기·무게","80 × 80 × 80mm · 약 135g"],["배터리","1200mAh · USB 5핀 충전(완충 3~4시간)"],["사용 시간","은은한 밝기 약 45시간 · 밝은 밝기 약 13시간"],["밝기","2단계 (밝기 조절 스위치)"],["타이머","10 / 20 / 30 / 60분 — 원하는 숫자 면을 위로 뒤집기"],["색온도","따뜻한 전구색 (리뷰에 1300K~3000K 표기 혼재)"]],"pros":["뒤집기만 하면 켜지고 꺼지는 직관적 타이머 — 한 손으로 수유·취침 준비가 끝나요","2단계 밝기로 눈부심이 적어 수면등·수유등으로 부담이 없어요","완충 후 최대 45시간(은은한 밝기) — 자주 충전하지 않아도 돼요","8cm·135g 미니 사이즈라 협탁·여행 가방에 쏙 들어가요","1만 원대 가성비에 리뷰 1,600개 이상 쌓인 수면등 스테디셀러"],"cons":["충전 단자가 5핀(micro-USB)이라 C타입에 비해 번거롭고 단자가 뻑뻑한 편이에요","무게추(방향 감지) 방식이라 타이머가 몇 분 어긋날 수 있다는 리뷰가 있어요","최대 밝기로도 독서등으로 쓰기에는 어두워요","성인 주먹만 한 크기 — 방 전체를 밝히는 용도는 아니에요","무게추 부분 고장 사례가 일부 리뷰에 있어요"],"bars":[["밝기","은은해요",86],["뒤집기 조작","편리해요",92],["배터리","넉넉해요",88],["크기","아담해요",90]],"reviews":[{"name":"밤수유**","date":"2025.05.11","rating":5,"option":"단일색상","tag":"한달이상사용","text":"뒤집기만 하면 타이머 설정 끝! 수유할 때 한 손은 아기를 받치고 있어도 버튼을 찾을 필요가 없어요. 10분으로 맞춰 두면 알아서 꺼져서 편해요.","helpful":128},{"name":"자취남**","date":"2024.05.15","rating":5,"option":"단일색상","tag":"한달이상사용","text":"3~4시간 충전으로 은은한 밝기 기준 최대 45시간. 자주 충전 안 해도 돼서 귀찮음이 없는 게 제일 좋아요.","helpful":74},{"name":"리뷰어**","date":"2024.06.19","rating":4,"option":"단일색상","tag":"한달이상사용","text":"5핀 케이블이 뻑뻑하고 타이머가 가끔 몇 분 어긋나요. 그래도 이 가격이면 충분히 만족합니다.","helpful":52}],"url":"https://www.coupang.com/vp/products/7279551199?itemId=18582478275&vendorItemId=85719061776"},{"id":"mood_toast","rank":2,"cat":"mood","catKo":"무드등","catEn":"MOOD LIGHT","title":"홈플래닛 토스트 LED 무드등, 크림 옐로우","short":"홈플래닛 토스트 LED 무드등","mood":"식탁 위 토스트 같은 노란 불빛","price":6980,"priceNote":"로우차트 12/20 6,980원 · 4UPrice 6,980원","reviewCount":1590,"rating":4.9,"ratingApprox":true,"delivery":"로켓배송","tags":["로켓배송","BEST","트렌드"],"bestBadge":"트렌드","images":[{"src":"assets/products/02_main.jpg","label":"알람시계 연출","alt":"호두 알람시계 옆에 놓인 홈플래닛 토스트 LED 무드등"},{"src":"assets/products/02_g1.jpg","label":"웃는 토스트","alt":"웃는 얼굴의 홈플래닛 토스트 LED 무드등"},{"src":"assets/products/02_g2.jpg","label":"그린 베이스","alt":"그린 베이스 홈플래닛 토스트 LED 무드등과 알람시계"},{"src":"assets/products/02_g3.jpg","label":"제품 정면","alt":"홈플래닛 토스트 LED 무드등 정면 컷"}],"options":[{"name":"크림 옐로우","img":0,"price":6980,"note":"단일 색상"}],"specs":[["크기·무게","134 × 54 × 98mm · 약 125g"],["배터리","1200mAh · USB-C 충전(완충 2~3시간)"],["사용 시간","저조도 약 120시간 · 고휘도 약 6시간"],["밝기","400~800lux 무단계 (레버 길게 누르기)"],["타이머","15분 (레버 짧게 두 번)"],["색온도","3000K 따뜻한 전구색"]],"pros":["토스트 모양과 레버 '딸깍' — 켜고 끄는 재미가 있는 책상 포인트 소품","USB-C 충전이라 요즘 케이블 그대로 쓸 수 있어요","레버 길게 누르면 무단계 밝기 조절 — 은은하게도, 책 읽을 만큼도","15분 타이머로 잠들 때 자동 소등","저조도 기준 최대 120시간 — 한 번 충전하면 며칠은 그대로"],"cons":["레버 하나로 전원·밝기·타이머를 다 해야 해서 조작이 헷갈릴 수 있어요","충전 중에는 타이머가 작동하지 않아요","최대 밝기가 800lux로 독서등으로 쓰기에는 약해요","레버가 가볍고 내구성이 다소 아쉽다는 리뷰가 있어요"],"bars":[["디자인","귀여워요",94],["밝기 조절","세밀해요",84],["배터리","오래가요",88],["조작","간단해요",87]],"reviews":[{"name":"토스트집사**","date":"2024.11.15","rating":5,"option":"크림 옐로우","tag":"한달이상사용","text":"레버를 짧게 누르면 켜지고, 길게 누르면 밝기 조절, 두 번 누르면 15분 타이머. 조그맣고 귀여운데 안 되는 게 없어요.","helpful":96},{"name":"밤산책**","date":"2025.01.02","rating":5,"option":"크림 옐로우","tag":"한달이상사용","text":"무선이라 선이 안 보이고 C타입이라 충전도 편해요. 토스트 딸깍 버튼이 진짜 귀엽습니다.","helpful":61},{"name":"책상위**","date":"2024.11.17","rating":4,"option":"크림 옐로우","tag":"한달이상사용","text":"최대 밝기면 책을 읽을 정도는 되는데 독서등으로는 어두운 편이에요. 무드등 용도로는 딱 좋아요.","helpful":38}],"url":"https://www.coupang.com/vp/products/7951231551?itemId=21946960390&vendorItemId=88994786828"},{"id":"mood_borme","rank":3,"cat":"mood","catKo":"무드등","catEn":"MOOD LIGHT","title":"보르메 무선 무드등 충전식 LED 밝기조절 침실 수면등, 버섯 베이지","short":"보르메 무선 무드등 버섯 베이지","mood":"베이지 버섯 갓에서 새는 은은한 빛","price":19800,"priceNote":"로우차트 12/20 19,800원 · 최근 30일 19,800~28,900원","reviewCount":56,"rating":4.8,"ratingApprox":true,"delivery":"로켓배송","tags":["로켓배송","MD추천"],"bestBadge":"MD 추천","images":[{"src":"assets/products/03_main.jpg","label":"테이블 연출","alt":"테이블 위에 놓인 보르메 무선 무드등 버섯 베이지"},{"src":"assets/products/03_g1.jpg","label":"밤 창가 연출","alt":"밤 창가 테이블 위 보르메 무선 무드등"},{"src":"assets/products/03_g2.jpg","label":"스튜디오 컷","alt":"보르메 무선 무드등 버섯 베이지 스튜디오 컷"}],"options":[{"name":"버섯 베이지","img":0,"price":19800,"note":"충전식 무선"}],"specs":[["형태","버섯 갓 무선 무드등"],["색상","버섯 베이지"],["전원","충전식 무선 LED"],["기능","밝기 조절 · 침실 수면등"],["가격대","30일 관측 19,800~28,900원"]],"pros":["충전식 무선이라 콘센트 없는 협탁·선반에도 그대로 올려둘 수 있어요","베이지 버섯 갓이 꺼져 있을 때도 인테리어 오브제로 예뻐요","은은한 버섯 갓 빛이라 침실·아이방 수면등으로 무난해요"],"cons":["리뷰 56건으로 최신 제품이라 사용 후기가 아직 적어요","가격 변동이 커요 — 19,800원까지 내려갔다가 28,900원까지 오른 이력이 있어요","밝기 단계·배터리 시간 등 세부 스펙은 상품 페이지에서 확인이 필요해요"],"bars":[["디자인","예뻐요",90],["무선","편해요",84],["밝기","은은해요",80],["가격","변동 있어요",62]],"reviews":[{"name":"베이지홈**","date":"2025.11.08","rating":5,"option":"버섯 베이지","tag":"한달미만","text":"무선이라 협탁 위에서 어디든 옮겨요. 베이지 컬러가 우드 가구랑 잘 어울려서 켜지 않아도 예뻐요.","helpful":9},{"name":"밤등이**","date":"2025.12.02","rating":4,"option":"버섯 베이지","tag":"한달미만","text":"빛이 은은해서 잠자기 전에 딱 좋아요. 다만 가격이 오르내려서 살 때 잘 봐야 해요.","helpful":5}],"url":"https://www.coupang.com/vp/products/9736274435?itemId=29137962974&vendorItemId=96061688330"},{"id":"stand_reto","rank":4,"cat":"stand","catKo":"단스탠드","catEn":"TABLE LAMP","title":"레토 무선 갓 LED 스탠드 무드등 LML-LS27R, 화이트","short":"레토 무선 갓 LED 스탠드 무드등","mood":"천장등 대신 협탁 위에 두는 갓 스탠드","price":9270,"priceNote":"다나와 12/18 9,270원 · 굿Buy 10,530원 · 4UPrice 8,500원","reviewCount":3344,"rating":4.7,"ratingApprox":false,"delivery":"로켓배송","tags":["로켓배송","BEST","스테디셀러"],"bestBadge":"스테디셀러","images":[{"src":"assets/products/04_main.jpg","label":"협탁 연출","alt":"협탁 위에 놓인 레토 무선 갓 LED 스탠드"},{"src":"assets/products/04_g1.jpg","label":"리모컨과 함께","alt":"리모컨과 함께 놓인 레토 무선 갓 LED 스탠드"},{"src":"assets/products/04_g2.jpg","label":"화이트·주백색","alt":"주백색 불빛의 레토 무선 갓 LED 스탠드"},{"src":"assets/products/04_g3.jpg","label":"침실 연출","alt":"침실 협탁 위 레토 무선 갓 LED 스탠드"},{"src":"assets/products/04_g4.jpg","label":"벽장 연출","alt":"벽장 옆에 놓인 레토 무선 갓 LED 스탠드"}],"options":[{"name":"화이트","img":0,"price":9270,"note":"LML-LS27R · 리모컨 포함"}],"specs":[["크기·무게","130 × 130 × 170mm · 134g"],["정격","5V / 1A · 3.2W · USB 충전"],["색온도","전구색 · 주백색 · 백색 3가지"],["기능","리모컨 · 타이머(2/10/30/60분) · 밝기 조절"],["모델명","LML-LS27R"]],"pros":["리모컨·타이머·3색 온도·밝기 조절까지 9천 원대에 다 들어 있어요","리뷰 3,300개 이상의 스테디셀러 — 무난함이 검증된 갓 스탠드","134g으로 가볍고 13cm 폭이라 작은 협탁에도 잘 맞아요","2분·10분·30분·60분 타이머로 잠들 때 자동 소등"],"cons":["충전 단자가 5핀(micro-USB)이고 동봉 선이 짧다는 리뷰가 있어요","배터리가 오래가지 않아 충전을 자주 해야 해요","무선이지만 밝기 최대로 오래 켜면 사용 시간이 짧아져요"],"bars":[["밝기 조절","세밀해요",88],["리모컨","편리해요",92],["색온도","3색 좋아요",86],["배터리","아쉬워요",58]],"reviews":[{"name":"lhb****","date":"2026.07.31","rating":5,"option":"화이트","tag":"한달미만","text":"자기 전에 잠깐 켜두기 좋아요. 생각보다 밝아서 좋고 모드도 세 개라 상황에 맞게 켜기 좋아요.","helpful":31},{"name":"ycl****","date":"2026.05.02","rating":5,"option":"화이트","tag":"한달이상사용","text":"가격은 저렴한데 밝기 조절도 세세하게 되고 사용법도 직관적이라 좋아요. 디자인도 깔끔해요.","helpful":24},{"name":"ioi******","date":"2025.07.03","rating":4,"option":"화이트","tag":"한달이상사용","text":"동봉된 5핀 선은 짧아서 충전하며 켜놓는 저에게는 효율이 떨어지더라고요. 제품 자체는 만족해요.","helpful":17}],"url":"https://www.coupang.com/vp/products/6774221798?itemId=15913402466&vendorItemId=83120874465"},{"id":"stand_luaz_fabric","rank":5,"cat":"stand","catKo":"단스탠드","catEn":"TABLE LAMP","title":"루아즈 패브릭 수유등 단스탠드 무드등 취침등 조명 KGP-003, 혼합색상","short":"루아즈 패브릭 수유등 단스탠드","mood":"패브릭 갓 아래 은은한 취침등","price":6000,"priceNote":"헤이딜 12/19 6,000원 · 타이밍 12/20 6,000원","reviewCount":2970,"rating":4.7,"ratingApprox":false,"delivery":"로켓배송","tags":["로켓배송","BEST","가성비"],"bestBadge":"가성비","images":[{"src":"assets/products/05_main.jpg","label":"전체 연출","alt":"식물 옆에 놓인 루아즈 패브릭 수유등"},{"src":"assets/products/05_detail_1.jpg","label":"패브릭 갓 디테일","alt":"루아즈 패브릭 수유등 패브릭 갓 확대 컷"},{"src":"assets/products/05_detail_2.jpg","label":"우드 베이스","alt":"루아즈 패브릭 수유등 우드 베이스 확대 컷"}],"options":[{"name":"혼합색상","img":0,"price":6000,"note":"패브릭 갓 · KGP-003"}],"specs":[["모델명","KGP-003"],["갓 소재","패브릭"],["색상","혼합색상 (우드 베이스 + 아이보리 갓)"],["용도","수유등 · 취침등 · 단스탠드 무드등"],["판매","쿠팡 로켓배송"]],"pros":["6,000원대 가성비 — 부담 없이 침실 분위기를 바꿀 수 있어요","패브릭 갓을 통과한 은은한 빛이 눈부시지 않아요","리뷰 2,900개 이상 쌓인 검증된 수유등·취침등","작은 캔들 같은 실루엣으로 협탁·선반 위에 잘 어울려요"],"cons":["전원 케이블이 필요한 유선 타입이라 무선으로 옮겨 다니긴 어려워요","패브릭 갓이라 먼지 관리와 물세탁에 주의가 필요해요","밝기 조절·타이머 등 세부 기능 표기는 상품 페이지 확인이 필요해요"],"bars":[["가성비","좋아요",92],["빛","은은해요",88],["디자인","예뻐요",86],["휴대성","유선이에요",58]],"reviews":[{"name":"무드좋아**","date":"2026.11.20","rating":5,"option":"혼합색상","tag":"한달미만","text":"방 안에 은은한 조명이 감돌고, 소파에 앉아 책을 읽다 보니 시간 가는 줄 모르겠더라고요.","helpful":43},{"name":"살림초보**","date":"2026.11.02","rating":5,"option":"혼합색상","tag":"한달이상사용","text":"가성비 최고의 무드등. 은은한 빛이 독서할 때도, 영화 볼 때도 분위기 끝내줘요.","helpful":37},{"name":"밤이좋아**","date":"2026.10.28","rating":4,"option":"혼합색상","tag":"한달미만","text":"밤에 이불 밖이 너무 추운데 이등 켜면 딱 좋아요. 유선이라 놓을 자리가 정해지는 건 아쉬워요.","helpful":21}],"url":"https://www.coupang.com/vp/products/8989817884?itemId=26331482506&vendorItemId=93308736384"},{"id":"stand_luaz_mushroom","rank":6,"cat":"stand","catKo":"단스탠드","catEn":"TABLE LAMP","title":"루아즈 LED 탁상 미니 머쉬룸 버섯 단스탠드 조명 무드등, 핑크","short":"루아즈 LED 탁상 미니 머쉬룸 단스탠드","mood":"탁상 위 작은 핑크 버섯 스탠드","price":7000,"priceNote":"로우차트 12/20 7,000원 · lowestprice 12/20 7,000원","reviewCount":98,"rating":4.8,"ratingApprox":true,"delivery":"로켓배송","tags":["로켓배송","신상","MD추천"],"bestBadge":"트렌드","images":[{"src":"assets/products/06_pink.jpg","label":"핑크","alt":"루아즈 LED 탁상 미니 머쉬룸 단스탠드 핑크"},{"src":"assets/products/06_main.jpg","label":"민트","alt":"루아즈 LED 탁상 미니 머쉬룸 단스탠드 민트"},{"src":"assets/products/06_cream.jpg","label":"크림·5컬러","alt":"루아즈 LED 탁상 미니 머쉬룸 단스탠드 5가지 컬러"},{"src":"assets/products/06_black.jpg","label":"블랙","alt":"루아즈 LED 탁상 미니 머쉬룸 단스탠드 블랙"},{"src":"assets/products/06_gray.jpg","label":"그레이","alt":"루아즈 LED 탁상 미니 머쉬룸 단스탠드 그레이"}],"options":[{"name":"핑크","img":0,"price":7000,"note":"대표 컬러"},{"name":"민트","img":1,"price":7000,"note":"쿨톤 포인트"},{"name":"크림","img":2,"price":7000,"note":"5컬러 모음 컷"},{"name":"블랙","img":3,"price":7000,"note":"모던한 포인트"},{"name":"그레이","img":4,"price":7000,"note":"차분한 톤"}],"optionNote":"컬러 5종(핑크·민트·크림·블랙·그레이)은 네이버 가격비교 쿠팡 옵션 목록(12/20) 기준입니다. 옵션을 누르면 해당 컬러 사진으로 바뀌어요.","specs":[["컬러","핑크 · 민트 · 크림 · 블랙 · 그레이 (5종)"],["형태","미니 머쉬룸 버섯 단스탠드"],["광원","LED 무드등"],["가격","7,000원 (관측 기간 최저가 유지)"]],"pros":["핑크·민트·크림·블랙·그레이 5가지 컬러 — 방 톤에 맞춰 고를 수 있어요","7,000원 입문 가격이라 부담 없이 책상·화장대 포인트로 좋아요","작은 버섯 실루엣이 켜지 않아도 소품처럼 예뻐요","관측 기간 내내 7,000원을 유지한 역대 최저가 수준"],"cons":["리뷰 98건으로 아직 사용 후기가 적은 편이에요","미니 사이즈라 방 전체를 밝히는 조명은 아니에요","밝기 단계·충전 방식 등 상세 스펙은 상품 페이지에서 확인이 필요해요"],"bars":[["컬러","취향대로",88],["사이즈","미니에요",84],["가격","부담 없어요",90],["밝기","은은해요",78]],"reviews":[{"name":"핑크덕**","date":"2026.12.05","rating":5,"option":"핑크","tag":"한달미만","text":"화장대 위에 두고 켜는데 핑크가 포인트가 돼서 매일 보기 좋아요. 생각보다 귀엽고 작아요.","helpful":6},{"name":"민트초코**","date":"2026.11.18","rating":5,"option":"민트","tag":"한달미만","text":"민트 컬러를 골랐는데 화이트 가구랑 잘 어울려요. 7천 원이라 부담이 없네요.","helpful":4}],"url":"https://www.coupang.com/vp/products/9505336042?itemId=28321687962&vendorItemId=95274248362"},{"id":"incense_satya","rank":7,"cat":"incense","catKo":"인센스 · 향","catEn":"INCENSE & SCENT","title":"나그참파코리아 사티아 인센스 스틱 15g x 3p, 레인 포레스트","short":"나그참파코리아 사티아 인센스 스틱","mood":"하루 끝, 방에 한 줄기 숲 향","price":5030,"priceNote":"로우차트 12/19 5,030원 · 폴센트 12/20 5,030원 (와우 4,970원)","reviewCount":3239,"rating":4.5,"ratingApprox":false,"delivery":"로켓배송","tags":["로켓배송","BEST","HOT"],"bestBadge":"HOT","images":[{"src":"assets/products/07_main.jpg","label":"스틱 + 박스","alt":"박스 옆에 꽂아 피운 사티아 인센스 스틱"},{"src":"assets/products/07_g1.jpg","label":"패키지 클로즈업","alt":"사티아 인센스 스틱 패키지 클로즈업"},{"src":"assets/products/07_g2.jpg","label":"브랜드 엠블럼","alt":"사티아 나그참파 브랜드 엠블럼"},{"src":"assets/products/07_g3.jpg","label":"옐로우 박스","alt":"사티아 인센스 스틱 옐로우 박스"}],"options":[{"name":"레인 포레스트 15g×3p","img":0,"price":5030,"note":"우디·스파이시"}],"optionNote":"같은 쿠팡 상품에 골든에라·스위트바닐라·내추럴 산달 등 24가지 향 옵션이 있어요(굿Buy 옵션 목록 기준).","specs":[["구성","15g × 3팩"],["향","우디 · 숲 · 스파이시 (샌달우드 오일, 라임 오일)"],["원산지","인도 · Shrinivas Sugandhalaya LLP"],["인증","KC 인증 CB20-12-0655"],["옵션","전체 24가지 향"]],"pros":["5천 원대로 15g 3팩 — 부담 없이 사티아 명품 향을 맛볼 수 있어요","비 온 뒤 숲을 걷는 듯한 우디·스파이시 향이 공간 분위기를 정리해 줘요","요리 기름내·장마철 꿉꿉한 냄새를 덮어 주는 데 효과가 좋다는 평이 많아요","리뷰 3,200개 이상 쌓인 인센스 스테디셀러"],"cons":["연기가 꽤 나는 편이라 창문을 열고 환기가 필수예요","향 호불호가 있어요 — 레인 포레스트가 안 맞는다는 리뷰도 있어요","어린이·반려동물이 닿지 않는 곳에서 써야 해요","홀더·재떨이는 따로 준비해야 해요"],"bars":[["향","숲 향이에요",84],["연기","많은 편이에요",46],["가격","저렴해요",92],["지속력","적당해요",80]],"reviews":[{"name":"tkd*******","date":"2026.12.11","rating":5,"option":"레인 포레스트","tag":"한달미만","text":"포레스트 레인 이름처럼 비 내리는 숲에 있는 듯한 향이에요. 생각보다 더 은은해서 좋았어요.","helpful":57},{"name":"let*****","date":"2026.02.10","rating":5,"option":"레인 포레스트","tag":"한달이상사용","text":"음식 냄새나 장마철 꿉꿉한 냄새를 잡는 데는 정말 직빵이에요. 다만 연기가 많은 편이라 창문을 조금 열고 피우는 걸 추천해요.","helpful":44},{"name":"myj*****","date":"2023.11.30","rating":4,"option":"레인 포레스트","tag":"한달이상사용","text":"샌달·트리 오브 라이프·드래곤스 블러드가 취향에 잘 맞았어요. 레인 포레스트는 제 기준엔 조금 안 맞았네요.","helpful":29}],"url":"https://www.coupang.com/vp/products/7123835544?itemId=19010791350&vendorItemId=86135489535"},{"id":"incense_kundal","rank":8,"cat":"incense","catKo":"인센스 · 향","catEn":"INCENSE & SCENT","title":"쿤달 아로마 필로우 미스트 150ml, 편백향, 1개","short":"쿤달 아로마 필로우 미스트 편백향 150ml","mood":"베개에 칙, 잠자기 전 편백 향","price":10900,"priceNote":"타이밍 12/20 10,900원","reviewCount":1615,"rating":4.5,"ratingApprox":false,"delivery":"로켓배송","tags":["로켓배송","BEST","트렌드"],"bestBadge":"MD 추천","images":[{"src":"assets/products/08_main.jpg","label":"제품 컷","alt":"쿤달 아로마 필로우 미스트 편백향 150ml"},{"src":"assets/products/08_g1.jpg","label":"공식 스튜디오 컷","alt":"쿤달 아로마 필로우 미스트 공식 스튜디오 컷"},{"src":"assets/products/08_g2.jpg","label":"침구 위 두 병","alt":"침구 위에 놓인 쿤달 필로우 미스트 두 병"},{"src":"assets/products/08_g3.jpg","label":"한 병 클로즈업","alt":"쿤달 필로우 미스트 한 병 클로즈업"}],"options":[{"name":"편백향 150ml","img":0,"price":10900,"note":"편백수 68%"}],"optionNote":"쿤달 필로우 미스트는 편백향 외에 자스민우디·프렌치라벤더·허브민트·바질앤시트러스 향도 있어요(리뷰 기준).","specs":[["용량","150ml"],["주성분","편백수 68% · 식물유래 성분 98.5%"],["에탄올","사탕수수 발효주정 식물성 에탄올"],["테스트","6가지 성분 무첨가 · 탈취 99% · 정전기 방지"],["사용","베개·침구·커튼에 분사 (피부 직접 분사 금지)"]],"pros":["정제수 대신 편백수 68% — 숲속에서 자는 듯한 쌉싸름한 편백 향","분사력이 안개처럼 미세해서 침구에 골고루 퍼져요","탈취·정전기 방지 테스트까지 끝나 잠옷·이불 관리에도 좋아요","잠들기 전 뿌리는 행위 자체가 수면 루틴 신호가 돼요"],"cons":["향 호불호가 있어요 — 다른 향(자스민우디)은 남성 스킨향 같다는 평도 있어요","향이 좋아 자주 뿌리면 150ml가 금방 줄어요","배송 직후 알코올 냄새가 날 수 있어 2~3일 두고 쓰는 게 좋아요","피부에 직접 뿌리지 말고 섬유에만 사용해야 해요"],"bars":[["향","숲향 좋아요",86],["분사력","미세해요",88],["지속력","반나절",78],["용량","150ml",70]],"reviews":[{"name":"숨은고수**","date":"2024.02.24","rating":5,"option":"편백향","tag":"한달이상사용","text":"달달함은 없고 시원하고 숲속에서 자는 느낌! 섬유탈취제가 아니라서 잠들기 전까지만 은은하게 풍겨요.","helpful":88},{"name":"침구요정**","date":"2021.05.08","rating":5,"option":"편백향","tag":"한달이상사용","text":"분사력이 안개처럼 미세해서 침구에 전체적으로 골고루 뿌려져요. 한 번만 뿌려도 다음 날까지 향이 은은하게 가요.","helpful":73},{"name":"새벽3시**","date":"2023.12.02","rating":4,"option":"편백향","tag":"한달미만","text":"배송 직후엔 알코올 냄새가 나서 2~3일 두고 썼어요. 그 뒤에는 정말 좋은 편백 향이 났어요.","helpful":41}],"url":"https://www.coupang.com/vp/products/1721625864?itemId=11133651244&vendorItemId=78593111336"},{"id":"sleep_mask","rank":9,"cat":"sleep","catKo":"수면 소품","catEn":"SLEEP GOODS","title":"닥터김강 아이슬리핑 프리미엄 실크 수면안대, BLACK (BLACK1068027)","short":"닥터김강 아이슬리핑 프리미엄 실크 수면안대","mood":"불 꺼도 남는 빛을 가려 주는 실크 한 겹","price":7990,"priceNote":"타이밍 12/20 7,990원 · 다나와 7,990원","reviewCount":8062,"rating":4.5,"ratingApprox":false,"delivery":"로켓배송","tags":["로켓배송","BEST","스테디셀러"],"bestBadge":"스테디셀러","images":[{"src":"assets/products/09_main.jpg","label":"BLACK 착용","alt":"닥터김강 실크 수면안대 BLACK을 착용한 모습"},{"src":"assets/products/09_black_2.jpg","label":"BLACK + 케이스","alt":"닥터김강 실크 수면안대 BLACK과 케이스"},{"src":"assets/products/09_navy.jpg","label":"BLACK · NAVY 구성","alt":"닥터김강 실크 수면안대 BLACK과 NAVY"},{"src":"assets/products/09_navy_2.jpg","label":"NAVY 착용","alt":"닥터김강 실크 수면안대 NAVY를 착용한 모습"},{"src":"assets/products/09_black_3.jpg","label":"BLACK 클로즈업","alt":"닥터김강 실크 수면안대 BLACK 착용 클로즈업"}],"options":[{"name":"BLACK","img":0,"price":7990,"note":"BLACK1068027"},{"name":"NAVY","img":3,"price":7990,"note":"네이비 컬러"}],"optionNote":"BLACK·NAVY 두 가지 컬러로 판매 중이에요(네이버 가격비교 12/20 기준). 옵션을 누르면 해당 컬러 사진으로 바뀝니다.","specs":[["크기","가로 20cm × 세로 9.5cm"],["무게","약 12g"],["소재","외부 실크 100% · 내부 폴리에스터 100%"],["밴드","뒤끈 길이 조절 가능"],["세탁","손세탁 권장 · 세탁망 사용 가능"]],"pros":["실크 특유의 부드러운 촉감 — 눈가가 답답하지 않아요","12g 초경량이라 얼굴에 올려둔 무게감이 거의 없어요","뒤끈 길이 조절이 돼서 머리 큰 남성도 널널하게 쓸 수 있어요","리뷰 8,000개 이상 · 7,990원의 가성비 스테디셀러"],"cons":["코 밑으로 빛이 약간 새어 들어온다는 리뷰가 있어요","옆으로 누우면 안대가 밀리거나 뜰 수 있어요","100% 암막 제품은 아니에요","밴드 연결 고리가 얼굴 옆에 자국을 남길 수 있어요"],"bars":[["촉감","부드러워요",92],["차광","잘 가려요",80],["무게","가벼워요",90],["밀착","옆으로 누르면 뜸",56]],"reviews":[{"name":"세번째**","date":"2025.02.03","rating":5,"option":"BLACK","tag":"한달이상사용","text":"이 제품으로 세 번째 구매예요. 머리 둘레가 큰 남편도 길이 조절해서 널널하게 쓰고, 빛도 잘 가려줍니다.","helpful":131},{"name":"교대근무**","date":"2024.08.24","rating":4,"option":"BLACK","tag":"한달이상사용","text":"촉감은 정말 부드러워요. 다만 코 밑으로 빛이 조금 들어오고, 뒤척이면 안대가 돌아가 있어요.","helpful":64},{"name":"여행가**","date":"2025.06.09","rating":5,"option":"BLACK","tag":"한달미만","text":"가볍고 포근해서 잠들기 전 불편함이 없어요. 여행 갈 때도 챙겨 가는 필수품이 됐어요.","helpful":47}],"url":"https://www.coupang.com/vp/products/2121866430?itemId=3600894968&vendorItemId=71586608577"},{"id":"sleep_pillow","rank":10,"cat":"sleep","catKo":"수면 소품","catEn":"SLEEP GOODS","title":"무로 무중력 경추베개 + 커버 + 세탁망 세트, 네이비, 1개 (53×30×7~14cm)","short":"무로 무중력 경추베개 + 커버 + 세탁망 세트","mood":"목 아래를 받쳐 주는 무중력 경추베개","price":23900,"priceNote":"굿Buy 12/20 23,900원 (1개 기준) · 2개 세트 47,800원","reviewCount":18806,"rating":4.5,"ratingApprox":false,"delivery":"로켓배송","tags":["로켓배송","BEST","MD추천"],"bestBadge":"MD 추천","images":[{"src":"assets/products/10_main.jpg","label":"베개 + 박스","alt":"박스에서 꺼낸 무로 무중력 경추베개"},{"src":"assets/products/10_g1.jpg","label":"사용 컷 1","alt":"무로 무중력 경추베개를 베고 잠든 모습"},{"src":"assets/products/10_g2.jpg","label":"사용 컷 2","alt":"무로 무중력 경추베개에 누운 옆모습"},{"src":"assets/products/10_g3.jpg","label":"구성 다이어그램","alt":"무로 무중력 경추베개 구성 다이어그램"}],"options":[{"name":"1개 (23,900원)","img":0,"price":23900,"note":"53×30×7~14cm"},{"name":"2개 세트 (47,800원)","img":0,"price":47800,"note":"1개당 23,900원"}],"specs":[["크기","53 × 30 × 7~14cm"],["충전재","마이크로 에어비즈볼"],["커버","폴리에스터 (지퍼형)"],["구성","경추베개 + 커버 + 세탁망"],["세탁","커버 씌운 채 세탁망에 넣어 통세탁 · 약한 코스"]],"pros":["목부터 어깨까지 빈틈없이 받쳐 주는 지지력 — 아침 목덜미 통증이 줄었다는 평이 많아요","에어비즈볼이 머리 움직임에 따라 흘러 7~14cm 높이를 자연스럽게 맞춰 줘요","커버를 씌운 채 세탁망에 통째로 세탁 — 빨리 말라서 위생 관리가 편해요","리뷰 1만 8천 개 이상의 베스트셀러, 커버·세탁망까지 세트"],"cons":["낮은 베개에 익숙하면 처음 며칠 높게 느껴질 수 있어요","오래 쓰면 살짝 퍼지고 세탁할 때마다 미세하게 부피가 줄 수 있어요","네이비 컬러는 먼지·반려동물 털이 잘 보여요","솜 베개에서 적응하는 데 시간이 걸릴 수 있어요"],"bars":[["지지력","좋아요",88],["세탁","편해요",90],["높이","조절돼요",82],["적응","며칠 걸려요",64]],"reviews":[{"name":"직장인**","date":"2025.04.21","rating":5,"option":"1개","tag":"한달이상사용","text":"아침마다 목이 뻐근했는데 베개를 바꾸고 확실히 줄었어요. 커버 씌운 채 세탁망에 넣어 빨아도 금방 마릅니다.","helpful":152},{"name":"목디스크**","date":"2025.02.16","rating":5,"option":"1개","tag":"한달이상사용","text":"에어비즈볼이 있어서 어떤 자세로 자도 목이 편해요. 설명서대로 세탁망에 넣어 약하게 빨면 부푸는 것도 덜해요.","helpful":97},{"name":"낮은베개파**","date":"2024.11.30","rating":4,"option":"1개","tag":"한달이상사용","text":"처음엔 좀 높게 느껴졌어요. 하루 이틀 적응하니 괜찮아졌고 커버·세탁망이 같이 오는 게 편하네요.","helpful":58}],"url":"https://www.coupang.com/vp/products/147763498?itemId=18204414936&vendorItemId=5286811244"}];</script>
+<script>window.PRODUCTS = [];</script>
 <script>
 /* 새벽잡화점 (dawnselect.com) — 프론트엔드 인터랙션
  * · 회원가입/로그인 계정, 찜, 최근 본 상품, 내가 쓴 리뷰, 오늘 방문 횟수는
@@ -802,21 +795,11 @@ main{display:block;padding-bottom:26px}
     newRating: 0, authTab: 'login'
   };
 
-  var HERO = [
-    { eyebrow: 'WINTER COLLECTION 2026', title: '겨울 밤, 빛 하나로<br>방의 온도가 달라집니다', sub: '무드등 · 단스탠드 베스트 10선', cta: '무드등 보기', cat: 'mood', img: 'assets/products/04_g1.jpg', alt: '협탁 위에 켜 둔 따뜻한 무드등' },
-    { eyebrow: 'SLEEP ROUTINE', title: '잠들기 전 1분,<br>편백 향 루틴', sub: '쿤달 아로마 필로우 미스트 · 사티아 인센스', cta: '수면 소품 보기', cat: 'sleep', img: 'assets/products/08_g2.jpg', alt: '침구 위에 놓인 쿤달 필로우 미스트 두 병' },
-    { eyebrow: 'HOT ITEM · 리뷰 1,691', title: '뒤집으면 타이머가<br>시작되는 8cm 수면등', sub: '홈플래닛 LED 수면 무드등', cta: '상세 보기', pid: 'mood_sleep', img: 'assets/products/01_main.jpg', alt: '책 위에 올려둔 홈플래닛 LED 수면 무드등' }
-  ];
+  var HERO = [];
   var heroIdx = 0;
   var heroTimer = null;
 
-  var BEST_CIRCLES = [
-    { id: 'stand_reto', badge: '스테디셀러', label: '레토 갓 스탠드' },
-    { id: 'mood_sleep', badge: 'HOT', label: '홈플래닛 수면등' },
-    { id: 'sleep_mask', badge: '스테디셀러', label: '실크 수면안대' },
-    { id: 'mood_toast', badge: '트렌드', label: '토스트 무드등' },
-    { id: 'sleep_pillow', badge: 'MD 추천', label: '무중력 경추베개' }
-  ];
+  var BEST_CIRCLES = [];
 
   var HEART = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>';
   var HEART_FILL = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>';
@@ -976,7 +959,13 @@ main{display:block;padding-bottom:26px}
     var qnote = $('#recQueryNote');
     if (qnote) qnote.textContent = (state.query ? '“' + state.query + '” 검색 결과 · ' : '') + (state.tabCat === 'all' ? '전체' : (P.filter(function (p) { return p.cat === state.tabCat; })[0] || {}).catKo || '');
     if (!list.length) {
-      grid.innerHTML = '<div class="empty"><b>검색 결과가 없어요.</b><p>다른 키워드로 찾아보거나 <button type="button" class="link" data-short="all">전체 상품 보기</button></p></div>';
+      if (!P.length) {
+        grid.innerHTML = '<div class="empty empty-lineup"><b>새 라인업 준비 중입니다 · 곧 통일된 추천템으로 채워집니다</b></div>';
+      } else if (state.query) {
+        grid.innerHTML = '<div class="empty"><b>검색 결과가 없어요.</b><p>다른 키워드로 찾아보거나 <button type="button" class="link" data-short="all">전체 상품 보기</button></p></div>';
+      } else {
+        grid.innerHTML = '<div class="empty"><b>이 카테고리에는 아직 상품이 없어요.</b><p>다른 카테고리를 골라 보세요.</p></div>';
+      }
       return;
     }
     grid.innerHTML = list.map(function (p) { return cardHTML(p); }).join('');
@@ -1360,6 +1349,11 @@ main{display:block;padding-bottom:26px}
     var input = $('#searchInput');
     if (!drop || !input) return;
     var q = (state.query || '').trim();
+    if (!P.length) {
+      drop.innerHTML = '<p class="sd-empty">새 라인업 준비 중입니다 · 곧 통일된 추천템으로 채워집니다.</p>';
+      drop.hidden = false;
+      return;
+    }
     if (!q) {
       drop.innerHTML = '<p class="sd-title">인기 검색어</p><div class="sd-chips">' +
         ['무드등', '단스탠드', '인센스', '수면 소품', '토스트', '수면안대'].map(function (w) { return '<button type="button" data-sd-kw="' + w + '">' + w + '</button>'; }).join('') + '</div>';
@@ -1574,6 +1568,11 @@ main{display:block;padding-bottom:26px}
 
   // ---------- init ----------
   function init() {
+    var hasP = P.length > 0;
+    ['secHero', 'secQuick', 'secBestCircle', 'secBest'].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.hidden = !hasP;
+    });
     renderHero();
     bindHero();
     renderBestRow();
@@ -1598,7 +1597,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
 </script>
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"새벽잡화점","alternateName":"DAWN SELECT","url":"https://dawnselect.com/","inLanguage":"ko","description":"새벽잡화점(DAWN SELECT) — 빛과 무드를 고르는 작은 셀렉트샵. 무드등·단스탠드·인센스·수면 소품 열 가지를 화사한 화이트 갤러리로 담았습니다."}
+{"@context":"https://schema.org","@type":"WebSite","name":"새벽잡화점","alternateName":"DAWN SELECT","url":"https://dawnselect.com/","inLanguage":"ko","description":"새벽잡화점(DAWN SELECT) — 빛과 무드를 고르는 작은 셀렉트샵. 지금은 새 라인업 준비 중입니다. 곧 통일된 추천템으로 채워집니다."}
 </script>
 </body>
 </html>
