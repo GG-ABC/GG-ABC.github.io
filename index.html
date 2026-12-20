@@ -1,22 +1,20 @@
 <!doctype html>
 <!--
-  새벽잡화점 · dawnselect.com — 시안 1 · 에디토리얼 셀렉트샵형 (2026-12-20)
-  · 상단: 브랜드 타이틀 + 한 줄 큐레이션 소개 + 갈래 탭(스티키). 채널 링크는 푸터로 이동
-  · 진열대: 화이트 페이퍼 컨테이너 · 2~5열 그리드 · 카드별 톤/프레임/비율 변주 · [자세히][상품 보기]
-  · 상세 모달: 한 줄 핵심 + 실사용 체크포인트 3가지 + 맨 아래 '사용 메모 더 보기 →'
+  새벽잡화점 · dawnselect.com — 새 콘셉트 준비 중 클린 페이지 (2026-12-20)
+  · 갈래: 전체 · 무드등 · 단스탠드 · 인센스 · 수면 소품
+  · 기존 상품 전부 내림. 새 10종 링크가 준비되는 대로 100% 교체 진열.
   · Google AdSense(ca-pub-2109565681802973) · Search Console 확인 메타 · PWA 링크 유지
 -->
-
 <html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>새벽잡화점 · 매일 밤 고른 작은 생활 잡화</title>
-<meta name="description" content="새벽잡화점(DAWN SELECT) — 매일 밤 리뷰를 뜯어보고 고른 작은 생활 잡화를 진열해 두는 온라인 잡화점. 겨울 자취·크리스마스·홈파티·선물을 위한 진열대.">
+<title>새벽잡화점 · 밤과 새벽, 방의 분위기와 잠자리를 고르는 작은 셀렉트샵</title>
+<meta name="description" content="새벽잡화점(DAWN SELECT) — 밤과 새벽, 방의 분위기와 잠자리를 고르는 작은 셀렉트샵. 무드등·단스탠드·인센스·수면 소품을 새로 고르고 있습니다.">
 <meta name="theme-color" content="#1c1714">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta property="og:title" content="새벽잡화점 · 매일 밤 고른 작은 생활 잡화">
-<meta property="og:description" content="매일 밤 리뷰를 뜯어보고 고른 작은 생활 잡화. 겨울 자취·크리스마스·홈파티·선물을 위한 진열대.">
+<meta property="og:title" content="새벽잡화점 · 밤과 새벽, 방의 분위기와 잠자리를 고르는 작은 셀렉트샵">
+<meta property="og:description" content="새벽잡화점(DAWN SELECT) — 밤과 새벽, 방의 분위기와 잠자리를 고르는 작은 셀렉트샵. 무드등·단스탠드·인센스·수면 소품을 새로 고르고 있습니다.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="새벽잡화점">
 <meta name="twitter:card" content="summary_large_image">
@@ -44,17 +42,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Nanum+Myeongjo:wght@400;700;800&display=swap">
 <style>
-/* ============================================================================
-   새벽잡화점 v4 (2026-12-20) — 시안 1 · 에디토리얼 셀렉트샵형
-   · 상단: 브랜드 타이틀 + 한 줄 큐레이션 소개 + 갈래 탭(스티키). 채널 링크는 푸터로 이동
-   · 진열대: 화이트 페이퍼 컨테이너 · 2~5열 그리드 · 카드별 프레임/비율/톤 변주
-   · 상세: 편집숍 상품 설명형 모달 — 한 줄 핵심 · 실사용 체크포인트 3가지 · 사용 메모 링크
-   ============================================================================ */
 :root {
-  color-scheme: dark;
   --night: #1c1714;
   --night-deep: #16110e;
-  --night-soft: #241d18;
   --paper: #ffffff;
   --paper-soft: #f7f3ec;
   --line: #ece4d8;
@@ -62,8 +52,6 @@
   --ink-2: #5d5348;
   --ink-3: #8a7e6f;
   --cream: #f4ede2;
-  --cream-2: #c9baa5;
-  --cream-3: #9b8d7b;
   --amber: #f2b25c;
   --amber-deep: #a8641c;
   --sans: 'IBM Plex Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
@@ -72,241 +60,85 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; background: var(--night-deep); }
 body {
-  margin: 0;
-  min-height: 100vh;
-  color: var(--cream);
-  font-family: var(--sans);
-  font-size: 15px;
-  line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
-  word-break: keep-all;
-  overflow-wrap: break-word;
+  margin: 0; min-height: 100vh; color: var(--cream);
+  font-family: var(--sans); font-size: 15px; line-height: 1.6;
+  -webkit-font-smoothing: antialiased; word-break: keep-all; overflow-wrap: break-word;
   background: transparent;
 }
-/* 은은한 새벽 골목 배경 (블러 + 어둡게) */
 body::before {
-  content: '';
-  position: fixed;
-  inset: -24px;
-  z-index: -2;
+  content: ''; position: fixed; inset: -24px; z-index: -2;
   background: url('assets/dawn-alley.jpg') center 40% / cover no-repeat;
-  filter: blur(2px) brightness(1.55) saturate(1);
-  opacity: .9;
-  transform: scale(1.03);
-  pointer-events: none;
+  filter: blur(2px) brightness(1.55) saturate(1); opacity: .9; transform: scale(1.03); pointer-events: none;
 }
 body::after {
-  content: '';
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
+  content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none;
   background:
     radial-gradient(70% 42% at 50% 24%, rgba(246, 186, 104, .20) 0%, rgba(246, 186, 104, 0) 66%),
     linear-gradient(180deg, rgba(24, 19, 15, .46) 0%, rgba(27, 22, 18, .64) 40%, rgba(22, 17, 14, .92) 100%);
 }
-body.modal-open { overflow: hidden; }
-h1, h2, h3, h4, p, ol { margin: 0; }
-ul { margin: 0; padding: 0; list-style: none; }
+h1, h2, h3, h4, p, ul, ol { margin: 0; }
+ul { padding: 0; list-style: none; }
 a { color: inherit; }
 button { font: inherit; color: inherit; }
-img { display: block; max-width: 100%; }
 .skip { position: absolute; left: -9999px; top: 0; z-index: 99; background: #fff; color: #1c1713; padding: 10px 16px; border-radius: 0 0 10px 0; font-weight: 600; }
 .skip:focus { left: 0; }
 
-/* ------------------------------------------------------------ 마스트헤드 */
-.masthead { padding: 46px 20px 24px; text-align: center; }
+/* ── 마스트헤드 ── */
+.masthead { padding: 52px 20px 24px; text-align: center; }
 .masthead-wordmark { font-size: 10.5px; font-weight: 600; letter-spacing: .38em; text-indent: .38em; color: #c7b69d; }
-.masthead-title {
-  margin-top: 12px; padding-left: .14em;
-  font-family: var(--serif); font-weight: 800; font-size: 36px; line-height: 1.12;
-  letter-spacing: .14em; color: #f8f1e4; text-shadow: 0 2px 26px rgba(0, 0, 0, .42);
-}
-.masthead-intro { margin-top: 11px; font-size: 13px; font-weight: 400; letter-spacing: .02em; color: #d8c9b4; }
+.masthead-title { margin-top: 12px; padding-left: .14em; font-family: var(--serif); font-weight: 800; font-size: 38px; line-height: 1.12; letter-spacing: .14em; color: #f8f1e4; text-shadow: 0 2px 26px rgba(0, 0, 0, .42); }
+.masthead-intro { margin-top: 12px; font-size: 13px; font-weight: 400; letter-spacing: .02em; color: #d8c9b4; }
 
-/* ------------------------------------------------------ 갈래 탭 (스티키) */
-.gnav {
-  position: sticky; top: 0; z-index: 50;
-  background: rgba(20, 16, 13, .62);
-  -webkit-backdrop-filter: blur(16px) saturate(1.1); backdrop-filter: blur(16px) saturate(1.1);
-  border-top: 1px solid rgba(244, 237, 226, .09);
-  border-bottom: 1px solid rgba(244, 237, 226, .10);
-}
+/* ── 갈래 탭 (스티키) ── */
+.gnav { position: sticky; top: 0; z-index: 50; background: rgba(20, 16, 13, .62); -webkit-backdrop-filter: blur(16px) saturate(1.1); backdrop-filter: blur(16px) saturate(1.1); border-top: 1px solid rgba(244, 237, 226, .09); border-bottom: 1px solid rgba(244, 237, 226, .10); }
 .gnav-inner { max-width: 1080px; margin: 0 auto; padding: 0 10px; display: flex; justify-content: center; gap: 2px; overflow-x: auto; scrollbar-width: none; }
 .gnav-inner::-webkit-scrollbar { display: none; }
-.gnav-btn {
-  position: relative; flex: none; border: 0; background: none; cursor: pointer;
-  padding: 15px 14px 13px; border-bottom: 2px solid transparent;
-  font-family: var(--sans); font-size: 13.5px; font-weight: 500; letter-spacing: .02em;
-  color: rgba(244, 237, 226, .58); white-space: nowrap;
-  transition: color .18s ease, border-color .18s ease;
-}
+.gnav-btn { position: relative; flex: none; border: 0; background: none; cursor: pointer; padding: 15px 14px 13px; border-bottom: 2px solid transparent; font-family: var(--sans); font-size: 13.5px; font-weight: 500; letter-spacing: .02em; color: rgba(244, 237, 226, .58); white-space: nowrap; transition: color .18s ease, border-color .18s ease; }
 .gnav-btn:hover { color: #f4ede2; }
 .gnav-btn[aria-pressed="true"] { color: #fff; font-weight: 600; border-bottom-color: var(--amber); }
 .gnav-btn:focus-visible { outline: 2px solid var(--amber); outline-offset: -3px; }
 
-/* --------------------------------------------------------- 진열대 컨테이너 */
-.shelf {
-  --accent: #a8641c; --accent-soft: #f7f1e7;
-  position: relative; max-width: 1080px; width: calc(100% - 28px);
-  margin: 18px auto 0; padding: 32px 14px 20px;
-  background: var(--paper); color: var(--ink);
-  border-radius: 28px;
-  box-shadow: 0 26px 64px rgba(0, 0, 0, .46);
-}
-.xmas-shelf { --accent: #9c4038; --accent-soft: #f8ece7; border: 1px solid rgba(242, 178, 92, .34); }
-.winter-shelf { --accent: #405f7a; --accent-soft: #eaf0f5; border: 1px solid rgba(108, 148, 184, .36); }
-.top-shelf { --accent: #a8641c; --accent-soft: #f7f1e7; }
+/* ── 진열대 (페이퍼 컨테이너) ── */
+.shelf { position: relative; max-width: 1080px; width: calc(100% - 28px); margin: 18px auto 0; padding: 34px 16px 22px; background: var(--paper); color: var(--ink); border-radius: 28px; box-shadow: 0 26px 64px rgba(0, 0, 0, .46); }
 .shelf-head { text-align: center; padding: 0 8px; }
-.shelf-kicker { font-size: 10px; font-weight: 700; letter-spacing: .24em; color: var(--accent); }
-.shelf-title { margin-top: 8px; font-family: var(--serif); font-weight: 800; font-size: 22px; line-height: 1.34; letter-spacing: .005em; color: var(--ink); word-break: keep-all; }
-.shelf-sub { margin-top: 8px; font-size: 12px; font-weight: 400; color: var(--ink-3); line-height: 1.65; }
+.shelf-kicker { font-size: 10px; font-weight: 700; letter-spacing: .24em; color: var(--amber-deep); }
+.shelf-title { margin-top: 10px; font-family: var(--serif); font-weight: 800; font-size: 23px; line-height: 1.34; color: var(--ink); }
+.shelf-sub { margin-top: 10px; font-size: 12.5px; color: var(--ink-3); line-height: 1.7; }
 
-/* 작은 탭 필터 */
-.tabs { display: flex; justify-content: center; gap: 2px; width: max-content; max-width: 100%; margin: 16px auto 0; padding: 4px; background: #f4efe7; border-radius: 999px; }
-.tab {
-  border: 0; background: none; cursor: pointer; white-space: nowrap;
-  padding: 7px 19px; border-radius: 999px;
-  font-family: var(--sans); font-size: 12.5px; font-weight: 500; color: #6b6155;
-  transition: background .18s ease, color .18s ease;
+/* 갈래 카드 4장 */
+.cat-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 22px; }
+.cat-card {
+  position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 4px;
+  width: 100%; text-align: left; cursor: pointer; appearance: none;
+  padding: 16px 16px 14px; border-radius: 18px; border: 1px solid #ece4d8; background: var(--paper-soft);
+  transition: border-color .18s ease, background .18s ease, box-shadow .18s ease, transform .12s ease;
 }
-.tab:hover { color: var(--ink); }
-.tab[aria-pressed="true"] { background: var(--night); color: #fff; font-weight: 600; }
-.tab:focus-visible { outline: 2px solid var(--accent, var(--amber-deep)); outline-offset: 2px; }
+.cat-card:hover { border-color: #d9c9b2; background: #fbf8f3; }
+.cat-card:active { transform: scale(.99); }
+.cat-card[aria-pressed="true"] { background: #fff; border-color: var(--amber-deep); box-shadow: 0 10px 26px rgba(168, 100, 28, .12); }
+.cat-card:focus-visible { outline: 2px solid var(--amber-deep); outline-offset: 2px; }
+.cat-top { display: flex; align-items: center; gap: 8px; }
+.cat-no { font-family: var(--serif); font-weight: 800; font-size: 12px; letter-spacing: .06em; color: var(--amber-deep); }
+.cat-en { font-size: 9.5px; font-weight: 700; letter-spacing: .16em; color: var(--ink-3); }
+.cat-status { margin-left: auto; font-size: 10px; font-weight: 600; letter-spacing: .04em; color: var(--amber-deep); background: rgba(242, 178, 92, .14); padding: 3px 9px; border-radius: 999px; }
+.cat-name { font-family: var(--serif); font-weight: 800; font-size: 20px; letter-spacing: .01em; color: var(--ink); }
+.cat-line { font-size: 12.5px; color: var(--ink-2); line-height: 1.6; }
+.cat-soon { margin-top: 4px; font-size: 11px; color: var(--ink-3); line-height: 1.5; }
+.cat-soon b { font-weight: 600; color: #9a8a76; margin-right: 5px; }
 
-/* 상품 그리드 */
-.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 12px; margin-top: 20px; align-items: stretch; }
-.p-card { display: flex; flex-direction: column; min-width: 0; }
-.p-card[hidden] { display: none; }
-.p-media { min-width: 0; }
+.shelf-note { margin: 18px 4px 0; padding: 12px 14px; border-radius: 14px; background: #f7f1e7; font-size: 12px; line-height: 1.65; color: var(--ink-2); }
+.shelf-note b { color: var(--amber-deep); }
 
-/* 카드 이미지 프레임 — 카드마다 다르게(풀블리드 / 톤 매트 / 테두리 액자) */
-.p-img {
-  display: block; position: relative; overflow: hidden; text-decoration: none;
-  background: var(--tone, #f4efe7);
-}
-.p-img img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: var(--pos, 50% 50%); transition: transform .7s cubic-bezier(.2, .7, .2, 1); }
-.p-img:hover img { transform: scale(1.035); }
-.p-img:focus-visible { outline: 2px solid var(--accent, var(--amber-deep)); outline-offset: 4px; }
-.fr-bleed { aspect-ratio: var(--ar, 1 / 1); border-radius: 12px; }
-.fr-mat { aspect-ratio: var(--ar, 1 / 1); border-radius: 16px; padding: 8%; box-shadow: inset 0 0 0 1px rgba(28, 23, 19, .05); }
-.fr-mat img { object-fit: contain; object-position: 50% 50%; }
-.fr-mat:hover img { transform: scale(1.03); }
-.fr-print { aspect-ratio: var(--ar, 1 / 1); border-radius: 12px; padding: 5px; background: var(--tone, #efe8dc); }
-.fr-print img { border-radius: 8px; }
+/* 세 가지 약속 */
+.promise { margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--line); }
+.promise-title { text-align: center; font-size: 10px; font-weight: 700; letter-spacing: .22em; color: var(--amber-deep); }
+.promise-list { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 14px; }
+.promise-item { padding: 14px 15px; border-radius: 16px; background: #fff; border: 1px solid var(--line); }
+.promise-item b { display: block; font-family: var(--serif); font-size: 15px; font-weight: 800; color: var(--ink); }
+.promise-item span { display: block; margin-top: 4px; font-size: 12px; line-height: 1.65; color: var(--ink-2); }
+.disc { margin: 18px 4px 0; font-size: 10.5px; line-height: 1.7; color: var(--ink-3); }
 
-.p-info { flex: 1; display: flex; flex-direction: column; padding: 11px 2px 0; }
-.p-mood {
-  font-size: 11.5px; font-weight: 600; line-height: 1.5; letter-spacing: .005em; color: var(--accent);
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
-}
-.p-name { margin-top: 4px; font-size: 13.5px; font-weight: 600; line-height: 1.42; letter-spacing: -.01em; color: #1e1813; word-break: keep-all; }
-.p-name a { text-decoration: none; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.p-name a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: #c9bba7; }
-.p-name a:focus-visible { outline: 2px solid var(--accent, var(--amber-deep)); outline-offset: 2px; border-radius: 3px; }
-.p-price { margin-top: 6px; display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 6px; }
-.p-price b { font-size: 15.5px; font-weight: 700; letter-spacing: -.01em; color: var(--ink); white-space: nowrap; }
-.p-price small { font-size: 10.5px; font-weight: 400; color: var(--ink-3); }
-.p-act { margin-top: auto; padding-top: 11px; display: flex; gap: 6px; }
-.p-detail, .p-buy {
-  flex: 1 1 0; min-width: 0; height: 34px; padding: 0 4px;
-  display: inline-flex; align-items: center; justify-content: center; gap: 3px;
-  border-radius: 10px; font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: .01em;
-  white-space: nowrap; text-decoration: none; cursor: pointer;
-  transition: background .18s ease, border-color .18s ease, color .18s ease;
-}
-.p-detail { background: #f5f1ea; border: 1px solid #e6decf; color: #55493d; }
-.p-detail:hover { background: #eee7db; color: var(--ink); }
-.p-buy { background: #fff; border: 1px solid #d6c9b6; color: var(--ink); }
-.p-buy:hover { border-color: var(--ink); background: #fbf8f2; }
-.p-buy span { font-size: 10.5px; color: var(--ink-3); }
-.p-detail:focus-visible, .p-buy:focus-visible { outline: 2px solid var(--accent, var(--amber-deep)); outline-offset: 2px; }
-
-.disc { margin: 16px 6px 0; font-size: 10.5px; line-height: 1.7; color: var(--ink-3); }
-
-/* ------------------------------------------------------------ 상세 바텀시트 */
-.sheet-backdrop {
-  position: fixed; inset: 0; z-index: 80;
-  display: flex; align-items: flex-end; justify-content: center;
-  background: rgba(12, 9, 7, .64);
-  -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
-  opacity: 0; transition: opacity .22s ease;
-}
-.sheet-backdrop[hidden] { display: none; }
-.sheet-backdrop.is-open { opacity: 1; }
-.sheet {
-  position: relative; width: 100%; max-width: 460px;
-  max-height: 90vh; max-height: 90dvh;
-  display: flex; flex-direction: column; overflow: hidden;
-  background: #fff; color: var(--ink);
-  border-radius: 26px 26px 0 0;
-  box-shadow: 0 -12px 50px rgba(0, 0, 0, .42);
-  transform: translateY(34px);
-  transition: transform .3s cubic-bezier(.2, .8, .2, 1);
-}
-.sheet-backdrop.is-open .sheet { transform: none; }
-.sheet-scroll { overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
-.sheet-close {
-  position: absolute; top: 12px; right: 12px; z-index: 5;
-  width: 36px; height: 36px; border-radius: 50%; border: 0; cursor: pointer;
-  display: grid; place-items: center;
-  background: rgba(26, 21, 17, .66); color: #fff; font-size: 15px; line-height: 1;
-  -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
-}
-.sheet-close:hover { background: rgba(26, 21, 17, .9); }
-.sheet-close:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
-.sheet-media { position: relative; width: 100%; height: 216px; background: #efe8dd; overflow: hidden; }
-.sheet-media img { width: 100%; height: 100%; object-fit: cover; object-position: var(--pos, 50% 50%); }
-.sheet-media.contain { background: #f4efe7; padding: 18px 0; }
-.sheet-media.contain img { object-fit: contain; padding: 0 24px; }
-.sheet-chip {
-  position: absolute; left: 14px; top: 14px; z-index: 2;
-  display: inline-flex; align-items: baseline; gap: 4px; line-height: 1;
-  padding: 5px 9px; border-radius: 999px;
-  background: rgba(20, 16, 13, .58); color: #fff;
-  font-size: 9.5px; font-weight: 700; letter-spacing: .12em;
-  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
-}
-.sheet-chip i { font-style: normal; font-size: 8px; font-weight: 600; letter-spacing: .12em; color: #e9c893; }
-.sheet-body { padding: 18px 20px calc(22px + env(safe-area-inset-bottom)); }
-.sheet-cat { font-size: 10.5px; font-weight: 700; letter-spacing: .16em; color: var(--amber-deep); }
-.sheet-title { margin-top: 6px; font-size: 20px; font-weight: 700; line-height: 1.36; letter-spacing: -.01em; color: var(--ink); word-break: keep-all; }
-.sheet-price { margin-top: 7px; display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 7px; }
-.sheet-price b { font-size: 19px; font-weight: 700; letter-spacing: -.01em; color: var(--ink); }
-.sheet-price small { font-size: 11px; font-weight: 400; color: var(--ink-3); }
-.sheet-line { margin-top: 10px; font-size: 13px; line-height: 1.68; color: var(--ink-2); }
-.sheet-block { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
-.sheet-label { font-size: 10.5px; font-weight: 700; letter-spacing: .14em; color: var(--amber-deep); }
-.sheet-one { margin-top: 6px; font-size: 14.5px; font-weight: 600; line-height: 1.62; color: #241d17; word-break: keep-all; }
-.sheet-check { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
-.chk-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; }
-.chk-head em { font-style: normal; font-size: 10.5px; color: var(--ink-3); }
-.chk-list { margin: 6px 0 0; padding: 0; list-style: none; }
-.chk-item { display: flex; gap: 10px; padding: 10px 0; border-top: 1px dashed var(--line); }
-.chk-item:first-child { border-top: 0; padding-top: 4px; }
-.chk-no { flex: none; width: 20px; padding-top: 1px; font-family: var(--serif); font-size: 11px; font-weight: 800; letter-spacing: .02em; color: var(--amber-deep); }
-.chk-body { min-width: 0; }
-.chk-k { display: block; font-size: 11.5px; font-weight: 700; letter-spacing: .02em; color: var(--ink); }
-.chk-body p { margin-top: 2px; font-size: 12.5px; line-height: 1.68; color: #4a4036; }
-.sheet-cta { margin-top: 16px; }
-.btn-go {
-  display: flex; align-items: center; justify-content: center; gap: 6px;
-  padding: 14px 16px; border-radius: 14px; text-decoration: none;
-  background: var(--night); color: #fff; font-size: 15px; font-weight: 600; letter-spacing: .01em;
-  box-shadow: 0 10px 22px rgba(28, 23, 19, .22);
-  transition: background .18s ease, transform .15s ease;
-}
-.btn-go span { color: var(--amber); font-size: 16px; line-height: 1; }
-.btn-go:hover { background: #2b231c; }
-.btn-go:active { transform: scale(.985); }
-.btn-go:focus-visible, .sheet-more a:focus-visible { outline: 2px solid var(--amber-deep); outline-offset: 2px; }
-.sheet-more { margin-top: 16px; text-align: center; }
-.sheet-more a { font-size: 11.5px; font-weight: 500; color: var(--ink-3); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: #cfc3b2; }
-.sheet-more a:hover { color: var(--ink); }
-.sheet-post-note { margin-top: 5px; text-align: center; font-size: 10px; line-height: 1.5; color: #a29684; }
-.sheet-disc { margin-top: 14px; font-size: 10px; line-height: 1.65; color: var(--ink-3); }
-
-/* ------------------------------------------------------------------ 푸터 */
+/* ── 푸터 ── */
 .foot { margin-top: 34px; padding: 34px 0 calc(36px + env(safe-area-inset-bottom)); border-top: 1px solid rgba(244, 237, 226, .12); background: rgba(15, 12, 10, .58); }
 .foot .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
 .foot-top { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 14px 18px; }
@@ -320,7 +152,7 @@ img { display: block; max-width: 100%; }
 .foot-channels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 11px; }
 .fch { display: flex; align-items: center; gap: 10px; min-width: 0; padding: 10px 11px; border-radius: 14px; background: rgba(255, 255, 255, .055); border: 1px solid rgba(244, 237, 226, .14); text-decoration: none; transition: background .2s ease, border-color .2s ease; }
 .fch:hover { background: rgba(255, 255, 255, .10); border-color: rgba(244, 237, 226, .26); }
-.fch:focus-visible, .foot-notes a:focus-visible, .foot-links a:focus-visible, .foot-info a:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+.fch:focus-visible, .foot-links a:focus-visible, .foot-info a:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
 .fch-ico { flex: none; width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center; color: #fff; font-family: var(--sans); font-size: 12px; font-weight: 700; letter-spacing: -.02em; }
 .fch-ico.tistory { background: #ff5b47; }
 .fch-ico.insta { background: linear-gradient(135deg, #f9a13f 0%, #e1306c 55%, #8134af 100%); }
@@ -328,63 +160,35 @@ img { display: block; max-width: 100%; }
 .fch-ico.naver { background: #03c75a; }
 .fch-t { min-width: 0; font-size: 12px; font-weight: 600; line-height: 1.35; color: #f1e9dc; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .fch-t em { display: block; font-style: normal; font-size: 10px; font-weight: 400; color: #a99b89; overflow: hidden; text-overflow: ellipsis; }
-.foot-notes { display: grid; grid-template-columns: 1fr; margin-top: 8px; }
-.foot-notes a { display: flex; align-items: baseline; gap: 8px; padding: 6px 0; font-size: 11.5px; line-height: 1.5; color: #c9baa5; text-decoration: none; border-bottom: 1px solid rgba(244, 237, 226, .06); }
-.foot-notes a:hover { color: #fff; }
-.foot-notes em { flex: none; min-width: 78px; font-style: normal; font-size: 10px; font-weight: 600; letter-spacing: .02em; color: #9a8a76; }
-.foot-soon { margin-top: 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-size: 11px; color: #b3a48f; }
-.foot-soon b { font-size: 10px; font-weight: 700; letter-spacing: .16em; color: #9a8a76; margin-right: 2px; }
-.foot-soon span { padding: 4px 10px; border-radius: 999px; border: 1px dashed rgba(244, 237, 226, .22); color: #d5c7b2; font-size: 11px; white-space: nowrap; }
-.foot-soon em { font-style: normal; color: #b39262; margin-left: 4px; font-size: 10px; }
 .foot-info { margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(244, 237, 226, .10); }
 .foot-info p { font-size: 10.5px; line-height: 1.9; color: #8d7f6d; letter-spacing: .01em; }
 .foot-info b { font-weight: 600; color: #c9baa5; }
 .foot-info a { color: #c9baa5; }
 .foot-copy { margin-top: 12px; font-size: 9.5px; letter-spacing: .08em; color: #716455; }
 
-/* --------------------------------------------------------------- 반응형 */
 @media (min-width: 620px) {
-  .masthead { padding: 60px 24px 30px; }
-  .masthead-title { font-size: 42px; }
+  .masthead { padding: 64px 24px 30px; }
+  .masthead-title { font-size: 46px; }
   .masthead-intro { font-size: 14px; }
-  .gnav-btn { font-size: 14px; padding: 16px 18px 14px; }
-  .shelf { width: calc(100% - 40px); margin-top: 24px; padding: 40px 30px 26px; border-radius: 32px; }
-  .shelf-title { font-size: 27px; }
-  .shelf-sub { font-size: 12.5px; }
-  .tabs { margin-top: 18px; }
-  .tab { padding: 8px 22px; font-size: 13px; }
-  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px 20px; margin-top: 24px; }
-  .p-mood { font-size: 12px; }
-  .p-name { font-size: 14px; }
-  .p-price b { font-size: 16px; }
-  .p-detail, .p-buy { height: 36px; font-size: 12.5px; }
-  .sheet { border-radius: 26px; max-width: 480px; max-height: 90vh; }
-  .sheet-backdrop { align-items: center; padding: 24px; }
-  .sheet-media { height: 250px; }
-  .sheet-body { padding: 22px 26px 26px; }
-  .sheet-title { font-size: 21px; }
+  .gnav-btn { font-size: 14px; padding: 16px 20px 14px; }
+  .shelf { width: calc(100% - 40px); margin-top: 24px; padding: 44px 34px 28px; border-radius: 32px; }
+  .shelf-title { font-size: 28px; }
+  .shelf-sub { font-size: 13px; }
+  .cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 26px; }
+  .cat-card { padding: 20px 20px 18px; }
+  .cat-name { font-size: 22px; }
+  .cat-line { font-size: 13px; }
+  .promise-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
   .foot-channels { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .foot-notes { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 28px; }
   .foot-brand { font-size: 23px; }
 }
 @media (min-width: 1020px) {
-  .grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 28px 18px; }
-  .p-name { font-size: 13.5px; }
-  .foot-notes { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 32px; }
+  .cat-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .cat-card { padding: 20px 18px 18px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
-  .sheet { transform: none; }
-}
-@media (max-width: 359px) {
-  .masthead-title { font-size: 30px; }
-  .gnav-btn { font-size: 12px; padding: 14px 10px 12px; }
-  .tab { padding: 7px 14px; }
-  .p-name { font-size: 12.5px; }
-  .p-price b { font-size: 14px; }
-  .p-act { gap: 4px; }
-  .p-detail, .p-buy { font-size: 11px; }
 }
 </style>
 </head>
@@ -394,451 +198,64 @@ img { display: block; max-width: 100%; }
 <header class="masthead">
   <p class="masthead-wordmark">DAWN SELECT</p>
   <h1 class="masthead-title">새벽잡화점</h1>
-  <p class="masthead-intro">매일 밤, 리뷰를 뜯어보고 고른 작은 생활 잡화.</p>
+  <p class="masthead-intro">밤과 새벽, 방의 분위기와 잠자리를 고르는 작은 셀렉트샵.</p>
 </header>
 
 <nav class="gnav" id="gnav" aria-label="진열대 갈래">
   <div class="gnav-inner">
-    <button class="gnav-btn" type="button" data-goto="all" aria-pressed="true">전체</button>
-    <button class="gnav-btn" type="button" data-goto="winter" aria-pressed="false">겨울 자취</button>
-    <button class="gnav-btn" type="button" data-goto="xmas" aria-pressed="false">크리스마스</button>
-    <button class="gnav-btn" type="button" data-goto="party" aria-pressed="false">홈파티</button>
-    <button class="gnav-btn" type="button" data-goto="gift" aria-pressed="false">선물</button>
+    <button class="gnav-btn" type="button" data-cat="all" aria-pressed="true">전체</button>
+    <button class="gnav-btn" type="button" data-cat="mood" aria-pressed="false">무드등</button><button class="gnav-btn" type="button" data-cat="stand" aria-pressed="false">단스탠드</button><button class="gnav-btn" type="button" data-cat="incense" aria-pressed="false">인센스 · 향</button><button class="gnav-btn" type="button" data-cat="sleep" aria-pressed="false">수면 소품</button>
   </div>
 </nav>
 
 <main id="main">
-
-  <section class="shelf xmas-shelf" id="xmasShelf" aria-labelledby="xmasTitle">
+  <section class="shelf" id="shelf" aria-labelledby="shelfTitle">
     <div class="shelf-head">
-      <p class="shelf-kicker">DECEMBER · 12월의 마지막 주</p>
-      <h2 class="shelf-title" id="xmasTitle">트리를 못 세운 방에도,<br>크리스마스는 옵니다</h2>
-      <p class="shelf-sub">작은 트리 하나, 상차림 접시 한 벌, 은은한 향초 하나.<br>25일이 오기 전에 마음부터 챙겨 봐요.</p>
+      <p class="shelf-kicker">DAWN SELECT · NEW SHELF</p>
+      <h2 class="shelf-title" id="shelfTitle">진열대를 새로 고치고 있습니다</h2>
+      <p class="shelf-sub">천장등을 끄고 나서의 방을 생각했습니다.<br>무드등 · 단스탠드 · 인센스 · 수면 소품, 네 갈래만 남기고 천천히 다시 채웁니다.</p>
     </div>
 
-    <div class="tabs xmas-tabs" id="xmasTabs" role="group" aria-label="상황별 필터">
-      <button class="tab" type="button" data-xcat="all" aria-pressed="true">전체 10</button>
-      <button class="tab" type="button" data-xcat="room" aria-pressed="false">자취방</button>
-      <button class="tab" type="button" data-xcat="party" aria-pressed="false">홈파티</button>
-      <button class="tab" type="button" data-xcat="gift" aria-pressed="false">선물</button>
+    <div class="cat-grid" id="catGrid" role="group" aria-label="갈래 고르기">
+      <button class="cat-card" type="button" data-cat="mood" aria-pressed="false">
+        <span class="cat-top"><span class="cat-no">01</span><span class="cat-en">MOOD LIGHT</span><span class="cat-status">준비 중</span></span>
+        <span class="cat-name">무드등</span>
+        <span class="cat-line">늦은 밤, 천장등 대신 켜 두는 작은 빛.</span>
+        <span class="cat-soon"><b>곧 입고</b>버섯 무드등 · 수면 무드등 · 타이머 조명</span>
+      </button>
+      <button class="cat-card" type="button" data-cat="stand" aria-pressed="false">
+        <span class="cat-top"><span class="cat-no">02</span><span class="cat-en">TABLE LAMP</span><span class="cat-status">준비 중</span></span>
+        <span class="cat-name">단스탠드</span>
+        <span class="cat-line">협탁과 책상 위, 그 자리를 채우는 갓 하나.</span>
+        <span class="cat-soon"><b>곧 입고</b>패브릭 갓 스탠드 · 무선 테이블 램프 · 머쉬룸 스탠드</span>
+      </button>
+      <button class="cat-card" type="button" data-cat="incense" aria-pressed="false">
+        <span class="cat-top"><span class="cat-no">03</span><span class="cat-en">INCENSE & SCENT</span><span class="cat-status">준비 중</span></span>
+        <span class="cat-name">인센스 · 향</span>
+        <span class="cat-line">잠들기 전, 방의 공기를 바꾸는 한 줄기 향.</span>
+        <span class="cat-soon"><b>곧 입고</b>인센스 스틱 · 필로우 미스트 · 홀더</span>
+      </button>
+      <button class="cat-card" type="button" data-cat="sleep" aria-pressed="false">
+        <span class="cat-top"><span class="cat-no">04</span><span class="cat-en">SLEEP GOODS</span><span class="cat-status">준비 중</span></span>
+        <span class="cat-name">수면 소품</span>
+        <span class="cat-line">자는 동안의 눈과 목을 편하게 해 주는 것들.</span>
+        <span class="cat-soon"><b>곧 입고</b>실크 수면안대 · 경추베개 · 수면 양털 소품</span>
+      </button>
     </div>
 
-    <div class="grid" id="xmasGrid">
-      <article class="p-card" data-x="X1" data-xcats="room party">
-        <div class="p-media">
-          <a class="p-img fr-bleed" href="https://link.coupang.com/a/jBxZEwVrwa" target="_blank" rel="noopener noreferrer" aria-label="01 미니 크리스마스 트리 풀세트 28cm — 쿠팡에서 보기" style="--ar:4 / 5; --pos:100% 40%;">
-            <img src="assets/christmas/01.jpg" alt="금색 리본을 단 28cm 미니 크리스마스 트리 풀세트" width="800" height="800" fetchpriority="high">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">책상 위 작은 크리스마스</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jBxZEwVrwa" target="_blank" rel="noopener noreferrer">미니 크리스마스 트리 풀세트 28cm</a></h3>
-          <p class="p-price"><b>7,900원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="미니 크리스마스 트리 풀세트 28cm — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jBxZEwVrwa" target="_blank" rel="noopener noreferrer" aria-label="미니 크리스마스 트리 풀세트 28cm — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="p-card" data-x="X2" data-xcats="party gift">
-        <div class="p-media">
-          <a class="p-img fr-print" href="https://link.coupang.com/a/jBx2HXCnpA" target="_blank" rel="noopener noreferrer" aria-label="02 LED 매직벌룬 + 아크릴 트리 세트 — 쿠팡에서 보기" style="--ar:1 / 1; --pos:50% 50%; --tone:#f2e1da;">
-            <img src="assets/christmas/02.jpg" alt="LED가 들어간 골드 벌룬과 Santa is coming 아크릴 트리 세트" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">사진이 잘 나오는 홈파티 포토존</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jBx2HXCnpA" target="_blank" rel="noopener noreferrer">LED 매직벌룬 + 아크릴 트리 세트</a></h3>
-          <p class="p-price"><b>33,390원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="LED 매직벌룬 + 아크릴 트리 세트 — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jBx2HXCnpA" target="_blank" rel="noopener noreferrer" aria-label="LED 매직벌룬 + 아크릴 트리 세트 — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="p-card" data-x="X3" data-xcats="room party">
-        <div class="p-media">
-          <a class="p-img fr-bleed" href="https://link.coupang.com/a/jBx8xIIB5x" target="_blank" rel="noopener noreferrer" aria-label="03 엘베린 크리스마스 벽트리 풀세트 — 쿠팡에서 보기" style="--ar:3 / 4; --pos:100% 42%;">
-            <img src="assets/christmas/03.jpg" alt="레드 리본과 곰돌이 장식이 달린 크리스마스 벽트리 풀세트" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">트리 놓을 자리 없는 방의 해법</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jBx8xIIB5x" target="_blank" rel="noopener noreferrer">엘베린 크리스마스 벽트리 풀세트</a></h3>
-          <p class="p-price"><b>24,900원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="엘베린 크리스마스 벽트리 풀세트 — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jBx8xIIB5x" target="_blank" rel="noopener noreferrer" aria-label="엘베린 크리스마스 벽트리 풀세트 — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="p-card" data-x="X4" data-xcats="room party">
-        <div class="p-media">
-          <a class="p-img fr-bleed" href="https://link.coupang.com/a/jBywdiFICi" target="_blank" rel="noopener noreferrer" aria-label="04 유피해피 RGB LED 줄조명 — 쿠팡에서 보기" style="--ar:1 / 1; --pos:50% 50%;">
-            <img src="assets/christmas/04.jpg" alt="모니터 뒤에 붙인 RGB 16색 LED 줄조명" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">9천 원대로 방 분위기 바꾸기</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jBywdiFICi" target="_blank" rel="noopener noreferrer">유피해피 RGB LED 줄조명</a></h3>
-          <p class="p-price"><b>9,250원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="유피해피 RGB LED 줄조명 — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jBywdiFICi" target="_blank" rel="noopener noreferrer" aria-label="유피해피 RGB LED 줄조명 — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="p-card" data-x="X5" data-xcats="party gift">
-        <div class="p-media">
-          <a class="p-img fr-mat" href="https://link.coupang.com/a/jByybkcsrQ" target="_blank" rel="noopener noreferrer" aria-label="05 포트메리온 크리스마스 트리 머그세트 — 쿠팡에서 보기" style="--ar:1 / 1; --pos:50% 50%; --tone:#f3e7d9;">
-            <img src="assets/christmas/05.jpg" alt="크리스마스 트리 그림이 들어간 스포드 머그 기프트 세트" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">커피 한 잔에도 연말이 와요</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jByybkcsrQ" target="_blank" rel="noopener noreferrer">포트메리온 크리스마스 트리 머그세트</a></h3>
-          <p class="p-price"><b>16,110원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="포트메리온 크리스마스 트리 머그세트 — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jByybkcsrQ" target="_blank" rel="noopener noreferrer" aria-label="포트메리온 크리스마스 트리 머그세트 — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="p-card" data-x="X6" data-xcats="party room">
-        <div class="p-media">
-          <a class="p-img fr-mat" href="https://link.coupang.com/a/jByAvp5v4u" target="_blank" rel="noopener noreferrer" aria-label="06 모던하우스 뚱냥이 산타애옹 접시 4종 — 쿠팡에서 보기" style="--ar:1 / 1; --pos:50% 50%; --tone:#f6e6e2;">
-            <img src="assets/christmas/06.jpg" alt="산타 고양이 그림이 들어간 접시 4종 세트" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">놓기만 해도 상이 크리스마스</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jByAvp5v4u" target="_blank" rel="noopener noreferrer">모던하우스 뚱냥이 산타애옹 접시 4종</a></h3>
-          <p class="p-price"><b>16,180원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="모던하우스 뚱냥이 산타애옹 접시 4종 — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jByAvp5v4u" target="_blank" rel="noopener noreferrer" aria-label="모던하우스 뚱냥이 산타애옹 접시 4종 — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="p-card" data-x="X7" data-xcats="party gift">
-        <div class="p-media">
-          <a class="p-img fr-print" href="https://link.coupang.com/a/jByCkfrXSm" target="_blank" rel="noopener noreferrer" aria-label="07 빌레로이앤보흐 보스톤 고블렛 2p+기프트박스 — 쿠팡에서 보기" style="--ar:1 / 1; --pos:50% 50%; --tone:#eae2d7;">
-            <img src="assets/christmas/07.jpg" alt="빌레로이앤보흐 보스톤 고블렛 2개와 기프트박스·쇼핑백" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">포장까지 끝난 연말 와인잔 선물</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jByCkfrXSm" target="_blank" rel="noopener noreferrer">빌레로이앤보흐 보스톤 고블렛 2p+기프트박스</a></h3>
-          <p class="p-price"><b>32,500원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="빌레로이앤보흐 보스톤 고블렛 2p+기프트박스 — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jByCkfrXSm" target="_blank" rel="noopener noreferrer" aria-label="빌레로이앤보흐 보스톤 고블렛 2p+기프트박스 — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="p-card" data-x="X8" data-xcats="room party gift">
-        <div class="p-media">
-          <a class="p-img fr-mat" href="https://link.coupang.com/a/jByN5iamFU" target="_blank" rel="noopener noreferrer" aria-label="08 코코도르 윈터자스민 캔들 95g x4 — 쿠팡에서 보기" style="--ar:4 / 5; --pos:50% 50%; --tone:#edf0e6;">
-            <img src="assets/christmas/08.jpg" alt="윈터자스민 향 코코도르 캔들 95g 4개" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">겨울 한정 향으로 채우는 방</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jByN5iamFU" target="_blank" rel="noopener noreferrer">코코도르 윈터자스민 캔들 95g x4</a></h3>
-          <p class="p-price"><b>16,910원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="코코도르 윈터자스민 캔들 95g x4 — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jByN5iamFU" target="_blank" rel="noopener noreferrer" aria-label="코코도르 윈터자스민 캔들 95g x4 — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="p-card" data-x="X9" data-xcats="gift room">
-        <div class="p-media">
-          <a class="p-img fr-mat" href="https://link.coupang.com/a/jByQmtHxwO" target="_blank" rel="noopener noreferrer" aria-label="09 크리스마스 나노블럭 12종세트 — 쿠팡에서 보기" style="--ar:1 / 1; --pos:50% 50%; --tone:#f7efe3;">
-            <img src="assets/christmas/09.jpg" alt="산타·루돌프·트리·기차 크리스마스 나노블럭 12종 세트" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">조립하는 재미, 책상 위 소품</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jByQmtHxwO" target="_blank" rel="noopener noreferrer">크리스마스 나노블럭 12종세트</a></h3>
-          <p class="p-price"><b>15,700원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="크리스마스 나노블럭 12종세트 — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jByQmtHxwO" target="_blank" rel="noopener noreferrer" aria-label="크리스마스 나노블럭 12종세트 — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="p-card" data-x="X10" data-xcats="room gift">
-        <div class="p-media">
-          <a class="p-img fr-mat" href="https://link.coupang.com/a/jBySXgZ7Zs" target="_blank" rel="noopener noreferrer" aria-label="10 코멧 홈 포근 플리스 똑딱이 담요 — 쿠팡에서 보기" style="--ar:4 / 5; --pos:50% 50%; --tone:#e9e6e1;">
-            <img src="assets/christmas/10.jpg" alt="똑딱이로 여며 입는 플리스 담요" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">여며 입는 겨울 자취방 담요</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jBySXgZ7Zs" target="_blank" rel="noopener noreferrer">코멧 홈 포근 플리스 똑딱이 담요</a></h3>
-          <p class="p-price"><b>6,590원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="코멧 홈 포근 플리스 똑딱이 담요 — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jBySXgZ7Zs" target="_blank" rel="noopener noreferrer" aria-label="코멧 홈 포근 플리스 똑딱이 담요 — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
+    <p class="shelf-note" id="shelfNote" aria-live="polite"><b>준비 중</b> — 상품을 고르고 링크를 확인하는 대로, 위 갈래 탭 순서대로 차례로 이 자리에 올라옵니다.</p>
 
+    <div class="promise">
+      <p class="promise-title">새 진열대에 담을 세 가지</p>
+      <div class="promise-list">
+        <div class="promise-item"><b>밤의 빛</b><span>천장등을 끈 뒤에도 방이 캄캄하지 않도록, 작고 은은한 조명 한 점.</span></div>
+        <div class="promise-item"><b>잠들기 전 향</b><span>연기를 한 줄 피우거나 베개에 한 번 뿌리는 정도의 가벼운 향.</span></div>
+        <div class="promise-item"><b>잠자는 동안</b><span>눈을 가려 주고 목을 받쳐 주는, 자는 시간에 닿아 있는 물건들.</span></div>
+      </div>
     </div>
-    <p class="disc">가격·배송·재고는 2026-12-19 오후 확인 기준이며 수시로 바뀝니다. · 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+
+    <p class="disc">이 페이지의 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격·재고는 수시로 바뀝니다.</p>
   </section>
-
-
-  <section class="shelf winter-shelf" id="winterShelf" aria-labelledby="winterTitle">
-    <div class="shelf-head">
-      <p class="shelf-kicker">WINTER NIGHTS · DAWN PICK 8</p>
-      <h2 class="shelf-title" id="winterTitle">문 닫아도 스며드는 찬 바람,<br>발끝 시린 밤의 여덟 가지</h2>
-      <p class="shelf-sub">히터를 켜도 방은 다 따뜻해지지 않더라고요.<br>그 밤들에 하나씩 꺼내 쓰게 되는 것들을 모았어요.</p>
-    </div>
-
-    <div class="tabs winter-tabs" id="winterTabs" role="group" aria-label="겨울 물건 갈래 필터">
-      <button class="tab" type="button" data-wcat="all" aria-pressed="true">전체 8</button>
-      <button class="tab" type="button" data-wcat="warm" aria-pressed="false">온기</button>
-      <button class="tab" type="button" data-wcat="room" aria-pressed="false">자취방</button>
-      <button class="tab" type="button" data-wcat="desk" aria-pressed="false">주방·책상</button>
-    </div>
-
-    <div class="grid" id="winterGrid">
-      <article class="p-card" data-x="W1" data-wcats="room desk">
-        <div class="p-media">
-          <a class="p-img fr-mat" href="https://link.coupang.com/a/jCTBQpuCQu" target="_blank" rel="noopener noreferrer" aria-label="01 굿루키 듀얼미스트 미니 무선 가습기 — 쿠팡에서 보기" style="--ar:4 / 5; --pos:50% 50%; --tone:#e8eff4;">
-            <img src="assets/winter/01.jpg" alt="우드 상단과 화이트 몸통의 굿루키 듀얼미스트 미니 무선 가습기 두 대" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">건조한 밤, 책상 위 작은 안개</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jCTBQpuCQu" target="_blank" rel="noopener noreferrer">굿루키 듀얼미스트 미니 무선 가습기</a></h3>
-          <p class="p-price"><b>16,800원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="굿루키 듀얼미스트 미니 무선 가습기 — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jCTBQpuCQu" target="_blank" rel="noopener noreferrer" aria-label="굿루키 듀얼미스트 미니 무선 가습기 — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="p-card" data-x="W2" data-wcats="desk">
-        <div class="p-media">
-          <a class="p-img fr-bleed" href="https://link.coupang.com/a/jCTDbzfTvU" target="_blank" rel="noopener noreferrer" aria-label="02 ROYAI ONE 충전식 자동 회전 믹스컵 — 쿠팡에서 보기" style="--ar:4 / 5; --pos:100% 50%;">
-            <img src="assets/winter/02.jpg" alt="검은 스테인리스 컵에 담긴 우유와 자동 회전 믹스컵의 온도 표시" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">버튼 한 번, 저어 주는 컵</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jCTDbzfTvU" target="_blank" rel="noopener noreferrer">ROYAI ONE 충전식 자동 회전 믹스컵</a></h3>
-          <p class="p-price"><b>17,900원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="ROYAI ONE 충전식 자동 회전 믹스컵 — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jCTDbzfTvU" target="_blank" rel="noopener noreferrer" aria-label="ROYAI ONE 충전식 자동 회전 믹스컵 — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="p-card" data-x="W3" data-wcats="warm room">
-        <div class="p-media">
-          <a class="p-img fr-bleed" href="https://link.coupang.com/a/jCTEvE9UPc" target="_blank" rel="noopener noreferrer" aria-label="03 프로월드컵 방한 털 슬리퍼 — 쿠팡에서 보기" style="--ar:1 / 1; --pos:50% 50%;">
-            <img src="assets/winter/03.jpg" alt="크림색 니트 담요 위에 놓인 화이트 털 안감 방한 슬리퍼" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">찬 바닥에 발 내딛기 전에</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jCTEvE9UPc" target="_blank" rel="noopener noreferrer">프로월드컵 방한 털 슬리퍼</a></h3>
-          <p class="p-price"><b>14,380원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="프로월드컵 방한 털 슬리퍼 — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jCTEvE9UPc" target="_blank" rel="noopener noreferrer" aria-label="프로월드컵 방한 털 슬리퍼 — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="p-card" data-x="W4" data-wcats="warm">
-        <div class="p-media">
-          <a class="p-img fr-mat" href="https://link.coupang.com/a/jCTF2MJDxY" target="_blank" rel="noopener noreferrer" aria-label="04 한일의료기 탄소열선 고급 전기요 HL-D205(25) — 쿠팡에서 보기" style="--ar:1 / 1; --pos:50% 50%; --tone:#e6eaef;">
-            <img src="assets/winter/04.jpg" alt="북극곰과 나무 패턴이 들어간 회색 탄소열선 전기요" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">이불 속을 미리 데워 두는 겨울</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jCTF2MJDxY" target="_blank" rel="noopener noreferrer">한일의료기 탄소열선 고급 전기요 HL-D205(25)</a></h3>
-          <p class="p-price"><b>27,900원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="한일의료기 탄소열선 고급 전기요 HL-D205(25) — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jCTF2MJDxY" target="_blank" rel="noopener noreferrer" aria-label="한일의료기 탄소열선 고급 전기요 HL-D205(25) — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="p-card" data-x="W5" data-wcats="room">
-        <div class="p-media">
-          <a class="p-img fr-mat" href="https://link.coupang.com/a/jCTHmMZ2eO" target="_blank" rel="noopener noreferrer" aria-label="05 아텍스 실리콘 외풍차단 문풍지 테이프 45mm x 5m — 쿠팡에서 보기" style="--ar:1 / 1; --pos:50% 50%; --tone:#eef1f4;">
-            <img src="assets/winter/05.jpg" alt="3M 문자가 찍힌 반투명 실리콘 문풍지 테이프 한 롤" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">3천 원으로 막는 문틈 바람</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jCTHmMZ2eO" target="_blank" rel="noopener noreferrer">아텍스 실리콘 외풍차단 문풍지 테이프 45mm x 5m</a></h3>
-          <p class="p-price"><b>3,000원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="아텍스 실리콘 외풍차단 문풍지 테이프 45mm x 5m — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jCTHmMZ2eO" target="_blank" rel="noopener noreferrer" aria-label="아텍스 실리콘 외풍차단 문풍지 테이프 45mm x 5m — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="p-card" data-x="W6" data-wcats="warm room">
-        <div class="p-media">
-          <a class="p-img fr-bleed" href="https://link.coupang.com/a/jCTIJ13q32" target="_blank" rel="noopener noreferrer" aria-label="06 이지하임 무압박 수면양말 4켤레 세트 — 쿠팡에서 보기" style="--ar:4 / 5; --pos:100% 55%;">
-            <img src="assets/winter/06.jpg" alt="베이지색 극세사 수면양말을 신은 발과 네 켤레 세트 구성" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">발이 시려 잠 못 드는 밤에</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jCTIJ13q32" target="_blank" rel="noopener noreferrer">이지하임 무압박 수면양말 4켤레 세트</a></h3>
-          <p class="p-price"><b>7,900원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="이지하임 무압박 수면양말 4켤레 세트 — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jCTIJ13q32" target="_blank" rel="noopener noreferrer" aria-label="이지하임 무압박 수면양말 4켤레 세트 — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="p-card" data-x="W7" data-wcats="desk">
-        <div class="p-media">
-          <a class="p-img fr-mat" href="https://link.coupang.com/a/jCTKeA74QS" target="_blank" rel="noopener noreferrer" aria-label="07 오슬로 아웃백 텀블러 700ml (그린) — 쿠팡에서 보기" style="--ar:4 / 5; --pos:50% 50%; --tone:#e6ede6;">
-            <img src="assets/winter/07.jpg" alt="손잡이 고리가 달린 초록색 오슬로 아웃백 텀블러 700ml" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">한 번 끓인 차, 밤새 따뜻하게</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jCTKeA74QS" target="_blank" rel="noopener noreferrer">오슬로 아웃백 텀블러 700ml (그린)</a></h3>
-          <p class="p-price"><b>11,470원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="오슬로 아웃백 텀블러 700ml (그린) — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jCTKeA74QS" target="_blank" rel="noopener noreferrer" aria-label="오슬로 아웃백 텀블러 700ml (그린) — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="p-card" data-x="W8" data-wcats="warm desk">
-        <div class="p-media">
-          <a class="p-img fr-mat" href="https://link.coupang.com/a/jCTLZ9G2G4" target="_blank" rel="noopener noreferrer" aria-label="08 에어보나 접이식 파티션 히터 AB-992PH — 쿠팡에서 보기" style="--ar:1 / 1; --pos:50% 50%; --tone:#e8e8e5;">
-            <img src="assets/winter/08.jpg" alt="3면으로 접어 펼치는 회색 판넬식 파티션 히터와 담요" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">책상 밑 발끝이 시린 날</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jCTLZ9G2G4" target="_blank" rel="noopener noreferrer">에어보나 접이식 파티션 히터 AB-992PH</a></h3>
-          <p class="p-price"><b>37,500원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="에어보나 접이식 파티션 히터 AB-992PH — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jCTLZ9G2G4" target="_blank" rel="noopener noreferrer" aria-label="에어보나 접이식 파티션 히터 AB-992PH — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-
-    </div>
-    <p class="disc">가격·배송·재고는 2026-12-20 오전 확인 기준이며 수시로 바뀝니다. · 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
-  </section>
-
-
-  <section class="shelf top-shelf" id="topShelf" aria-labelledby="shelfTitle">
-    <div class="shelf-head">
-      <p class="shelf-kicker">DAWN SHELF · TOP 5</p>
-      <h2 class="shelf-title" id="shelfTitle">밤이 되면 손이 먼저 가는,<br>작은 생활 잡화 다섯</h2>
-      <p class="shelf-sub">12월 20일 오늘 기준, 겨울 인기 잡화 가운데 상품평이 많은<br>다섯 가지를 골라 올렸어요.</p>
-    </div>
-
-    <div class="tabs" id="catTabs" role="group" aria-label="카테고리 필터">
-      <button class="tab" type="button" data-cat="all" aria-pressed="true">전체 5</button>
-      <button class="tab" type="button" data-cat="warm" aria-pressed="false">온기</button>
-      <button class="tab" type="button" data-cat="room" aria-pressed="false">자취방</button>
-      <button class="tab" type="button" data-cat="desk" aria-pressed="false">주방·책상</button>
-    </div>
-
-    <div class="grid" id="productGrid">
-      <article class="p-card" data-tcats="warm" data-p="T1">
-        <div class="p-media">
-          <a class="p-img fr-mat" href="https://link.coupang.com/a/jCTF2MJDxY" target="_blank" rel="noopener noreferrer" aria-label="01 한일의료기 탄소열선 고급 전기요 HL-D205(25) — 쿠팡에서 보기" style="--ar:1 / 1; --pos:50% 50%; --tone:#e6eaef;">
-            <img src="assets/winter/04.jpg" alt="북극곰과 나무 패턴이 들어간 회색 탄소열선 전기요" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">이불 속을 미리 데워 두는 겨울</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jCTF2MJDxY" target="_blank" rel="noopener noreferrer">한일의료기 탄소열선 고급 전기요 HL-D205(25)</a></h3>
-          <p class="p-price"><b>27,900원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="한일의료기 탄소열선 고급 전기요 HL-D205(25) — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jCTF2MJDxY" target="_blank" rel="noopener noreferrer" aria-label="한일의료기 탄소열선 고급 전기요 HL-D205(25) — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="p-card" data-tcats="desk" data-p="T2">
-        <div class="p-media">
-          <a class="p-img fr-mat" href="https://link.coupang.com/a/jCTKeA74QS" target="_blank" rel="noopener noreferrer" aria-label="02 오슬로 아웃백 텀블러 700ml (그린) — 쿠팡에서 보기" style="--ar:4 / 5; --pos:50% 50%; --tone:#e6ede6;">
-            <img src="assets/winter/07.jpg" alt="손잡이 고리가 달린 초록색 오슬로 아웃백 텀블러 700ml" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">한 번 끓인 차, 밤새 따뜻하게</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jCTKeA74QS" target="_blank" rel="noopener noreferrer">오슬로 아웃백 텀블러 700ml (그린)</a></h3>
-          <p class="p-price"><b>11,470원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="오슬로 아웃백 텀블러 700ml (그린) — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jCTKeA74QS" target="_blank" rel="noopener noreferrer" aria-label="오슬로 아웃백 텀블러 700ml (그린) — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="p-card" data-tcats="room" data-p="T3">
-        <div class="p-media">
-          <a class="p-img fr-mat" href="https://link.coupang.com/a/jCTHmMZ2eO" target="_blank" rel="noopener noreferrer" aria-label="03 아텍스 실리콘 외풍차단 문풍지 테이프 45mm x 5m — 쿠팡에서 보기" style="--ar:1 / 1; --pos:50% 50%; --tone:#eef1f4;">
-            <img src="assets/winter/05.jpg" alt="3M 문자가 찍힌 반투명 실리콘 문풍지 테이프 한 롤" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">3천 원으로 막는 문틈 바람</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jCTHmMZ2eO" target="_blank" rel="noopener noreferrer">아텍스 실리콘 외풍차단 문풍지 테이프 45mm x 5m</a></h3>
-          <p class="p-price"><b>3,000원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="아텍스 실리콘 외풍차단 문풍지 테이프 45mm x 5m — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jCTHmMZ2eO" target="_blank" rel="noopener noreferrer" aria-label="아텍스 실리콘 외풍차단 문풍지 테이프 45mm x 5m — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="p-card" data-tcats="warm room" data-p="T4">
-        <div class="p-media">
-          <a class="p-img fr-bleed" href="https://link.coupang.com/a/jCTIJ13q32" target="_blank" rel="noopener noreferrer" aria-label="04 이지하임 무압박 수면양말 4켤레 세트 — 쿠팡에서 보기" style="--ar:4 / 5; --pos:100% 55%;">
-            <img src="assets/winter/06.jpg" alt="베이지색 극세사 수면양말을 신은 발과 네 켤레 세트 구성" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">발이 시려 잠 못 드는 밤에</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jCTIJ13q32" target="_blank" rel="noopener noreferrer">이지하임 무압박 수면양말 4켤레 세트</a></h3>
-          <p class="p-price"><b>7,900원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="이지하임 무압박 수면양말 4켤레 세트 — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jCTIJ13q32" target="_blank" rel="noopener noreferrer" aria-label="이지하임 무압박 수면양말 4켤레 세트 — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-      <article class="p-card" data-tcats="warm desk" data-p="T5">
-        <div class="p-media">
-          <a class="p-img fr-mat" href="https://link.coupang.com/a/jCTLZ9G2G4" target="_blank" rel="noopener noreferrer" aria-label="05 에어보나 접이식 파티션 히터 AB-992PH — 쿠팡에서 보기" style="--ar:1 / 1; --pos:50% 50%; --tone:#e8e8e5;">
-            <img src="assets/winter/08.jpg" alt="3면으로 접어 펼치는 회색 판넬식 파티션 히터와 담요" width="800" height="800" loading="lazy">
-          </a>
-        </div>
-        <div class="p-info">
-          <p class="p-mood">책상 밑 발끝이 시린 날</p>
-          <h3 class="p-name"><a href="https://link.coupang.com/a/jCTLZ9G2G4" target="_blank" rel="noopener noreferrer">에어보나 접이식 파티션 히터 AB-992PH</a></h3>
-          <p class="p-price"><b>37,500원</b></p>
-          <div class="p-act">
-            <button class="p-detail" type="button" aria-haspopup="dialog" aria-label="에어보나 접이식 파티션 히터 AB-992PH — 자세히 보기">자세히</button>
-            <a class="p-buy" href="https://link.coupang.com/a/jCTLZ9G2G4" target="_blank" rel="noopener noreferrer" aria-label="에어보나 접이식 파티션 히터 AB-992PH — 쿠팡에서 보기">상품 보기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-
-    </div>
-    <p class="disc">오늘의 TOP 5는 2026-12-20 오전 기준 쿠팡 상품평 수와 겨울 수요를 바탕으로 골랐어요. 가격·평점·재고는 수시로 바뀝니다. · 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
-  </section>
-
 </main>
 
 <footer class="foot">
@@ -847,7 +264,7 @@ img { display: block; max-width: 100%; }
       <div>
         <p class="foot-kicker">DAWN SELECT</p>
         <p class="foot-brand">새벽잡화점</p>
-        <p class="foot-desc">매일 밤 진열대에 올릴 만한 것만 고릅니다.<br>리뷰를 꼼꼼히 뜯어보고, 아쉬운 점까지 함께 적어요.</p>
+        <p class="foot-desc">밤과 새벽, 방의 분위기와 잠자리를 고르는 작은 셀렉트샵.<br>하나씩 직접 찾아보고, 아쉬운 점까지 함께 적어요.</p>
       </div>
       <div class="foot-links" id="legalLinks">
         <a href="terms.html">이용약관</a>
@@ -877,26 +294,6 @@ img { display: block; max-width: 100%; }
       </div>
     </div>
 
-    <div class="foot-section">
-      <p class="foot-title">새벽 기록 · 티스토리 사용 메모</p>
-      <ul class="foot-notes">
-      <li><a href="https://dawnselectmaster.tistory.com/5" target="_blank" rel="noopener noreferrer"><em>크리스마스 단품 ①</em><span>7,900원 미니 크리스마스 트리</span></a></li>
-      <li><a href="https://dawnselectmaster.tistory.com/6" target="_blank" rel="noopener noreferrer"><em>크리스마스 단품 ②</em><span>엘베린 크리스마스 벽트리 풀세트</span></a></li>
-      <li><a href="https://dawnselectmaster.tistory.com/7" target="_blank" rel="noopener noreferrer"><em>크리스마스 단품 ③</em><span>유피해피 RGB LED 줄조명</span></a></li>
-      <li><a href="https://dawnselectmaster.tistory.com/8" target="_blank" rel="noopener noreferrer"><em>크리스마스 단품 ④</em><span>러블리팜 LED 매직벌룬 + 아크릴 트리</span></a></li>
-      <li><a href="https://dawnselectmaster.tistory.com/9" target="_blank" rel="noopener noreferrer"><em>크리스마스 단품 ⑤</em><span>포트메리온 크리스마스 트리 머그세트</span></a></li>
-      <li><a href="https://dawnselectmaster.tistory.com/10" target="_blank" rel="noopener noreferrer"><em>크리스마스 단품 ⑥</em><span>모던하우스 뚱냥이 산타애옹 접시 4종</span></a></li>
-      <li><a href="https://dawnselectmaster.tistory.com/11" target="_blank" rel="noopener noreferrer"><em>크리스마스 단품 ⑦</em><span>빌레로이앤보흐 보스톤 고블렛 2p</span></a></li>
-      <li><a href="https://dawnselectmaster.tistory.com/12" target="_blank" rel="noopener noreferrer"><em>크리스마스 단품 ⑧</em><span>코코도르 윈터자스민 캔들 95g x4</span></a></li>
-      <li><a href="https://dawnselectmaster.tistory.com/13" target="_blank" rel="noopener noreferrer"><em>크리스마스 단품 ⑨</em><span>크리스마스 나노블럭 12종 세트</span></a></li>
-      <li><a href="https://dawnselectmaster.tistory.com/14" target="_blank" rel="noopener noreferrer"><em>크리스마스 단품 ⑩</em><span>코멧 홈 포근 플리스 똑딱이 담요</span></a></li>
-      <li><a href="https://dawnselectmaster.tistory.com/3" target="_blank" rel="noopener noreferrer"><em>조명 2종 비교</em><span>밤에 켜 두는 작은 불</span></a></li>
-      <li><a href="https://dawnselectmaster.tistory.com/4" target="_blank" rel="noopener noreferrer"><em>자취 잡화 3종</em><span>자취방 생활 잡화 세 가지</span></a></li>
-      </ul>
-    </div>
-
-    <p class="foot-soon"><b>곧 입고</b><span>달빛 무드등 <em>19,900원 예정</em></span><span>새벽 머그컵 <em>12,900원 예정</em></span><span>손편지 노트 <em>8,900원 예정</em></span></p>
-
     <div class="foot-info">
       <p>상호 새벽잡화점 · 대표 이광연 · 사업자등록번호 <b>683-47-01401</b></p>
       <p>고객센터 평일 10:00–18:00 · <a href="mailto:dawnselectmaster@gmail.com">dawnselectmaster@gmail.com</a></p>
@@ -906,832 +303,53 @@ img { display: block; max-width: 100%; }
   </div>
 </footer>
 
-
-<!-- 상품 상세 모달 (모바일 바텀시트 · 데스크톱 팝업) -->
-<div class="sheet-backdrop" id="sheetBackdrop" hidden>
-  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" aria-describedby="sheetOne">
-    <button class="sheet-close" id="sheetClose" type="button" aria-label="상세 닫기">✕</button>
-    <div class="sheet-scroll" id="sheetScroll">
-      <div class="sheet-media" id="sheetMedia">
-        <img id="sheetImg" src="" alt="">
-        <span class="sheet-chip" id="sheetBadge"><i>TOP</i>01</span>
-      </div>
-      <div class="sheet-body">
-        <p class="sheet-cat" id="sheetCat">조명</p>
-        <h3 class="sheet-title" id="sheetTitle">상품명</h3>
-        <p class="sheet-price"><b id="sheetPrice">0원</b><small id="sheetUnit">쿠팡 · 12/18 기준</small></p>
-        <p class="sheet-line" id="sheetLine"></p>
-
-        <div class="sheet-block">
-          <p class="sheet-label">한 줄 핵심</p>
-          <p class="sheet-one" id="sheetOne"><span id="sheetOneText"></span></p>
-        </div>
-
-        <div class="sheet-check">
-          <div class="chk-head">
-            <p class="sheet-label" id="sheetCheckTitle">실사용 체크포인트 3가지</p>
-            <em id="sheetRating">평점 · 리뷰</em>
-          </div>
-          <ol class="chk-list">
-            <li class="chk-item"><span class="chk-no" aria-hidden="true">01</span><div class="chk-body"><b class="chk-k">좋은 점</b><p id="sheetGood"></p></div></li>
-            <li class="chk-item"><span class="chk-no" aria-hidden="true">02</span><div class="chk-body"><b class="chk-k">알아두실 점</b><p id="sheetWarn"></p></div></li>
-            <li class="chk-item"><span class="chk-no" aria-hidden="true">03</span><div class="chk-body"><b class="chk-k">이런 분께</b><p id="sheetFit"></p></div></li>
-          </ol>
-        </div>
-
-        <div class="sheet-cta">
-          <a class="btn-go" id="sheetGo" href="#" target="_blank" rel="noopener noreferrer">쿠팡에서 보기 <span aria-hidden="true">→</span></a>
-        </div>
-        <p class="sheet-more"><a id="sheetPost" href="#" target="_blank" rel="noopener noreferrer">사용 메모 더 보기 <span aria-hidden="true">→</span></a></p>
-        <p class="sheet-post-note" id="sheetPostNote"></p>
-        <p class="sheet-disc">상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격·평점·재고는 수시로 바뀝니다.</p>
-      </div>
-    </div>
-  </div>
-</div>
-
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"새벽잡화점","alternateName":"dawnselect","url":"https://dawnselect.com/","inLanguage":"ko","description":"새벽잡화점(DAWN SELECT) — 매일 밤 리뷰를 뜯어보고 고른 작은 생활 잡화를 진열해 두는 온라인 잡화점. 겨울 자취·크리스마스·홈파티·선물을 위한 진열대."}
+{"@context":"https://schema.org","@type":"WebSite","name":"새벽잡화점","alternateName":"dawnselect","url":"https://dawnselect.com/","inLanguage":"ko","description":"새벽잡화점(DAWN SELECT) — 밤과 새벽, 방의 분위기와 잠자리를 고르는 작은 셀렉트샵. 무드등·단스탠드·인센스·수면 소품을 새로 고르고 있습니다."}
 </script>
-
 <script>
 (function () {
   'use strict';
-  function $(s, r) { return (r || document).querySelector(s); }
-  function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var NOTES = {"mood": "‘무드등’ 진열대 — 늦은 밤, 천장등 대신 켜 두는 작은 빛. 상품을 고르고 링크를 확인하는 대로 이 자리에 차례로 올라옵니다.", "stand": "‘단스탠드’ 진열대 — 협탁과 책상 위, 그 자리를 채우는 갓 하나. 상품을 고르고 링크를 확인하는 대로 이 자리에 차례로 올라옵니다.", "incense": "‘인센스 · 향’ 진열대 — 잠들기 전, 방의 공기를 바꾸는 한 줄기 향. 상품을 고르고 링크를 확인하는 대로 이 자리에 차례로 올라옵니다.", "sleep": "‘수면 소품’ 진열대 — 자는 동안의 눈과 목을 편하게 해 주는 것들. 상품을 고르고 링크를 확인하는 대로 이 자리에 차례로 올라옵니다."};
+  var navBtns = $$('.gnav-btn');
+  var cards = $$('.cat-card');
+  var note = $('#shelfNote');
+  var shelf = $('#shelf');
 
-  /* ── 상품 데이터 (링크는 검증된 쿠팡 파트너스 단축 링크 그대로) ── */
-  /* ── 오늘의 진열대 TOP 5 (2026-12-20 인기순) ── */
-  var PRODUCTS = {
-    T1: {
-      rank: "01",
-      badge: "TOP",
-      cat: "전기요 · 침실",
-      name: "한일의료기 탄소열선 고급 전기요 HL-D205(25)",
-      price: "27,900원",
-      unit: "쿠팡 · 12/20 기준",
-      img: "assets/winter/04.jpg",
-      alt: "북극곰과 나무 패턴이 들어간 회색 탄소열선 전기요",
-      fit: "contain",
-      pos: "50% 50%",
-      mood: "이불 속을 미리 데워 두는 겨울",
-      line: "이불 속으로 들어가기 전, 먼저 데워 두는 겨울.",
-      one: "2만 원대 탄소열선 전기요. 9단 온도·15시간 자동 차단, 중형 100×180cm.",
-      rating: "로켓배송 · 상품평 78,583+",
-      good: "9단 온도 조절에 15시간 자동 차단, 과열 방지까지 들어 있어요. 조절기를 분리하면 세탁할 수 있어요.",
-      warn: "가격은 중형(100×180cm) 기준이에요. 소형·대형은 가격이 다르니 옵션을 확인하세요. 세탁 전에는 반드시 조절기를 분리하세요.",
-      fitFor: "이불 들어가기 전에 미리 데워 두고 싶은 분",
-      href: "https://link.coupang.com/a/jCTF2MJDxY",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "",
-      postNote: "티스토리 단품 리뷰 · ④ 한일의료기 탄소열선 전기요"
-    },
-    T2: {
-      rank: "02",
-      badge: "TOP",
-      cat: "텀블러 · 주방",
-      name: "오슬로 아웃백 텀블러 700ml (그린)",
-      price: "11,470원",
-      unit: "쿠팡 · 12/20 기준",
-      img: "assets/winter/07.jpg",
-      alt: "손잡이 고리가 달린 초록색 오슬로 아웃백 텀블러 700ml",
-      fit: "contain",
-      pos: "50% 50%",
-      mood: "한 번 끓인 차, 밤새 따뜻하게",
-      line: "한 번 끓인 차, 밤새 따뜻하게 들고 다니기.",
-      one: "스테인리스 304 이중진공 700ml 텀블러. 뚜껑 손잡이 고리·차량 컵홀더 호환.",
-      rating: "로켓배송 · 상품평 17,079",
-      good: "스테인리스 304 이중진공 구조예요. 뚜껑에 손잡이 고리가 있고, 지름이 7.4cm라 차량 컵홀더에도 들어가요.",
-      warn: "뜨거운 음료를 담으면 목 넘김에 주의하세요. 뚜껑 세척과 식기세척기 사용 여부는 상품 페이지에서 확인하세요.",
-      fitFor: "따뜻한 차를 오래 들고 다니고 싶은 분",
-      href: "https://link.coupang.com/a/jCTKeA74QS",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "",
-      postNote: "티스토리 단품 리뷰 · ⑦ 오슬로 아웃백 텀블러 700ml"
-    },
-    T3: {
-      rank: "03",
-      badge: "TOP",
-      cat: "문풍지 · 단열",
-      name: "아텍스 실리콘 외풍차단 문풍지 테이프 45mm x 5m",
-      price: "3,000원",
-      unit: "쿠팡 · 12/20 기준",
-      img: "assets/winter/05.jpg",
-      alt: "3M 문자가 찍힌 반투명 실리콘 문풍지 테이프 한 롤",
-      fit: "contain",
-      pos: "50% 50%",
-      mood: "3천 원으로 막는 문틈 바람",
-      line: "문 닫아도 스며드는 찬 바람, 3천 원으로 막아 봅니다.",
-      one: "반투명 실리콘 문풍지 테이프 45mm×5m. 창틀·문틈 외풍 막는 겨울 자취 필수템.",
-      rating: "로켓배송 · 상품평 6,721",
-      good: "반투명 실리콘 재질이라 붙여도 티가 덜 나요. 45mm 폭에 5m 길이라 창틀·문틈 여러 곳에 쓸 수 있어요.",
-      warn: "붙이기 전 틈의 폭을 먼저 재 보세요. 먼지와 물기를 닦은 뒤 붙여야 잘 붙어요.",
-      fitFor: "문 닫아도 찬 바람이 스며드는 집에 사는 분",
-      href: "https://link.coupang.com/a/jCTHmMZ2eO",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "",
-      postNote: "티스토리 단품 리뷰 · ⑤ 아텍스 실리콘 문풍지 테이프"
-    },
-    T4: {
-      rank: "04",
-      badge: "TOP",
-      cat: "수면양말 · 침실",
-      name: "이지하임 무압박 수면양말 4켤레 세트",
-      price: "7,900원",
-      unit: "쿠팡 · 12/20 기준",
-      img: "assets/winter/06.jpg",
-      alt: "베이지색 극세사 수면양말을 신은 발과 네 켤레 세트 구성",
-      fit: "cover",
-      pos: "100% 55%",
-      mood: "발이 시려 잠 못 드는 밤에",
-      line: "발이 시려 잠 못 드는 밤, 조이지 않는 양말 한 켤레.",
-      one: "털빠짐 적은 남녀공용 극세사 수면양말 4켤레 세트.",
-      rating: "로켓배송 · 상품평 5,026",
-      good: "조이지 않는 무압박 밴드로 발목이 편해요. 털빠짐이 적은 극세사 소재 4켤레 세트예요.",
-      warn: "FREE 사이즈 1종이에요. 발이 크신 분은 상품 페이지의 실측을 확인하세요. 색상은 세트 구성에 따라 달라질 수 있어요.",
-      fitFor: "발이 시려 잠들기 어려운 분",
-      href: "https://link.coupang.com/a/jCTIJ13q32",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "",
-      postNote: "티스토리 단품 리뷰 · ⑥ 이지하임 무압박 수면양말"
-    },
-    T5: {
-      rank: "05",
-      badge: "TOP",
-      cat: "발난로 · 책상",
-      name: "에어보나 접이식 파티션 히터 AB-992PH",
-      price: "37,500원",
-      unit: "쿠팡 · 12/20 기준",
-      img: "assets/winter/08.jpg",
-      alt: "3면으로 접어 펼치는 회색 판넬식 파티션 히터와 담요",
-      fit: "contain",
-      pos: "50% 50%",
-      mood: "책상 밑 발끝이 시린 날",
-      line: "책상 밑 발끝이 시린 날, 3면으로 감싸는 파티션 난로.",
-      one: "165W 저전력 파티션 발난로. 3단계 온도·3시간 자동 차단·담요 포함.",
-      rating: "로켓배송 · 상품평 2,296",
-      good: "3면 파티션이라 책상 아래 발을 감싸고, 카본 원적외선 3단계 온도로 맞춰 써요. 담요(100×70cm)가 같이 들어 있어요.",
-      warn: "165W 저전력이라 방 전체를 데우는 난로는 아니에요. 접었을 때와 펼쳤을 때 폭을 재서 책상 아래 공간을 확인하세요.",
-      fitFor: "책상 밑 발끝이 시린 자취방·사무실에 쓰는 분",
-      href: "https://link.coupang.com/a/jCTLZ9G2G4",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "",
-      postNote: "티스토리 단품 리뷰 · ⑧ 에어보나 접이식 파티션 히터"
-    },
-  };
-
-  /* ── 크리스마스 베스트 10종 (2026-12-19) ── */
-  var XMAS_PRODUCTS = {
-    X1: {
-      rank: "01",
-      badge: "XMAS",
-      cat: "트리 · 자취방",
-      name: "미니 크리스마스 트리 풀세트 28cm",
-      price: "7,900원",
-      unit: "쿠팡 · 12/19 기준",
-      img: "assets/christmas/01.jpg",
-      alt: "금색 리본을 단 28cm 미니 크리스마스 트리 풀세트",
-      fit: "cover",
-      pos: "100% 40%",
-      mood: "책상 위 작은 크리스마스",
-      line: "책상 한쪽이나 창가에 올려두는 28cm 미니 트리. 엿새 남은 마음을 챙기는 제일 싼 방법.",
-      one: "트리·장식·전구가 한 세트. 28cm라 원룸 책상 위에도 들어가요.",
-      rating: "로켓배송 · 내일(12/20) 도착 확인",
-      good: "세트 하나로 트리 꾸미기가 끝나요. 소소한 집들이·선물에도 부담 없어요.",
-      warn: "28cm 미니 사이즈예요. 거실용 큰 트리 대신 책상·창가용으로 보세요. 세트 구성은 상품 페이지에서 확인하세요.",
-      fitFor: "책상·창가에 작은 크리스마스를 두고 싶은 분",
-      href: "https://link.coupang.com/a/jBxZEwVrwa",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "https://dawnselectmaster.tistory.com/5",
-      postNote: "티스토리 단품 리뷰 · ① 미니 크리스마스 트리 28cm"
-    },
-    X2: {
-      rank: "02",
-      badge: "XMAS",
-      cat: "트리 · 홈파티",
-      name: "LED 매직벌룬 + 아크릴 트리 세트",
-      price: "33,390원",
-      unit: "쿠팡 · 12/19 기준",
-      img: "assets/christmas/02.jpg",
-      alt: "LED가 들어간 골드 벌룬과 Santa is coming 아크릴 트리 세트",
-      fit: "cover",
-      pos: "50% 50%",
-      mood: "사진이 잘 나오는 홈파티 포토존",
-      line: "LED가 들어간 골드 벌룬과 Santa is coming 아크릴 트리. 사진이 잘 나오는 홈파티 포토존.",
-      one: "켜 두면 홈파티 배경이 바로 완성되는 벌룬 트리 세트.",
-      rating: "로켓배송 · 내일(12/20) 도착 확인",
-      good: "세워 두는 포토존 트리예요. 완제품 포장박스 구성이라 선물로도 나가요.",
-      warn: "옵션별 가격 차이가 커요(7,010원부터). 이 가격은 8산타이즈커밍 + 4골드 기준이니 결제 전 옵션을 확인하세요.",
-      fitFor: "홈파티 포토존을 한 번에 만들고 싶은 분",
-      href: "https://link.coupang.com/a/jBx2HXCnpA",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "https://dawnselectmaster.tistory.com/8",
-      postNote: "티스토리 단품 리뷰 · ④ 러블리팜 LED 매직벌룬 + 아크릴 트리"
-    },
-    X3: {
-      rank: "03",
-      badge: "XMAS",
-      cat: "트리 · 자취방",
-      name: "엘베린 크리스마스 벽트리 풀세트",
-      price: "24,900원",
-      unit: "쿠팡 · 12/19 기준",
-      img: "assets/christmas/03.jpg",
-      alt: "레드 리본과 곰돌이 장식이 달린 크리스마스 벽트리 풀세트",
-      fit: "cover",
-      pos: "100% 42%",
-      mood: "트리 놓을 자리 없는 방의 해법",
-      line: "트리 놓을 자리가 없는 방의 해법. 벽면 하나에 크리스마스가 통째로 붙어요.",
-      one: "벽에 붙이는 대형 벽트리 풀세트. 레드리본 베어 장식까지 한 번에.",
-      rating: "로켓배송 · 내일(12/20) 도착 확인",
-      good: "바닥 자리를 차지하지 않아요. 트리 자리 때문에 고민하던 원룸에 맞아요.",
-      warn: "벽에 붙이는 방식이라 벽지와 붙이는 도구를 먼저 확인하세요. 벽면 여유 폭도 재 보고 고르세요.",
-      fitFor: "트리 놓을 자리가 없는 원룸에 사는 분",
-      href: "https://link.coupang.com/a/jBx8xIIB5x",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "https://dawnselectmaster.tistory.com/6",
-      postNote: "티스토리 단품 리뷰 · ② 엘베린 크리스마스 벽트리"
-    },
-    X4: {
-      rank: "04",
-      badge: "XMAS",
-      cat: "조명 · 자취방",
-      name: "유피해피 RGB LED 줄조명",
-      price: "9,250원",
-      unit: "쿠팡 · 12/19 기준",
-      img: "assets/christmas/04.jpg",
-      alt: "모니터 뒤에 붙인 RGB 16색 LED 줄조명",
-      fit: "cover",
-      pos: "50% 50%",
-      mood: "9천 원대로 방 분위기 바꾸기",
-      line: "붙이는 LED 줄조명 하나로 책상 뒤가 단숨에 연말 분위기로 바뀝니다.",
-      one: "16색으로 바뀌는 붙이는 줄조명. 모니터 뒤·책상·벽트리 테두리에.",
-      rating: "로켓배송 · 내일(12/20) 도착 확인",
-      good: "9천 원대에 방 분위기를 제일 크게 바꾸는 아이템이에요.",
-      warn: "1개 구성이에요. 원하는 길이와 전원 방식은 상품 페이지에서 확인하세요.",
-      fitFor: "적은 돈으로 방 분위기부터 바꾸고 싶은 분",
-      href: "https://link.coupang.com/a/jBywdiFICi",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "https://dawnselectmaster.tistory.com/7",
-      postNote: "티스토리 단품 리뷰 · ③ 유피해피 RGB LED 줄조명"
-    },
-    X5: {
-      rank: "05",
-      badge: "XMAS",
-      cat: "홈파티 · 선물",
-      name: "포트메리온 크리스마스 트리 머그세트",
-      price: "16,110원",
-      unit: "쿠팡 · 12/19 기준",
-      img: "assets/christmas/05.jpg",
-      alt: "크리스마스 트리 그림이 들어간 스포드 머그 기프트 세트",
-      fit: "contain",
-      pos: "50% 50%",
-      mood: "커피 한 잔에도 연말이 와요",
-      line: "트리 그림이 들어간 스포드 머그 세트. 커피 한 잔에도 연말이 따라옵니다.",
-      one: "1만 원대 크리스마스 머그 기프트 세트. 연말 집들이·교환 선물용.",
-      rating: "로켓배송 · 내일(12/20) 도착 확인",
-      good: "세트라 선물 전달이 간단해요. 식탁 위에 두면 그 자체로 크리스마스예요.",
-      warn: "혼합색상 1세트 기준이에요. 세라믹 제품이라 받은 뒤 파손 여부를 먼저 확인하세요.",
-      fitFor: "연말 집들이·교환 선물을 간단히 챙기고 싶은 분",
-      href: "https://link.coupang.com/a/jByybkcsrQ",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "https://dawnselectmaster.tistory.com/9",
-      postNote: "티스토리 단품 리뷰 · ⑤ 포트메리온 크리스마스 머그세트"
-    },
-    X6: {
-      rank: "06",
-      badge: "XMAS",
-      cat: "홈파티 · 자취방",
-      name: "모던하우스 뚱냥이 산타애옹 접시 4종",
-      price: "16,180원",
-      unit: "쿠팡 · 12/19 기준",
-      img: "assets/christmas/06.jpg",
-      alt: "산타 고양이 그림이 들어간 접시 4종 세트",
-      fit: "contain",
-      pos: "50% 50%",
-      mood: "놓기만 해도 상이 크리스마스",
-      line: "산타 모자 쓴 고양이 그림 접시 네 장. 홈파티 상차림을 이 접시들로 바꿔 보세요.",
-      one: "접시 4종 세트. 놓기만 해도 테이블 위가 크리스마스가 돼요.",
-      rating: "로켓배송 · 내일(12/20) 도착 확인",
-      good: "접시마다 그림이 달라 상차림에 리듬이 생겨요. 산타 고양이 그림이 귀엽습니다.",
-      warn: "접시 4종, 화이트 기준이에요. 전자레인지·식기세척기 사용 여부는 상품 페이지에서 확인하세요.",
-      fitFor: "홈파티 상차림을 산타 고양이로 바꿔 보고 싶은 분",
-      href: "https://link.coupang.com/a/jByAvp5v4u",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "https://dawnselectmaster.tistory.com/10",
-      postNote: "티스토리 단품 리뷰 · ⑥ 모던하우스 뚱냥이 산타애옹 접시 4종"
-    },
-    X7: {
-      rank: "07",
-      badge: "XMAS",
-      cat: "홈파티 · 선물",
-      name: "빌레로이앤보흐 보스톤 고블렛 2p+기프트박스",
-      price: "32,500원",
-      unit: "쿠팡 · 12/19 기준",
-      img: "assets/christmas/07.jpg",
-      alt: "빌레로이앤보흐 보스톤 고블렛 2개와 기프트박스·쇼핑백",
-      fit: "cover",
-      pos: "50% 50%",
-      mood: "포장까지 끝난 연말 와인잔 선물",
-      line: "연말 홈파티 와인잔이자, 포장까지 끝난 선물 세트. 고블렛 두 개가 기프트박스에 들어 있어요.",
-      one: "빌레로이앤보흐 고블렛 2개 + 기프트박스 + 쇼핑백.",
-      rating: "로켓배송 · 내일(12/20) 도착 확인",
-      good: "쇼핑백까지 있어 그대로 선물로 나가요. 홈파티 테이블 격이 올라갑니다.",
-      warn: "크리스탈 소재라 식기세척기 사용 여부를 확인하세요. 손님이 많다면 두 잔으로는 부족할 수 있어요.",
-      fitFor: "포장까지 끝난 와인잔 선물을 찾는 분",
-      href: "https://link.coupang.com/a/jByCkfrXSm",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "https://dawnselectmaster.tistory.com/11",
-      postNote: "티스토리 단품 리뷰 · ⑦ 빌레로이앤보흐 보스톤 고블렛"
-    },
-    X8: {
-      rank: "08",
-      badge: "XMAS",
-      cat: "캔들 · 자취방",
-      name: "코코도르 윈터자스민 캔들 95g x4",
-      price: "16,910원",
-      unit: "쿠팡 · 12/19 기준",
-      img: "assets/christmas/08.jpg",
-      alt: "윈터자스민 향 코코도르 캔들 95g 4개",
-      fit: "contain",
-      pos: "50% 50%",
-      mood: "겨울 한정 향으로 채우는 방",
-      line: "겨울 한정 윈터자스민 향. 침실이든 홈파티든 불을 붙이면 공기가 겨울이 됩니다.",
-      one: "코코도르 스몰자 캔들 95g 네 개. 겨울 한정 향.",
-      rating: "로켓배송 · 내일(12/20) 도착 확인",
-      good: "네 개라 방·욕실·현관에 나눠 두기 좋아요. 겨울 향 이름이라 시즌 선물로도.",
-      warn: "95g 작은 사이즈예요. 향은 개인차가 크니 처음엔 가까이에서 확인하세요.",
-      fitFor: "겨울 냄새로 방 분위기를 내고 싶은 분",
-      href: "https://link.coupang.com/a/jByN5iamFU",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "https://dawnselectmaster.tistory.com/12",
-      postNote: "티스토리 단품 리뷰 · ⑧ 코코도르 윈터자스민 캔들"
-    },
-    X9: {
-      rank: "09",
-      badge: "XMAS",
-      cat: "선물 · 자취방",
-      name: "크리스마스 나노블럭 12종세트",
-      price: "15,700원",
-      unit: "쿠팡 · 12/19 기준",
-      img: "assets/christmas/09.jpg",
-      alt: "산타·루돌프·트리·기차 크리스마스 나노블럭 12종 세트",
-      fit: "contain",
-      pos: "50% 50%",
-      mood: "조립하는 재미, 책상 위 소품",
-      line: "산타·루돌프·트리·기차, 열두 개를 하나씩 조립해 책상 위에 세워요.",
-      one: "크리스마스 나노블럭 12종 세트. 조립해서 진열하는 데스크 소품.",
-      rating: "로켓배송 · 내일(12/20) 도착 확인",
-      good: "만들면서 기다리는 시간도 선물이 돼요. 책상·트리 밑에 진열하면 그대로 장식.",
-      warn: "작은 부품이 들어 있어요. 어린이에게 줄 거면 연령과 조립 난이도를 확인하세요.",
-      fitFor: "만들면서 기다리는 선물을 주고 싶은 분",
-      href: "https://link.coupang.com/a/jByQmtHxwO",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "https://dawnselectmaster.tistory.com/13",
-      postNote: "티스토리 단품 리뷰 · ⑨ 크리스마스 나노블럭 12종"
-    },
-    X10: {
-      rank: "10",
-      badge: "XMAS",
-      cat: "담요 · 자취방",
-      name: "코멧 홈 포근 플리스 똑딱이 담요",
-      price: "6,590원",
-      unit: "쿠팡 · 12/19 기준",
-      img: "assets/christmas/10.jpg",
-      alt: "똑딱이로 여며 입는 플리스 담요",
-      fit: "contain",
-      pos: "50% 50%",
-      mood: "여며 입는 겨울 자취방 담요",
-      line: "똑딱이로 여며 입는 극세사 플리스 담요. 겨울 자취방과 사무실 의자에 걸쳐 두기 좋아요.",
-      one: "6,590원 플리스 똑딱이 담요. 겨울 내내 쓰는 저가 스테디셀러.",
-      rating: "로켓배송 · 내일(12/20) 도착 확인",
-      good: "똑딱이로 여며 입을 수 있어 담요 겸 가운처럼 써요. 선물로도 실용적이에요.",
-      warn: "색상·사이즈 옵션은 상품 페이지에서 확인하세요. 목을 여미는 형태라 조임은 직접 조절해 보세요.",
-      fitFor: "자취방 의자에 걸쳐 둘 겨울 담요가 필요한 분",
-      href: "https://link.coupang.com/a/jBySXgZ7Zs",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "https://dawnselectmaster.tistory.com/14",
-      postNote: "티스토리 단품 리뷰 · ⑩ 코멧 플리스 똑딱이 담요"
-    },
-  };
-  Object.keys(XMAS_PRODUCTS).forEach(function (k) { PRODUCTS[k] = XMAS_PRODUCTS[k]; });
-
-  /* ── 겨울 인기 잡화 8종 (2026-12-20) ── */
-  var WINTER_PRODUCTS = {
-    W1: {
-      rank: "01",
-      badge: "WINTER",
-      cat: "가습기 · 자취방",
-      name: "굿루키 듀얼미스트 미니 무선 가습기",
-      price: "16,800원",
-      unit: "쿠팡 · 12/20 기준",
-      img: "assets/winter/01.jpg",
-      alt: "우드 상단과 화이트 몸통의 굿루키 듀얼미스트 미니 무선 가습기 두 대",
-      fit: "contain",
-      pos: "50% 50%",
-      mood: "건조한 밤, 책상 위 작은 안개",
-      line: "건조한 겨울 밤, 책상 위에 작은 안개가 피어오릅니다.",
-      one: "무드등 겸용 350ml 무선 미니 가습기. 침대 옆·책상 위에 놓기 좋은 크기예요.",
-      rating: "로켓배송 · 상품평 223",
-      good: "물통 350ml에 미스트가 360°로 돌아 원하는 곳으로 틀 수 있어요. 은은한 무드등이 같이 켜져요.",
-      warn: "대용량은 아니라 밤새 켜 두면 물이 먼저 떨어져요. 물은 매일 갈아 주시고, 가습 시간·충전 방식은 상품 페이지에서 확인하세요.",
-      fitFor: "책상 위에 올려둘 작은 가습기가 필요한 분",
-      href: "https://link.coupang.com/a/jCTBQpuCQu",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "",
-      postNote: "티스토리 단품 리뷰 · ① 굿루키 듀얼미스트 미니 가습기"
-    },
-    W2: {
-      rank: "02",
-      badge: "WINTER",
-      cat: "주방 · 자취방",
-      name: "ROYAI ONE 충전식 자동 회전 믹스컵",
-      price: "17,900원",
-      unit: "쿠팡 · 12/20 기준",
-      img: "assets/winter/02.jpg",
-      alt: "검은 스테인리스 컵에 담긴 우유와 자동 회전 믹스컵의 온도 표시",
-      fit: "cover",
-      pos: "100% 50%",
-      mood: "버튼 한 번, 저어 주는 컵",
-      line: "버튼 한 번, 저어 주는 컵. 밤에 코코아·미숫가루 타먹기 편해요.",
-      one: "충전식 자동 회전 믹스컵. 스테인리스 머그에 온도 표시가 붙어 있어요.",
-      rating: "로켓배송 · 상품평 1,157",
-      good: "버튼 한 번으로 안쪽이 저어져 가루가 잘 풀려요. 검은 스테인리스 머그에 온도 표시가 있어요.",
-      warn: "완전 방수 제품이 아니에요. 세척할 때 충전 단자 쪽에 물이 들어가지 않게 하시고, 충전선·배터리 사용 시간은 상품 페이지에서 확인하세요.",
-      fitFor: "코코아·미숫가루 타먹을 때 젓는 게 귀찮은 분",
-      href: "https://link.coupang.com/a/jCTDbzfTvU",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "",
-      postNote: "티스토리 단품 리뷰 · ② ROYAI ONE 자동 회전 믹스컵"
-    },
-    W3: {
-      rank: "03",
-      badge: "WINTER",
-      cat: "실내화 · 자취방",
-      name: "프로월드컵 방한 털 슬리퍼",
-      price: "14,380원",
-      unit: "쿠팡 · 12/20 기준",
-      img: "assets/winter/03.jpg",
-      alt: "크림색 니트 담요 위에 놓인 화이트 털 안감 방한 슬리퍼",
-      fit: "cover",
-      pos: "50% 50%",
-      mood: "찬 바닥에 발 내딛기 전에",
-      line: "찬 바닥에 발을 내딛기 전에, 털 안감이 먼저 감싸 줍니다.",
-      one: "안감 퍼(뽀글이) 남녀공용 방한 털 슬리퍼. 겨울 자취방 실내화.",
-      rating: "로켓배송 · 상품평 319",
-      good: "안쪽 전체가 퍼(뽀글이)로 되어 있고 앞코에 구멍이 있어요. 남녀공용이라 둘이 같이 신기 좋아요.",
-      warn: "와우할인가 14,380원 기준이에요(일반 16,920원). 사이즈 옵션과 정사이즈 여부는 상품 페이지에서 확인하세요.",
-      fitFor: "찬 바닥에서 발이 시린 자취방에 사는 분",
-      href: "https://link.coupang.com/a/jCTEvE9UPc",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "",
-      postNote: "티스토리 단품 리뷰 · ③ 프로월드컵 방한 털 슬리퍼"
-    },
-    W4: {
-      rank: "04",
-      badge: "WINTER",
-      cat: "전기요 · 침실",
-      name: "한일의료기 탄소열선 고급 전기요 HL-D205(25)",
-      price: "27,900원",
-      unit: "쿠팡 · 12/20 기준",
-      img: "assets/winter/04.jpg",
-      alt: "북극곰과 나무 패턴이 들어간 회색 탄소열선 전기요",
-      fit: "contain",
-      pos: "50% 50%",
-      mood: "이불 속을 미리 데워 두는 겨울",
-      line: "이불 속으로 들어가기 전, 먼저 데워 두는 겨울.",
-      one: "2만 원대 탄소열선 전기요. 9단 온도·15시간 자동 차단, 중형 100×180cm.",
-      rating: "로켓배송 · 상품평 78,583+",
-      good: "9단 온도 조절에 15시간 자동 차단, 과열 방지까지 들어 있어요. 조절기를 분리하면 세탁할 수 있어요.",
-      warn: "가격은 중형(100×180cm) 기준이에요. 소형·대형은 가격이 다르니 옵션을 확인하세요. 세탁 전에는 반드시 조절기를 분리하세요.",
-      fitFor: "이불 들어가기 전에 미리 데워 두고 싶은 분",
-      href: "https://link.coupang.com/a/jCTF2MJDxY",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "",
-      postNote: "티스토리 단품 리뷰 · ④ 한일의료기 탄소열선 전기요"
-    },
-    W5: {
-      rank: "05",
-      badge: "WINTER",
-      cat: "단열 · 자취방",
-      name: "아텍스 실리콘 외풍차단 문풍지 테이프 45mm x 5m",
-      price: "3,000원",
-      unit: "쿠팡 · 12/20 기준",
-      img: "assets/winter/05.jpg",
-      alt: "3M 문자가 찍힌 반투명 실리콘 문풍지 테이프 한 롤",
-      fit: "contain",
-      pos: "50% 50%",
-      mood: "3천 원으로 막는 문틈 바람",
-      line: "문 닫아도 스며드는 찬 바람, 3천 원으로 막아 봅니다.",
-      one: "반투명 실리콘 문풍지 테이프 45mm×5m. 창틀·문틈 외풍 막는 겨울 자취 필수템.",
-      rating: "로켓배송 · 상품평 6,721",
-      good: "반투명 실리콘 재질이라 붙여도 티가 덜 나요. 45mm 폭에 5m 길이라 창틀·문틈 여러 곳에 쓸 수 있어요.",
-      warn: "붙이기 전 틈의 폭을 먼저 재 보세요. 먼지와 물기를 닦은 뒤 붙여야 잘 붙어요.",
-      fitFor: "문 닫아도 찬 바람이 스며드는 집에 사는 분",
-      href: "https://link.coupang.com/a/jCTHmMZ2eO",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "",
-      postNote: "티스토리 단품 리뷰 · ⑤ 아텍스 실리콘 문풍지 테이프"
-    },
-    W6: {
-      rank: "06",
-      badge: "WINTER",
-      cat: "양말 · 침실",
-      name: "이지하임 무압박 수면양말 4켤레 세트",
-      price: "7,900원",
-      unit: "쿠팡 · 12/20 기준",
-      img: "assets/winter/06.jpg",
-      alt: "베이지색 극세사 수면양말을 신은 발과 네 켤레 세트 구성",
-      fit: "cover",
-      pos: "100% 55%",
-      mood: "발이 시려 잠 못 드는 밤에",
-      line: "발이 시려 잠 못 드는 밤, 조이지 않는 양말 한 켤레.",
-      one: "털빠짐 적은 남녀공용 극세사 수면양말 4켤레 세트.",
-      rating: "로켓배송 · 상품평 5,026",
-      good: "조이지 않는 무압박 밴드로 발목이 편해요. 털빠짐이 적은 극세사 소재 4켤레 세트예요.",
-      warn: "FREE 사이즈 1종이에요. 발이 크신 분은 상품 페이지의 실측을 확인하세요. 색상은 세트 구성에 따라 달라질 수 있어요.",
-      fitFor: "발이 시려 잠들기 어려운 분",
-      href: "https://link.coupang.com/a/jCTIJ13q32",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "",
-      postNote: "티스토리 단품 리뷰 · ⑥ 이지하임 무압박 수면양말"
-    },
-    W7: {
-      rank: "07",
-      badge: "WINTER",
-      cat: "텀블러 · 주방",
-      name: "오슬로 아웃백 텀블러 700ml (그린)",
-      price: "11,470원",
-      unit: "쿠팡 · 12/20 기준",
-      img: "assets/winter/07.jpg",
-      alt: "손잡이 고리가 달린 초록색 오슬로 아웃백 텀블러 700ml",
-      fit: "contain",
-      pos: "50% 50%",
-      mood: "한 번 끓인 차, 밤새 따뜻하게",
-      line: "한 번 끓인 차, 밤새 따뜻하게 들고 다니기.",
-      one: "스테인리스 304 이중진공 700ml 텀블러. 뚜껑 손잡이 고리·차량 컵홀더 호환.",
-      rating: "로켓배송 · 상품평 17,079",
-      good: "스테인리스 304 이중진공 구조예요. 뚜껑에 손잡이 고리가 있고, 지름이 7.4cm라 차량 컵홀더에도 들어가요.",
-      warn: "뜨거운 음료를 담으면 목 넘김에 주의하세요. 뚜껑 세척과 식기세척기 사용 여부는 상품 페이지에서 확인하세요.",
-      fitFor: "따뜻한 차를 오래 들고 다니고 싶은 분",
-      href: "https://link.coupang.com/a/jCTKeA74QS",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "",
-      postNote: "티스토리 단품 리뷰 · ⑦ 오슬로 아웃백 텀블러 700ml"
-    },
-    W8: {
-      rank: "08",
-      badge: "WINTER",
-      cat: "발난로 · 책상",
-      name: "에어보나 접이식 파티션 히터 AB-992PH",
-      price: "37,500원",
-      unit: "쿠팡 · 12/20 기준",
-      img: "assets/winter/08.jpg",
-      alt: "3면으로 접어 펼치는 회색 판넬식 파티션 히터와 담요",
-      fit: "contain",
-      pos: "50% 50%",
-      mood: "책상 밑 발끝이 시린 날",
-      line: "책상 밑 발끝이 시린 날, 3면으로 감싸는 파티션 난로.",
-      one: "165W 저전력 파티션 발난로. 3단계 온도·3시간 자동 차단·담요 포함.",
-      rating: "로켓배송 · 상품평 2,296",
-      good: "3면 파티션이라 책상 아래 발을 감싸고, 카본 원적외선 3단계 온도로 맞춰 써요. 담요(100×70cm)가 같이 들어 있어요.",
-      warn: "165W 저전력이라 방 전체를 데우는 난로는 아니에요. 접었을 때와 펼쳤을 때 폭을 재서 책상 아래 공간을 확인하세요.",
-      fitFor: "책상 밑 발끝이 시린 자취방·사무실에 쓰는 분",
-      href: "https://link.coupang.com/a/jCTLZ9G2G4",
-      goLabel: "쿠팡에서 보기",
-      rvTitle: "실사용 체크포인트 3가지",
-      post: "",
-      postNote: "티스토리 단품 리뷰 · ⑧ 에어보나 접이식 파티션 히터"
-    },
-  };
-  Object.keys(WINTER_PRODUCTS).forEach(function (k) { PRODUCTS[k] = WINTER_PRODUCTS[k]; });
-
-  /* ── 상단 갈래 탭 ── */
-  var gnav = $('#gnav');
-  var gbtns = gnav ? $$('.gnav-btn', gnav) : [];
-  function setGnav(key) {
-    gbtns.forEach(function (b) {
-      b.setAttribute('aria-pressed', b.getAttribute('data-goto') === key ? 'true' : 'false');
-    });
+  function setCat(key) {
+    if (key !== 'all' && !NOTES[key]) key = 'all';
+    navBtns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-cat') === key ? 'true' : 'false'); });
+    cards.forEach(function (c) { c.setAttribute('aria-pressed', c.getAttribute('data-cat') === key ? 'true' : 'false'); });
+    if (key === 'all') {
+      note.innerHTML = '<b>준비 중</b> — 상품을 고르고 링크를 확인하는 대로, 위 갈래 탭 순서대로 차례로 이 자리에 올라옵니다.';
+    } else {
+      note.innerHTML = '<b>' + NOTES[key].split(' — ')[0] + '</b> — ' + NOTES[key].split(' — ').slice(1).join(' — ');
+    }
   }
-  function scrollToShelf(el) {
-    if (!el) return;
+
+  function scrollToShelf() {
+    var gnav = $('#gnav');
     var offset = (gnav ? gnav.offsetHeight : 0) + 10;
-    var y = el.getBoundingClientRect().top + (window.pageYOffset || document.documentElement.scrollTop || 0) - offset;
+    var y = shelf.getBoundingClientRect().top + (window.pageYOffset || document.documentElement.scrollTop || 0) - offset;
     if (y < 0) y = 0;
     try { window.scrollTo({ top: y, behavior: 'smooth' }); } catch (err) { window.scrollTo(0, y); }
   }
 
-  /* ── 겨울 물건 갈래 필터 ── */
-  var wtabs = $('#winterTabs');
-  var wcards = $$('#winterGrid .p-card');
-  function setWFilter(key) {
-    if (['all', 'warm', 'room', 'desk'].indexOf(key) < 0) key = 'all';
-    if (!wtabs) return;
-    $$('.tab', wtabs).forEach(function (b) {
-      b.setAttribute('aria-pressed', b.getAttribute('data-wcat') === key ? 'true' : 'false');
+  navBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var k = b.getAttribute('data-cat');
+      setCat(k);
+      if (k === 'all') { try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (err) { window.scrollTo(0, 0); } }
+      else scrollToShelf();
     });
-    wcards.forEach(function (c) {
-      var cats = (c.getAttribute('data-wcats') || '').split(' ');
-      c.hidden = !(key === 'all' || cats.indexOf(key) > -1);
-    });
-    wtabs.setAttribute('data-active', key);
-    setGnav('winter');
-  }
-  if (wtabs) {
-    wtabs.addEventListener('click', function (e) {
-      var b = e.target.closest ? e.target.closest('.tab') : null;
-      if (b) setWFilter(b.getAttribute('data-wcat'));
-    });
-  }
-
-  /* ── TOP 5 카테고리 필터 (온기 · 자취방 · 주방·책상) ── */
-  var tabs = $('#catTabs');
-  var cards = $$('#productGrid .p-card');
-  function setFilter(key) {
-    if (['all', 'warm', 'room', 'desk'].indexOf(key) < 0) key = 'all';
-    if (!tabs) return;
-    $$('.tab', tabs).forEach(function (b) {
-      b.setAttribute('aria-pressed', b.getAttribute('data-cat') === key ? 'true' : 'false');
-    });
-    cards.forEach(function (c) {
-      var cats = (c.getAttribute('data-tcats') || '').split(' ');
-      c.hidden = !(key === 'all' || cats.indexOf(key) > -1);
-    });
-    tabs.setAttribute('data-active', key);
-    setGnav('all');
-  }
-  if (tabs) {
-    tabs.addEventListener('click', function (e) {
-      var b = e.target.closest ? e.target.closest('.tab') : null;
-      if (b) setFilter(b.getAttribute('data-cat'));
-    });
-  }
-
-  /* ── 크리스마스 상황별 필터 ── */
-  var xtabs = $('#xmasTabs');
-  var xcards = $$('#xmasGrid .p-card');
-  function setXFilter(key) {
-    if (['all', 'room', 'party', 'gift'].indexOf(key) < 0) key = 'all';
-    if (!xtabs) return;
-    $$('.tab', xtabs).forEach(function (b) {
-      b.setAttribute('aria-pressed', b.getAttribute('data-xcat') === key ? 'true' : 'false');
-    });
-    xcards.forEach(function (c) {
-      var cats = (c.getAttribute('data-xcats') || '').split(' ');
-      c.hidden = !(key === 'all' || cats.indexOf(key) > -1);
-    });
-    xtabs.setAttribute('data-active', key);
-    setGnav(key === 'party' ? 'party' : key === 'gift' ? 'gift' : 'xmas');
-  }
-  if (xtabs) {
-    xtabs.addEventListener('click', function (e) {
-      var b = e.target.closest ? e.target.closest('.tab') : null;
-      if (b) setXFilter(b.getAttribute('data-xcat'));
-    });
-  }
-
-  /* ── 상단 갈래 탭 동작 (전체 · 겨울 자취 · 크리스마스 · 홈파티 · 선물) ── */
-  if (gnav) {
-    gnav.addEventListener('click', function (e) {
-      var b = e.target.closest ? e.target.closest('.gnav-btn') : null;
-      if (!b) return;
-      var k = b.getAttribute('data-goto');
-      if (k === 'all') {
-        setXFilter('all'); setWFilter('all'); setFilter('all'); setGnav('all');
-        try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (err) { window.scrollTo(0, 0); }
-      } else if (k === 'winter') {
-        setWFilter('all'); setGnav('winter'); scrollToShelf($('#winterShelf'));
-      } else if (k === 'xmas') {
-        setXFilter('all'); setGnav('xmas'); scrollToShelf($('#xmasShelf'));
-      } else if (k === 'party') {
-        setXFilter('party'); setGnav('party'); scrollToShelf($('#xmasShelf'));
-      } else if (k === 'gift') {
-        setXFilter('gift'); setGnav('gift'); scrollToShelf($('#xmasShelf'));
-      }
-    });
-  }
-
-  /* ── 상세 모달 (바텀시트) ── */
-  var backdrop = $('#sheetBackdrop');
-  var sheet = $('#sheet');
-  var closeBtn = $('#sheetClose');
-  var lastTrigger = null;
-  var isOpen = false;
-
-  function fill(key) {
-    var p = PRODUCTS[key];
-    if (!p) return;
-    $('#sheetBadge').innerHTML = '<i>' + (p.badge || 'TOP') + '</i>' + p.rank;
-    $('#sheetCat').textContent = p.cat;
-    $('#sheetTitle').textContent = p.name;
-    $('#sheetPrice').textContent = p.price;
-    $('#sheetUnit').textContent = p.unit;
-    $('#sheetLine').textContent = p.line;
-    $('#sheetOneText').textContent = p.one;
-    $('#sheetRating').textContent = p.rating;
-    $('#sheetGood').textContent = p.good;
-    $('#sheetWarn').textContent = p.warn;
-    $('#sheetFit').textContent = p.fitFor || '';
-    var img = $('#sheetImg');
-    img.src = p.img; img.alt = p.alt;
-    var media = $('#sheetMedia');
-    media.classList.toggle('contain', p.fit === 'contain');
-    media.style.setProperty('--pos', p.pos);
-    var go = $('#sheetGo');
-    go.href = p.href;
-    go.innerHTML = (p.goLabel || '쿠팡에서 보기') + ' <span aria-hidden="true">→</span>';
-    var post = $('#sheetPost');
-    var note = $('#sheetPostNote');
-    if (p.post) {
-      post.style.display = '';
-      post.href = p.post;
-      post.setAttribute('aria-label', (p.postNote || p.name + ' 사용 메모') + ' — 티스토리에서 보기');
-      note.textContent = p.postNote || '';
-      note.style.display = p.postNote ? '' : 'none';
-    } else {
-      post.style.display = 'none';
-      post.removeAttribute('href');
-      note.textContent = '';
-      note.style.display = 'none';
-    }
-  }
-
-  function focusables() {
-    return $$('a[href], button:not([disabled])', sheet).filter(function (el) { return el.offsetParent !== null; });
-  }
-
-  function openSheet(key, trigger) {
-    if (!PRODUCTS[key]) return;
-    fill(key);
-    lastTrigger = trigger || null;
-    backdrop.hidden = false;
-    $('#sheetScroll').scrollTop = 0;
-    void backdrop.offsetWidth;           /* transition trigger */
-    backdrop.classList.add('is-open');
-    document.body.classList.add('modal-open');
-    isOpen = true;
-    closeBtn.focus({ preventScroll: true });
-  }
-
-  function closeSheet() {
-    if (!isOpen) return;
-    isOpen = false;
-    backdrop.classList.remove('is-open');
-    document.body.classList.remove('modal-open');
-    var done = function () { if (!isOpen) backdrop.hidden = true; };
-    window.setTimeout(done, 260);
-    if (lastTrigger && lastTrigger.focus) lastTrigger.focus({ preventScroll: true });
-  }
-
-  document.addEventListener('click', function (e) {
-    var det = e.target.closest ? e.target.closest('.p-detail') : null;
-    if (det) {
-      var card = det.closest('.p-card');
-      if (card) openSheet(card.getAttribute('data-p') || card.getAttribute('data-x') || '', det);
-    }
   });
-  closeBtn.addEventListener('click', closeSheet);
-  backdrop.addEventListener('click', function (e) { if (e.target === backdrop) closeSheet(); });
-  document.addEventListener('keydown', function (e) {
-    if (!isOpen) return;
-    if (e.key === 'Escape') { e.preventDefault(); closeSheet(); return; }
-    if (e.key === 'Tab') {
-      var f = focusables();
-      if (!f.length) return;
-      var first = f[0], last = f[f.length - 1];
-      if (e.shiftKey && (document.activeElement === first || document.activeElement === closeBtn)) { e.preventDefault(); last.focus(); }
-      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
-      else if (document.activeElement && !sheet.contains(document.activeElement)) { e.preventDefault(); first.focus(); }
-    }
+  cards.forEach(function (c) {
+    c.addEventListener('click', function () { setCat(c.getAttribute('data-cat')); });
   });
 
-  /* ── PWA 서비스 워커 ── */
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.protocol === 'http:')) {
-    window.addEventListener('load', function () {
-      navigator.serviceWorker.register('sw.js').catch(function () {});
-    });
+    window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
   }
 })();
 </script>
