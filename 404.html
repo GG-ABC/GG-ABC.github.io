@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>페이지를 찾을 수 없습니다 — 새벽잡화점</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d1b18'/%3E%3Cpath d='M41 16a17 17 0 1 0 7 30 14 14 0 1 1-7-30z' fill='%23f3ede1'/%3E%3Ccircle cx='44' cy='24' r='3' fill='%23e3c08b'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f5f2ec; --surface:#fffdf8; --ink:#1d1b18; --muted:#544f46; --faint:#6b655a;
+  --line:#e0d9cc; --accent:#6b4a1f; --accent-ink:#fff8ea;
+  --chip-bg:#fffdf8; --chip-on-bg:#1d1b18; --chip-on-ink:#f7f2e8;
+  --fit-bg:#efe4d0; --fit-ink:#523d1b; --mat-bg:#f0ebe2; --mat-ink:#453f36;
+  --cta-off-bg:#ece7dd; --cta-off-ink:#575147;
+  --bar-bg:#1d1b18; --bar-ink:#f3ede1;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1f24; --ink:#ece6dc; --muted:#b6afa1; --faint:#9a9385;
+    --line:#2d3239; --accent:#e3c08b; --accent-ink:#1c160a;
+    --chip-bg:#1b1f24; --chip-on-bg:#ece6dc; --chip-on-ink:#14171a;
+    --fit-bg:#2c2820; --fit-ink:#e9c98f; --mat-bg:#242930; --mat-ink:#cdc6b8;
+    --cta-off-bg:#242930; --cta-off-ink:#a49d8f;
+    --bar-bg:#090a0c; --bar-ink:#e9e2d4;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;font-size:15px;line-height:1.5;letter-spacing:-0.01em}
+a{color:var(--accent)}
+.disclosure{margin:0;padding:10px 14px;background:var(--bar-bg);color:var(--bar-ink);font-size:12.5px;line-height:1.45;text-align:center}
+.wrap{max-width:1200px;margin:0 auto;padding:0 14px}
+.hero{padding:26px 0 4px}
+.wordmark{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.28em;color:var(--accent)}
+h1{margin:0 0 8px;font-size:25px;line-height:1.3;letter-spacing:-0.02em}
+.lede{margin:0;color:var(--muted);font-size:14px}
+.meta-line{margin:8px 0 0;font-size:12px;color:var(--faint)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:14px 0 4px;margin:0;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--chip-bg);color:var(--ink);font:inherit;font-size:13.5px;cursor:pointer;white-space:nowrap}
+.chip .n{font-size:11.5px;color:var(--muted)}
+.chip:disabled{opacity:.55;cursor:default}
+.chip[aria-pressed="true"]{background:var(--chip-on-bg);color:var(--chip-on-ink);border-color:var(--chip-on-bg)}
+.chip[aria-pressed="true"] .n{color:var(--chip-on-ink)}
+.chip:focus-visible,.cta:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.count{margin:6px 0 12px;font-size:12.5px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (min-width:760px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
+@media (min-width:1080px){.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}}
+.card{display:flex;flex-direction:column;gap:7px;min-width:0;padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.card[hidden]{display:none}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:0}
+.cat{font-size:11.5px;color:var(--muted)}
+.fit{flex:0 0 auto;padding:3px 7px;border-radius:999px;background:var(--fit-bg);color:var(--fit-ink);font-size:11px;font-weight:700;white-space:nowrap}
+.name{margin:0;font-size:14px;line-height:1.4;font-weight:700;overflow-wrap:anywhere}
+.mats{display:flex;flex-wrap:wrap;gap:4px;margin:0}
+.mats span{padding:2px 6px;border-radius:6px;background:var(--mat-bg);color:var(--mat-ink);font-size:10.5px}
+.reason{margin:0;font-size:12px;line-height:1.45;color:var(--muted)}
+.price{margin:1px 0 0}
+.price strong{font-size:16px;font-weight:800;letter-spacing:-0.02em}
+.price-meta{margin:2px 0 0;font-size:11px;line-height:1.4;color:var(--faint)}
+.pop{margin:0;font-size:11px;line-height:1.4;color:var(--muted)}
+.pop a{font-size:11px;text-underline-offset:2px;white-space:nowrap}
+.nb{white-space:nowrap}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:40px;margin-top:auto;padding:0 10px;border-radius:9px;font:inherit;font-size:13px;font-weight:700;text-decoration:none;text-align:center}
+.cta-on{background:var(--chip-on-bg);color:var(--chip-on-ink)}
+.cta-off{background:var(--cta-off-bg);color:var(--cta-off-ink);border:1px solid var(--line);cursor:not-allowed}
+.notes{margin:34px 0 0;padding-top:20px;border-top:1px solid var(--line)}
+.notes h2{margin:0 0 12px;font-size:17px}
+.criteria{display:grid;grid-template-columns:1fr;gap:10px;margin:0;padding:0;list-style:none}
+@media (min-width:760px){.criteria{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.criteria li{padding:12px 14px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+.criteria b{display:block;margin-bottom:3px;font-size:13.5px}
+.criteria span{font-size:12.5px;color:var(--muted)}
+.guard,.notes p{margin:10px 0 0;font-size:13px;color:var(--muted)}
+footer{margin-top:32px;padding:18px 0 36px;border-top:1px solid var(--line);font-size:12px;line-height:1.6;color:var(--faint)}
+footer .biz{margin:0;color:var(--muted)}
+footer p{margin:4px 0 0}
+@media (max-width:480px){
+  h1{font-size:22px}
+  .wrap{padding:0 12px}
+  .card{padding:10px}
+  .name{font-size:13.5px}
+  .price strong{font-size:15px}
+}
+</style>
+</head>
+<body>
+<p class="disclosure" role="note">이 사이트의 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+<div class="wrap">
+<header class="hero">
+  <p class="wordmark">DAWN / SELECT</p>
+  <h1>페이지를 찾을 수 없습니다</h1>
+  <p class="lede">주소가 바뀌었거나 페이지가 정리되었습니다. 새벽잡화점 1페이지로 돌아가 주세요.</p>
+  <p class="meta-line"><a href="/">dawnselect.com 첫 페이지로 가기</a></p>
+</header>
+</div>
+</body>
+</html>

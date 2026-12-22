@@ -1,29 +1,387 @@
 <!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>dawnselect</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html, body { height: 100%; }
-    body {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: #ffffff;
-      color: #111111;
-      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", sans-serif;
-    }
-    .box { text-align: center; padding: 24px; }
-    h1 { font-size: 20px; font-weight: 600; letter-spacing: -0.02em; }
-    p { margin-top: 8px; font-size: 14px; color: #777777; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>새벽잡화점 — 밤과 새벽의 생활 잡화 21종 큐레이션</title>
+<meta name="description" content="밤과 새벽에 어울리는 생활 잡화 21종을 카테고리별로 골라 담았습니다. 가격은 확인 시점 기준이며 변동될 수 있습니다.">
+<link rel="canonical" href="https://dawnselect.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="새벽잡화점">
+<meta property="og:title" content="새벽잡화점 — 밤과 새벽의 생활 잡화 21종 큐레이션">
+<meta property="og:description" content="밤과 새벽에 어울리는 생활 잡화 21종을 카테고리별로 골라 담았습니다. 가격은 확인 시점 기준이며 변동될 수 있습니다.">
+<meta property="og:url" content="https://dawnselect.com/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f2ec">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121417">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d1b18'/%3E%3Cpath d='M41 16a17 17 0 1 0 7 30 14 14 0 1 1-7-30z' fill='%23f3ede1'/%3E%3Ccircle cx='44' cy='24' r='3' fill='%23e3c08b'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f5f2ec; --surface:#fffdf8; --ink:#1d1b18; --muted:#544f46; --faint:#6b655a;
+  --line:#e0d9cc; --accent:#6b4a1f; --accent-ink:#fff8ea;
+  --chip-bg:#fffdf8; --chip-on-bg:#1d1b18; --chip-on-ink:#f7f2e8;
+  --fit-bg:#efe4d0; --fit-ink:#523d1b; --mat-bg:#f0ebe2; --mat-ink:#453f36;
+  --cta-off-bg:#ece7dd; --cta-off-ink:#575147;
+  --bar-bg:#1d1b18; --bar-ink:#f3ede1;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121417; --surface:#1b1f24; --ink:#ece6dc; --muted:#b6afa1; --faint:#9a9385;
+    --line:#2d3239; --accent:#e3c08b; --accent-ink:#1c160a;
+    --chip-bg:#1b1f24; --chip-on-bg:#ece6dc; --chip-on-ink:#14171a;
+    --fit-bg:#2c2820; --fit-ink:#e9c98f; --mat-bg:#242930; --mat-ink:#cdc6b8;
+    --cta-off-bg:#242930; --cta-off-ink:#a49d8f;
+    --bar-bg:#090a0c; --bar-ink:#e9e2d4;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;font-size:15px;line-height:1.5;letter-spacing:-0.01em}
+a{color:var(--accent)}
+.disclosure{margin:0;padding:10px 14px;background:var(--bar-bg);color:var(--bar-ink);font-size:12.5px;line-height:1.45;text-align:center}
+.wrap{max-width:1200px;margin:0 auto;padding:0 14px}
+.hero{padding:26px 0 4px}
+.wordmark{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.28em;color:var(--accent)}
+h1{margin:0 0 8px;font-size:25px;line-height:1.3;letter-spacing:-0.02em}
+.lede{margin:0;color:var(--muted);font-size:14px}
+.meta-line{margin:8px 0 0;font-size:12px;color:var(--faint)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:14px 0 4px;margin:0;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--chip-bg);color:var(--ink);font:inherit;font-size:13.5px;cursor:pointer;white-space:nowrap}
+.chip .n{font-size:11.5px;color:var(--muted)}
+.chip:disabled{opacity:.55;cursor:default}
+.chip[aria-pressed="true"]{background:var(--chip-on-bg);color:var(--chip-on-ink);border-color:var(--chip-on-bg)}
+.chip[aria-pressed="true"] .n{color:var(--chip-on-ink)}
+.chip:focus-visible,.cta:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.count{margin:6px 0 12px;font-size:12.5px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (min-width:760px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
+@media (min-width:1080px){.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}}
+.card{display:flex;flex-direction:column;gap:7px;min-width:0;padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.card[hidden]{display:none}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:0}
+.cat{font-size:11.5px;color:var(--muted)}
+.fit{flex:0 0 auto;padding:3px 7px;border-radius:999px;background:var(--fit-bg);color:var(--fit-ink);font-size:11px;font-weight:700;white-space:nowrap}
+.name{margin:0;font-size:14px;line-height:1.4;font-weight:700;overflow-wrap:anywhere}
+.mats{display:flex;flex-wrap:wrap;gap:4px;margin:0}
+.mats span{padding:2px 6px;border-radius:6px;background:var(--mat-bg);color:var(--mat-ink);font-size:10.5px}
+.reason{margin:0;font-size:12px;line-height:1.45;color:var(--muted)}
+.price{margin:1px 0 0}
+.price strong{font-size:16px;font-weight:800;letter-spacing:-0.02em}
+.price-meta{margin:2px 0 0;font-size:11px;line-height:1.4;color:var(--faint)}
+.pop{margin:0;font-size:11px;line-height:1.4;color:var(--muted)}
+.pop a{font-size:11px;text-underline-offset:2px;white-space:nowrap}
+.nb{white-space:nowrap}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:40px;margin-top:auto;padding:0 10px;border-radius:9px;font:inherit;font-size:13px;font-weight:700;text-decoration:none;text-align:center}
+.cta-on{background:var(--chip-on-bg);color:var(--chip-on-ink)}
+.cta-off{background:var(--cta-off-bg);color:var(--cta-off-ink);border:1px solid var(--line);cursor:not-allowed}
+.notes{margin:34px 0 0;padding-top:20px;border-top:1px solid var(--line)}
+.notes h2{margin:0 0 12px;font-size:17px}
+.criteria{display:grid;grid-template-columns:1fr;gap:10px;margin:0;padding:0;list-style:none}
+@media (min-width:760px){.criteria{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.criteria li{padding:12px 14px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+.criteria b{display:block;margin-bottom:3px;font-size:13.5px}
+.criteria span{font-size:12.5px;color:var(--muted)}
+.guard,.notes p{margin:10px 0 0;font-size:13px;color:var(--muted)}
+footer{margin-top:32px;padding:18px 0 36px;border-top:1px solid var(--line);font-size:12px;line-height:1.6;color:var(--faint)}
+footer .biz{margin:0;color:var(--muted)}
+footer p{margin:4px 0 0}
+@media (max-width:480px){
+  h1{font-size:22px}
+  .wrap{padding:0 12px}
+  .card{padding:10px}
+  .name{font-size:13.5px}
+  .price strong{font-size:15px}
+}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"새벽잡화점 — 밤과 새벽의 생활 잡화 21종","url":"https://dawnselect.com/","numberOfItems":21,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://dawnselect.com/#item-desk_leather_mat","item":{"@type":"Product","name":"양면 가죽 데스크매트 (깐깐공주)","category":"데스크·오피스 소품"}},{"@type":"ListItem","position":2,"url":"https://dawnselect.com/#item-bath_hetras_diffuser","item":{"@type":"Product","name":"헤트라스 프리미엄 대용량 디퓨저 510ml 2개입 기획세트","category":"욕실·바디·향"}},{"@type":"ListItem","position":3,"url":"https://dawnselect.com/#item-kitchen_yoon_mug","item":{"@type":"Product","name":"윤도자기 차곡 국산 머그","category":"주방·카페 소품"}},{"@type":"ListItem","position":4,"url":"https://dawnselect.com/#item-storage_felt_basket","item":{"@type":"Product","name":"마롱즈 접이식 펠트 수납 바구니 4size","category":"수납·정리"}},{"@type":"ListItem","position":5,"url":"https://dawnselect.com/#item-sleep_macks_set","item":{"@type":"Product","name":"Macks 코없는 수면안대 + 이어플러그 1쌍 + 파우치 세트","category":"수면·휴식"}},{"@type":"ListItem","position":6,"url":"https://dawnselect.com/#item-mobile_sinji_cable","item":{"@type":"Product","name":"신지모루 단선 방지 C타입-C타입 L자형 앵글 우븐 패브릭 100W PD 충전 케이블 2m","category":"휴대·디지털 소품"}},{"@type":"ListItem","position":7,"url":"https://dawnselect.com/#item-light_brello_mini","item":{"@type":"Product","name":"홈비 브렐로 미니 무드등 LED 테이블 램프","category":"조명·오브제"}},{"@type":"ListItem","position":8,"url":"https://dawnselect.com/#item-desk_monitor_stand","item":{"@type":"Product","name":"큐데스크 메탈 모니터받침대 (무광코팅, 2size)","category":"데스크·오피스 소품"}},{"@type":"ListItem","position":9,"url":"https://dawnselect.com/#item-bath_plantnara_handwash","item":{"@type":"Product","name":"식물나라 순한 항균 버블 핸드워시 280ml (유자향/무화과향)","category":"욕실·바디·향"}},{"@type":"ListItem","position":10,"url":"https://dawnselect.com/#item-kitchen_glass_plisse","item":{"@type":"Product","name":"달팽이리빙 1+1 메종치비네 링클 강화유리 플리츠 유리컵 390ml","category":"주방·카페 소품"}},{"@type":"ListItem","position":11,"url":"https://dawnselect.com/#item-storage_ceramic_tray","item":{"@type":"Product","name":"로즈소녀하우스 세라믹 악세사리 트레이","category":"수납·정리"}},{"@type":"ListItem","position":12,"url":"https://dawnselect.com/#item-sleep_kkuljam_mask","item":{"@type":"Product","name":"꿀잠연구소 3세대 4D 딥슬립 수면안대","category":"수면·휴식"}},{"@type":"ListItem","position":13,"url":"https://dawnselect.com/#item-mobile_maxsteel_charger","item":{"@type":"Product","name":"맥스틸 25W GaN 2포트 PD PPS 초고속 충전기 (화이트)","category":"휴대·디지털 소품"}},{"@type":"ListItem","position":14,"url":"https://dawnselect.com/#item-light_hanji_shubitz","item":{"@type":"Product","name":"히트조명 슈비츠 한지 조명 단스탠드 2type","category":"조명·오브제"}},{"@type":"ListItem","position":15,"url":"https://dawnselect.com/#item-desk_muji_filebox","item":{"@type":"Product","name":"무인양품 폴리프로필렌 스탠드 파일박스 (2size/2color)","category":"데스크·오피스 소품"}},{"@type":"ListItem","position":16,"url":"https://dawnselect.com/#item-bath_cottonliving_towel","item":{"@type":"Product","name":"코튼리빙 40수 코마사 호텔컬렉션 수건 10장세트 (200g)","category":"욕실·바디·향"}},{"@type":"ListItem","position":17,"url":"https://dawnselect.com/#item-kitchen_ceramic_tray","item":{"@type":"Product","name":"이이공브이샵 글로시 화이트 실버 비정형 도자기 카페트레이","category":"주방·카페 소품"}},{"@type":"ListItem","position":18,"url":"https://dawnselect.com/#item-storage_fabric_box","item":{"@type":"Product","name":"더그란데 패브릭 리빙박스 수납함 (오늘의집 단독)","category":"수납·정리"}},{"@type":"ListItem","position":19,"url":"https://dawnselect.com/#item-sleep_origio_blanket","item":{"@type":"Product","name":"오리고 26F/W 플리스 블랭킷 7color 3size","category":"수면·휴식"}},{"@type":"ListItem","position":20,"url":"https://dawnselect.com/#item-mobile_baowato_powerbank","item":{"@type":"Product","name":"바우아토 포켓쉴 케이블 일체형 보조배터리 20000mAh PD 22.5W","category":"휴대·디지털 소품"}},{"@type":"ListItem","position":21,"url":"https://dawnselect.com/#item-storage_magnet_board","item":{"@type":"Product","name":"A의 취향 아크릴 자석 메모보드 3types (냉장고·현관문)","category":"수납·정리"}}]}</script>
 </head>
 <body>
-  <div class="box">
-    <h1>dawnselect</h1>
-    <p>사이트를 초기화하고 준비 중입니다.</p>
-  </div>
+<p class="disclosure" role="note">이 사이트의 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+<div class="wrap">
+<header class="hero">
+  <p class="wordmark">DAWN / SELECT</p>
+  <h1>새벽잡화점 — 밤과 새벽의 생활 잡화 <span class="nb">21종</span> 큐레이션</h1>
+  <p class="lede">밤과 새벽에 손이 가는 생활 잡화 21종을 골라 담았습니다. 가격과 인기 지표는 확인 시점 기준이며 변동될 수 있습니다.</p>
+  <p class="meta-line">7개 카테고리 · 21종 · 가격·인기 근거 확인일은 카드별 표기 (페이지 구성 2026-12-22)</p>
+</header>
+<nav class="chips" aria-label="카테고리 필터">
+<button class="chip" type="button" data-filter="all" data-label="전체" aria-pressed="true" disabled>전체 <span class="n">21</span></button>
+<button class="chip" type="button" data-filter="desk" data-label="데스크" aria-pressed="false" title="데스크·오피스 소품" disabled>데스크 <span class="n">3</span></button>
+<button class="chip" type="button" data-filter="bath" data-label="욕실·향" aria-pressed="false" title="욕실·바디·향" disabled>욕실·향 <span class="n">3</span></button>
+<button class="chip" type="button" data-filter="kitchen" data-label="주방·카페" aria-pressed="false" title="주방·카페 소품" disabled>주방·카페 <span class="n">3</span></button>
+<button class="chip" type="button" data-filter="storage" data-label="수납·정리" aria-pressed="false" title="수납·정리" disabled>수납·정리 <span class="n">4</span></button>
+<button class="chip" type="button" data-filter="sleep" data-label="수면·휴식" aria-pressed="false" title="수면·휴식" disabled>수면·휴식 <span class="n">3</span></button>
+<button class="chip" type="button" data-filter="mobile" data-label="휴대·디지털" aria-pressed="false" title="휴대·디지털 소품" disabled>휴대·디지털 <span class="n">3</span></button>
+<button class="chip" type="button" data-filter="light" data-label="조명·오브제" aria-pressed="false" title="조명·오브제" disabled>조명·오브제 <span class="n">2</span></button>
+</nav>
+<noscript><p class="count">JavaScript를 켜면 카테고리 필터를 사용할 수 있습니다. 지금은 전체 21종이 모두 보입니다.</p></noscript>
+<p id="count" class="count" aria-live="polite">전체 21종</p>
+<p id="storage-note" class="count" role="status" hidden></p>
+<main>
+<section class="grid" aria-label="생활 잡화 21종 목록">
+<article class="card" id="item-desk_leather_mat" data-cat="desk" data-id="desk_leather_mat" data-evidence-id="EV-CUR-01">
+  <p class="card-top"><span class="cat">데스크</span><span class="fit" aria-label="Dawnselect Fit 86점">Fit 86</span></p>
+  <h3 class="name">양면 가죽 데스크매트 (깐깐공주)</h3>
+  <p class="mats"><span>무채색</span><span>가죽</span></p>
+  <p class="reason">무채색·가죽의 절제된 물성, 책상에 딱 맞게 재단하는 실사용성.</p>
+  <p class="price"><strong>8,900원</strong><br><span class="price-meta">47% 할인 표시 · 2026-12-22 확인 · 변동 가능</span></p>
+  <p class="pop">오늘의집 데스크테리어 랭킹 1번째 · 평점 4.9 · 리뷰 1,887 (2026-12-22) · <a href="https://store.ohou.se/ranks?category_id=11010013" target="_blank" rel="noopener noreferrer" aria-label="출처: 오늘의집 데스크테리어 랭킹 (새 창)">출처 ↗</a></p>
+  <button class="cta cta-off" type="button" disabled aria-disabled="true">링크 준비 중</button>
+</article>
+<article class="card" id="item-bath_hetras_diffuser" data-cat="bath" data-id="bath_hetras_diffuser" data-evidence-id="EV-CUR-02">
+  <p class="card-top"><span class="cat">욕실·향</span><span class="fit" aria-label="Dawnselect Fit 84점">Fit 84</span></p>
+  <h3 class="name">헤트라스 프리미엄 대용량 디퓨저 510ml 2개입 기획세트</h3>
+  <p class="mats"><span>우디</span><span>무채색</span></p>
+  <p class="reason">호텔우드 등 차분한 우디 계열 포함, 510ml 2개입. 올리브영 어워즈 2026 프래그런스 부문 3번째.</p>
+  <p class="price"><strong>18,300원</strong><br><span class="price-meta">2026-12-14 확인 · 510ml 2개입 · 구성에 따라 변동 가능</span></p>
+  <p class="pop">2026 올리브영 어워즈 프래그런스 부문 3번째 · 510ml 2개입 (2026-12-14 확인) · <a href="https://www.buyfunz.com/funzwiki-hetras-premium-diffuser-oy/" target="_blank" rel="noopener noreferrer" aria-label="출처: 펀즈위키 2026 올리브영 어워즈 정리 (새 창)">출처 ↗</a></p>
+  <button class="cta cta-off" type="button" disabled aria-disabled="true">링크 준비 중</button>
+</article>
+<article class="card" id="item-kitchen_yoon_mug" data-cat="kitchen" data-id="kitchen_yoon_mug" data-evidence-id="EV-CUR-03">
+  <p class="card-top"><span class="cat">주방·카페</span><span class="fit" aria-label="Dawnselect Fit 92점">Fit 92</span></p>
+  <h3 class="name">윤도자기 차곡 국산 머그</h3>
+  <p class="mats"><span>세라믹</span><span>무채색</span></p>
+  <p class="reason">국산 도자기의 무채색 유약 결, 매일 쓰는 머그컵의 실사용성.</p>
+  <p class="price"><strong>6,600원</strong><br><span class="price-meta">45% 할인 표시 · 2026-12-22 확인 · 변동 가능</span></p>
+  <p class="pop">오늘의집 머그컵 랭킹 1번째 · 평점 4.8 · 리뷰 2,143 (2026-12-22) · <a href="https://store.ohou.se/ranks?category_id=16240001" target="_blank" rel="noopener noreferrer" aria-label="출처: 오늘의집 머그컵 랭킹 (새 창)">출처 ↗</a></p>
+  <button class="cta cta-off" type="button" disabled aria-disabled="true">링크 준비 중</button>
+</article>
+<article class="card" id="item-storage_felt_basket" data-cat="storage" data-id="storage_felt_basket" data-evidence-id="EV-CUR-04">
+  <p class="card-top"><span class="cat">수납·정리</span><span class="fit" aria-label="Dawnselect Fit 86점">Fit 86</span></p>
+  <h3 class="name">마롱즈 접이식 펠트 수납 바구니 4size</h3>
+  <p class="mats"><span>펠트</span><span>무채색</span></p>
+  <p class="reason">무채색 펠트의 부드러운 질감, 접이식 수납 바구니. 리뷰 23,239.</p>
+  <p class="price"><strong>4,000원</strong><br><span class="price-meta">16% 할인 표시 · 2026-12-22 확인 · 변동 가능</span></p>
+  <p class="pop">오늘의집 수납바스켓 구매 부문 1번째 · 평점 4.8 · 리뷰 23,239 (2026-12-22) · <a href="https://store.ohou.se/ranks?category_id=13000000" target="_blank" rel="noopener noreferrer" aria-label="출처: 오늘의집 수납·정리 랭킹 (새 창)">출처 ↗</a></p>
+  <button class="cta cta-off" type="button" disabled aria-disabled="true">링크 준비 중</button>
+</article>
+<article class="card" id="item-sleep_macks_set" data-cat="sleep" data-id="sleep_macks_set" data-evidence-id="EV-CUR-05">
+  <p class="card-top"><span class="cat">수면·휴식</span><span class="fit" aria-label="Dawnselect Fit 82점">Fit 82</span></p>
+  <h3 class="name">Macks 코없는 수면안대 + 이어플러그 1쌍 + 파우치 세트</h3>
+  <p class="mats"><span>무채색</span><span>패브릭</span></p>
+  <p class="reason">차분한 블랙 무채색, 여행·숙면에 필요한 구성이 한 세트로 갖춰진 점.</p>
+  <p class="price"><strong>13,500원</strong><br><span class="price-meta">14% 할인 표시 · 2026-12-19 확인 · 변동 가능</span></p>
+  <p class="pop">쿠팡 상품평 2,083 (2026-12-19) · <a href="https://www.coupang.com/vp/products/2998967" target="_blank" rel="noopener noreferrer" aria-label="출처: 쿠팡 상품 페이지 (새 창)">출처 ↗</a></p>
+  <button class="cta cta-off" type="button" disabled aria-disabled="true">링크 준비 중</button>
+</article>
+<article class="card" id="item-mobile_sinji_cable" data-cat="mobile" data-id="mobile_sinji_cable" data-evidence-id="EV-CUR-06">
+  <p class="card-top"><span class="cat">휴대·디지털</span><span class="fit" aria-label="Dawnselect Fit 81점">Fit 81</span></p>
+  <h3 class="name">신지모루 단선 방지 C타입-C타입 L자형 앵글 우븐 패브릭 100W PD 충전 케이블 2m</h3>
+  <p class="mats"><span>패브릭</span><span>블랙</span></p>
+  <p class="reason">우븐 패브릭·블랙의 절제된 마감, L자 앵글의 실사용성.</p>
+  <p class="price"><strong>5,330원</strong><br><span class="price-meta">2026-12-22 확인 · 변동 가능</span></p>
+  <p class="pop">쿠팡 트렌딩(가전·디지털) 노출 · 리뷰 5,829 (2026-12-22) · <a href="https://www.coupang.com/np/best100/trending/178155" target="_blank" rel="noopener noreferrer" aria-label="출처: 쿠팡 트렌딩(가전·디지털) (새 창)">출처 ↗</a></p>
+  <button class="cta cta-off" type="button" disabled aria-disabled="true">링크 준비 중</button>
+</article>
+<article class="card" id="item-light_brello_mini" data-cat="light" data-id="light_brello_mini" data-evidence-id="EV-CUR-07">
+  <p class="card-top"><span class="cat">조명·오브제</span><span class="fit" aria-label="Dawnselect Fit 89점">Fit 89</span></p>
+  <h3 class="name">홈비 브렐로 미니 무드등 LED 테이블 램프</h3>
+  <p class="mats"><span>무채색</span><span>무광</span></p>
+  <p class="reason">미니멀한 테이블 램프 실루엣, 작은 크기로 책상·침대 옆에 두기 좋음.</p>
+  <p class="price"><strong>32,900원</strong><br><span class="price-meta">26% 할인 표시 · 2026-12-22 확인 · 변동 가능</span></p>
+  <p class="pop">오늘의집 무드등·수유등 랭킹 1번째 · 평점 4.9 · 리뷰 551 (2026-12-22) · <a href="https://store.ohou.se/ranks?category_id=28090001" target="_blank" rel="noopener noreferrer" aria-label="출처: 오늘의집 무드등·수유등 랭킹 (새 창)">출처 ↗</a></p>
+  <button class="cta cta-off" type="button" disabled aria-disabled="true">링크 준비 중</button>
+</article>
+<article class="card" id="item-desk_monitor_stand" data-cat="desk" data-id="desk_monitor_stand" data-evidence-id="EV-CUR-08">
+  <p class="card-top"><span class="cat">데스크</span><span class="fit" aria-label="Dawnselect Fit 84점">Fit 84</span></p>
+  <h3 class="name">큐데스크 메탈 모니터받침대 (무광코팅, 2size)</h3>
+  <p class="mats"><span>무광 메탈</span><span>무채색</span></p>
+  <p class="reason">무광 메탈의 차분한 질감, 모니터 아래 공간을 정리하는 분명한 쓰임.</p>
+  <p class="price"><strong>21,900원</strong><br><span class="price-meta">37% 할인 표시 · 2026-12-22 확인 · 변동 가능</span></p>
+  <p class="pop">오늘의집 데스크테리어 랭킹 8번째 · 평점 4.8 · 리뷰 6,207 (2026-12-22) · <a href="https://store.ohou.se/ranks?category_id=11010013" target="_blank" rel="noopener noreferrer" aria-label="출처: 오늘의집 데스크테리어 랭킹 (새 창)">출처 ↗</a></p>
+  <button class="cta cta-off" type="button" disabled aria-disabled="true">링크 준비 중</button>
+</article>
+<article class="card" id="item-bath_plantnara_handwash" data-cat="bath" data-id="bath_plantnara_handwash" data-evidence-id="EV-CUR-09">
+  <p class="card-top"><span class="cat">욕실·향</span><span class="fit" aria-label="Dawnselect Fit 74점">Fit 74</span></p>
+  <h3 class="name">식물나라 순한 항균 버블 핸드워시 280ml (유자향/무화과향)</h3>
+  <p class="mats"><span>투명</span><span>무채색</span></p>
+  <p class="reason">깔끔한 유자·무화과 계열과 저렴한 가격의 실사용성.</p>
+  <p class="price"><strong>6,500원</strong><br><span class="price-meta">2026-12-22 20:07 KST 재확인(공식 페이지 캐시본) · 변동 가능</span></p>
+  <p class="pop">올리브영 핸드케어 주간 랭킹 10번째 — 2026.12.7~13 집계 (2026-12-22 20:06 KST 재조회) · 평점 4.8 · 리뷰 11,306 · <a href="https://beauticslab.com/marketing/weekly-rankings/2026/50/hand-care" target="_blank" rel="noopener noreferrer" aria-label="출처: 뷰틱스랩 올리브영 핸드케어 주간 랭킹 (새 창)">출처 1 ↗</a> · <a href="https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000150469" target="_blank" rel="noopener noreferrer" aria-label="출처: 올리브영 상품 페이지(가격 재확인 · 캐시본) (새 창)">출처 2 ↗</a></p>
+  <button class="cta cta-off" type="button" disabled aria-disabled="true">링크 준비 중</button>
+</article>
+<article class="card" id="item-kitchen_glass_plisse" data-cat="kitchen" data-id="kitchen_glass_plisse" data-evidence-id="EV-CUR-10">
+  <p class="card-top"><span class="cat">주방·카페</span><span class="fit" aria-label="Dawnselect Fit 88점">Fit 88</span></p>
+  <h3 class="name">달팽이리빙 1+1 메종치비네 링클 강화유리 플리츠 유리컵 390ml</h3>
+  <p class="mats"><span>유리</span><span>무채색</span></p>
+  <p class="reason">플리츠 강화유리의 담백한 빛 반사, 1+1 실사용 구성.</p>
+  <p class="price"><strong>9,900원</strong><br><span class="price-meta">58% 할인 표시 · 2026-12-22 확인 · 변동 가능</span></p>
+  <p class="pop">오늘의집 유리컵·물컵 랭킹 1번째 · 평점 4.9 · 리뷰 2,939 (2026-12-22) · <a href="https://store.ohou.se/ranks?category_id=16240002" target="_blank" rel="noopener noreferrer" aria-label="출처: 오늘의집 유리컵·물컵 랭킹 (새 창)">출처 ↗</a></p>
+  <button class="cta cta-off" type="button" disabled aria-disabled="true">링크 준비 중</button>
+</article>
+<article class="card" id="item-storage_ceramic_tray" data-cat="storage" data-id="storage_ceramic_tray" data-evidence-id="EV-CUR-11">
+  <p class="card-top"><span class="cat">수납·정리</span><span class="fit" aria-label="Dawnselect Fit 90점">Fit 90</span></p>
+  <h3 class="name">로즈소녀하우스 세라믹 악세사리 트레이</h3>
+  <p class="mats"><span>세라믹</span><span>무채색</span></p>
+  <p class="reason">세라믹의 낮은 광택과 담백한 형태.</p>
+  <p class="price"><strong>7,900원</strong><br><span class="price-meta">58% 할인 표시 · 2026-12-22 확인 · 변동 가능</span></p>
+  <p class="pop">오늘의집 트레이·보석함 랭킹 2번째 · 평점 4.9 · 리뷰 2,562 (2026-12-22) · <a href="https://store.ohou.se/ranks?category_id=11050010" target="_blank" rel="noopener noreferrer" aria-label="출처: 오늘의집 트레이·보석함 랭킹 (새 창)">출처 ↗</a></p>
+  <button class="cta cta-off" type="button" disabled aria-disabled="true">링크 준비 중</button>
+</article>
+<article class="card" id="item-sleep_kkuljam_mask" data-cat="sleep" data-id="sleep_kkuljam_mask" data-evidence-id="EV-CUR-12">
+  <p class="card-top"><span class="cat">수면·휴식</span><span class="fit" aria-label="Dawnselect Fit 76점">Fit 76</span></p>
+  <h3 class="name">꿀잠연구소 3세대 4D 딥슬립 수면안대</h3>
+  <p class="mats"><span>블랙</span><span>메모리폼</span></p>
+  <p class="reason">스포츠·기능성 패키지라 차분한 무드는 보통이지만, 입체 설계의 실사용성을 우선한 수면안대.</p>
+  <p class="price"><strong>21,800원</strong><br><span class="price-meta">2026-12-20 확인 · 할인·쿠폰에 따라 변동 가능</span></p>
+  <p class="pop">쿠팡 상품평 1,186 · 한 달간 600명 이상 구매 (2026-12-20) · <a href="https://www.coupang.com/vp/products/9565510871" target="_blank" rel="noopener noreferrer" aria-label="출처: 쿠팡 상품 페이지 (새 창)">출처 ↗</a></p>
+  <button class="cta cta-off" type="button" disabled aria-disabled="true">링크 준비 중</button>
+</article>
+<article class="card" id="item-mobile_maxsteel_charger" data-cat="mobile" data-id="mobile_maxsteel_charger" data-evidence-id="EV-CUR-13">
+  <p class="card-top"><span class="cat">휴대·디지털</span><span class="fit" aria-label="Dawnselect Fit 78점">Fit 78</span></p>
+  <h3 class="name">맥스틸 25W GaN 2포트 PD PPS 초고속 충전기 (화이트)</h3>
+  <p class="mats"><span>화이트</span><span>무광</span></p>
+  <p class="reason">화이트 무광의 심플한 2포트 GaN 충전기.</p>
+  <p class="price"><strong>4,900원</strong><br><span class="price-meta">59% 할인 표시 · 2026-12-22 확인 · 변동 가능</span></p>
+  <p class="pop">쿠팡 트렌딩(가전·디지털) 노출 · 리뷰 5,002 (2026-12-22) · <a href="https://www.coupang.com/np/best100/trending/178155" target="_blank" rel="noopener noreferrer" aria-label="출처: 쿠팡 트렌딩(가전·디지털) (새 창)">출처 ↗</a></p>
+  <button class="cta cta-off" type="button" disabled aria-disabled="true">링크 준비 중</button>
+</article>
+<article class="card" id="item-light_hanji_shubitz" data-cat="light" data-id="light_hanji_shubitz" data-evidence-id="EV-CUR-14">
+  <p class="card-top"><span class="cat">조명·오브제</span><span class="fit" aria-label="Dawnselect Fit 94점">Fit 94</span></p>
+  <h3 class="name">히트조명 슈비츠 한지 조명 단스탠드 2type</h3>
+  <p class="mats"><span>한지</span><span>우드</span><span>무채색</span></p>
+  <p class="reason">한지 스탠드의 은은한 빛과 따뜻한 무채색 — 새벽잡화점의 원점 무드에 가장 가까운 조명.</p>
+  <p class="price"><strong>31,000원</strong><br><span class="price-meta">20% 할인 표시 · 2026-12-22 확인 · 변동 가능</span></p>
+  <p class="pop">오늘의집 단스탠드 랭킹 2번째 · 평점 4.9 · 리뷰 1,060 (2026-12-22) · <a href="https://store.ohou.se/ranks?category_id=28060000" target="_blank" rel="noopener noreferrer" aria-label="출처: 오늘의집 단스탠드 랭킹 (새 창)">출처 ↗</a></p>
+  <button class="cta cta-off" type="button" disabled aria-disabled="true">링크 준비 중</button>
+</article>
+<article class="card" id="item-desk_muji_filebox" data-cat="desk" data-id="desk_muji_filebox" data-evidence-id="EV-CUR-15">
+  <p class="card-top"><span class="cat">데스크</span><span class="fit" aria-label="Dawnselect Fit 89점">Fit 89</span></p>
+  <h3 class="name">무인양품 폴리프로필렌 스탠드 파일박스 (2size/2color)</h3>
+  <p class="mats"><span>무채색</span><span>반투명</span></p>
+  <p class="reason">무인양품 특유의 무채색·반투명 PP.</p>
+  <p class="price"><strong>6,900원</strong><br><span class="price-meta">2026-12-22 확인 · 변동 가능</span></p>
+  <p class="pop">오늘의집 데스크테리어 랭킹 4번째 · 평점 4.8 · 리뷰 1,713 (2026-12-22) · <a href="https://store.ohou.se/ranks?category_id=11010013" target="_blank" rel="noopener noreferrer" aria-label="출처: 오늘의집 데스크테리어 랭킹 (새 창)">출처 ↗</a></p>
+  <button class="cta cta-off" type="button" disabled aria-disabled="true">링크 준비 중</button>
+</article>
+<article class="card" id="item-bath_cottonliving_towel" data-cat="bath" data-id="bath_cottonliving_towel" data-evidence-id="EV-CUR-16">
+  <p class="card-top"><span class="cat">욕실·향</span><span class="fit" aria-label="Dawnselect Fit 90점">Fit 90</span></p>
+  <h3 class="name">코튼리빙 40수 코마사 호텔컬렉션 수건 10장세트 (200g)</h3>
+  <p class="mats"><span>코튼</span><span>무채색</span></p>
+  <p class="reason">무채색 호텔 코튼의 절제된 물성, 리뷰 131,364의 40수 코마사 수건 10장세트.</p>
+  <p class="price"><strong>34,900원</strong><br><span class="price-meta">56% 할인 표시 · 2026-12-22 확인 · 변동 가능</span></p>
+  <p class="pop">오늘의집 세면타월 구매 부문 1번째 · 평점 4.8 · 리뷰 131,364 (2026-12-22) · <a href="https://store.ohou.se/ranks?category_id=12060002" target="_blank" rel="noopener noreferrer" aria-label="출처: 오늘의집 세면타월 랭킹 (새 창)">출처 ↗</a></p>
+  <button class="cta cta-off" type="button" disabled aria-disabled="true">링크 준비 중</button>
+</article>
+<article class="card" id="item-kitchen_ceramic_tray" data-cat="kitchen" data-id="kitchen_ceramic_tray" data-evidence-id="EV-CUR-17">
+  <p class="card-top"><span class="cat">주방·카페</span><span class="fit" aria-label="Dawnselect Fit 87점">Fit 87</span></p>
+  <h3 class="name">이이공브이샵 글로시 화이트 실버 비정형 도자기 카페트레이</h3>
+  <p class="mats"><span>세라믹</span><span>화이트</span></p>
+  <p class="reason">홈카페와 책상 위 소품의 자리를 정리하는 절제된 도자기 트레이.</p>
+  <p class="price"><strong>7,900원</strong><br><span class="price-meta">47% 할인 표시 · 2026-12-22 확인 · 변동 가능</span></p>
+  <p class="pop">오늘의집 트레이·보석함 랭킹 3번째 · 평점 4.9 · 리뷰 1,247 (2026-12-22) · <a href="https://store.ohou.se/ranks?category_id=11050010" target="_blank" rel="noopener noreferrer" aria-label="출처: 오늘의집 트레이·보석함 랭킹 (새 창)">출처 ↗</a></p>
+  <button class="cta cta-off" type="button" disabled aria-disabled="true">링크 준비 중</button>
+</article>
+<article class="card" id="item-storage_fabric_box" data-cat="storage" data-id="storage_fabric_box" data-evidence-id="EV-CUR-18">
+  <p class="card-top"><span class="cat">수납·정리</span><span class="fit" aria-label="Dawnselect Fit 83점">Fit 83</span></p>
+  <h3 class="name">더그란데 패브릭 리빙박스 수납함 (오늘의집 단독)</h3>
+  <p class="mats"><span>패브릭</span><span>무채색</span></p>
+  <p class="reason">패브릭 리빙박스의 차분한 톤, 오늘의집 단독 4,400+ 리뷰.</p>
+  <p class="price"><strong>8,900원</strong><br><span class="price-meta">18% 할인 표시 · 2026-12-22 확인 · 변동 가능</span></p>
+  <p class="pop">오늘의집 옷·이불·가방보관함 구매 부문 1번째 · 평점 4.8 · 리뷰 4,412 (2026-12-22) · <a href="https://store.ohou.se/ranks?category_id=13120002" target="_blank" rel="noopener noreferrer" aria-label="출처: 오늘의집 옷·이불·가방보관함 랭킹 (새 창)">출처 ↗</a></p>
+  <button class="cta cta-off" type="button" disabled aria-disabled="true">링크 준비 중</button>
+</article>
+<article class="card" id="item-sleep_origio_blanket" data-cat="sleep" data-id="sleep_origio_blanket" data-evidence-id="EV-CUR-19">
+  <p class="card-top"><span class="cat">수면·휴식</span><span class="fit" aria-label="Dawnselect Fit 88점">Fit 88</span></p>
+  <h3 class="name">오리고 26F/W 플리스 블랭킷 7color 3size</h3>
+  <p class="mats"><span>플리스</span><span>무채색</span></p>
+  <p class="reason">플리스 블랭킷 7컬러 — 무채색·저채도 선택 가능. 찜 24,085.</p>
+  <p class="price"><strong>19,430원</strong><br><span class="price-meta">46% 할인 표시 · 2026-12-22 확인 · 변동 가능</span></p>
+  <p class="pop">29CM 가구·인테리어 인기 목록 노출 · 찜 24,085 · 리뷰 1,368 (2026-12-22) · <a href="https://www.29cm.co.kr/store/best-items?category_large_code=291100100" target="_blank" rel="noopener noreferrer" aria-label="출처: 29CM 가구·인테리어 목록 (새 창)">출처 ↗</a></p>
+  <button class="cta cta-off" type="button" disabled aria-disabled="true">링크 준비 중</button>
+</article>
+<article class="card" id="item-mobile_baowato_powerbank" data-cat="mobile" data-id="mobile_baowato_powerbank" data-evidence-id="EV-CUR-20">
+  <p class="card-top"><span class="cat">휴대·디지털</span><span class="fit" aria-label="Dawnselect Fit 76점">Fit 76</span></p>
+  <h3 class="name">바우아토 포켓쉴 케이블 일체형 보조배터리 20000mAh PD 22.5W</h3>
+  <p class="mats"><span>멜란지</span><span>아이보리</span></p>
+  <p class="reason">케이블 일체형 20000mAh. 상품평 9,038 · 한 달간 400명 이상 구매.</p>
+  <p class="price"><strong>31,900원</strong><br><span class="price-meta">74% 할인 표시 · 2026-12-20 확인 · 색상별 가격 차이 · 변동 가능</span></p>
+  <p class="pop">쿠팡 상품평 9,038 · 한 달간 400명 이상 구매 (2026-12-20) · <a href="https://www.coupang.com/vp/products/8019765127" target="_blank" rel="noopener noreferrer" aria-label="출처: 쿠팡 상품 페이지 (새 창)">출처 ↗</a></p>
+  <button class="cta cta-off" type="button" disabled aria-disabled="true">링크 준비 중</button>
+</article>
+<article class="card" id="item-storage_magnet_board" data-cat="storage" data-id="storage_magnet_board" data-evidence-id="EV-CUR-21">
+  <p class="card-top"><span class="cat">수납·정리</span><span class="fit" aria-label="Dawnselect Fit 78점">Fit 78</span></p>
+  <h3 class="name">A의 취향 아크릴 자석 메모보드 3types (냉장고·현관문)</h3>
+  <p class="mats"><span>아크릴</span><span>투명</span></p>
+  <p class="reason">현관·냉장고 메모를 정리하는 아크릴 자석 보드.</p>
+  <p class="price"><strong>9,300원</strong><br><span class="price-meta">15% 할인 표시 · 2026-12-22 확인 · 변동 가능</span></p>
+  <p class="pop">오늘의집 데스크테리어 랭킹 2번째 · 평점 4.8 · 리뷰 2,725 (2026-12-22) · 현관 꾸미기 검색량 전년 대비 77%↑(이투데이 2026-12-19) · <a href="https://store.ohou.se/ranks?category_id=11010013" target="_blank" rel="noopener noreferrer" aria-label="출처: 오늘의집 데스크테리어 랭킹 (새 창)">출처 1 ↗</a> · <a href="https://www.etoday.co.kr/news/view/2662561" target="_blank" rel="noopener noreferrer" aria-label="출처: 이투데이 2026-12-19 (새 창)">출처 2 ↗</a></p>
+  <button class="cta cta-off" type="button" disabled aria-disabled="true">링크 준비 중</button>
+</article>
+</section>
+
+<section class="notes" aria-labelledby="why-title">
+  <h2 id="why-title">왜 이 21종인가</h2>
+  <ul class="criteria">
+<li><b>차분한 새벽 무드</b><span>밤과 해 질 무렵의 낮은 조도, 정적인 톤에 어울리는지 먼저 봤습니다.</span></li>
+<li><b>절제된 물성</b><span>무채색·우드·유리·린넨·세라믹·무광 메탈처럼 오래 질리지 않는 소재를 골랐습니다.</span></li>
+<li><b>과장·잡동사니 제외</b><span>싸구려 플라스틱, 과장된 LED, 짧게 반짝이는 유행성 소품은 낮게 평가하는 기준입니다.</span></li>
+<li><b>실사용성</b><span>매일 손이 가고 오래 쓰는 물건인지 — 실제 사용 빈도와 리뷰 규모를 함께 보는 기준입니다.</span></li>
+  </ul>
+  <p class="guard">7개 카테고리 21종을 고르게 담았습니다 — 가장 많은 카테고리가 4종(19.0%), 가장 적은 조명·오브제가 2종(9.5%)입니다.</p>
+</section>
+
+<section class="notes" aria-labelledby="price-title">
+  <h2 id="price-title">가격과 링크 안내</h2>
+  <p>가격과 인기 근거는 카드에 적힌 확인일(조회일)에 표기된 출처에서 조회한 값이고, 주간 랭킹처럼 기간 단위로 집계되는 지표는 뒤에 적은 집계 기간의 값입니다. 가격·구성·재고·판매 여부는 판매처 사정에 따라 수시로 변동될 수 있으며, 쿠팡에서 구매하는 경우 결제 시점에 쿠팡에서 보이는 실제 가격과 판매 상태가 우선합니다. 재고·품절 여부는 이 페이지에서 확인하지 않습니다.</p>
+  <p>카드에 적은 '할인 표시'는 조회 당시 판매처가 표시한 할인율입니다. 상품 링크는 확인을 마친 쿠팡 파트너스 단축 링크만 연결하고, 링크가 준비되지 않은 상품은 '링크 준비 중'으로 표시합니다.</p>
+</section>
+</main>
+
+<footer>
+  <p class="biz">새벽잡화점 · 사업자등록번호 683-47-01401 · 대표 이광연 · 청주 서원구 사운로 93 두산위브더제니스 B타워 1306호</p>
+  <p>© 2026 새벽잡화점 · dawnselect.com</p>
+  <p>개인정보 안내: 이 페이지에는 회원가입·입력 폼과 방문자 추적 스크립트가 없습니다. 카테고리 선택값만 이용 중인 브라우저(localStorage)에 저장되며, 브라우저가 저장을 허용하지 않으면 다음 방문에 선택이 유지되지 않습니다. 페이지 접속 시 호스팅 제공자(GitHub Pages)의 접속 로그가 남을 수 있습니다. 쿠팡에서 구매·문의하는 경우 쿠팡의 약관과 개인정보처리방침이 적용됩니다.</p>
+</footer>
+</div>
+<script>
+(function(){
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  chips.forEach(function(c){ c.disabled = false; });
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var countEl = document.getElementById('count');
+  var labels = {all:'전체'};
+  chips.forEach(function(c){ labels[c.getAttribute('data-filter')] = c.getAttribute('data-label'); });
+  function validKey(k){ return k === 'all' || (typeof k === 'string' && Object.prototype.hasOwnProperty.call(labels, k)); }
+  function readHash(){
+    var h = location.hash;
+    if (!h) return null;
+    if (h === '#all') return 'all';
+    var m = /^#cat=([a-z]+)$/.exec(h);
+    if (m && validKey(m[1])) return m[1];
+    return 'all';
+  }
+  function noteStorage(){ var n = document.getElementById('storage-note'); if (n) { n.textContent = '이 브라우저에서는 선택 저장이 제한되어 현재 화면에만 적용됩니다.'; n.removeAttribute('hidden'); } }
+  function store(k){ try { localStorage.setItem('dawnselect_cat_v1', k); } catch(e){ noteStorage(); } }
+  function load(){ try { return localStorage.getItem('dawnselect_cat_v1'); } catch(e){ noteStorage(); return null; } }
+  function apply(key, opts){
+    if (!validKey(key)) key = 'all';
+    var shown = 0;
+    cards.forEach(function(card){
+      var ok = (key === 'all') || (card.getAttribute('data-cat') === key);
+      if (ok) { card.removeAttribute('hidden'); shown++; } else { card.setAttribute('hidden', ''); }
+    });
+    chips.forEach(function(ch){
+      var on = ch.getAttribute('data-filter') === key;
+      ch.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    if (countEl) countEl.textContent = (key === 'all' ? '전체' : labels[key]) + ' ' + shown + '종';
+    if (opts && opts.hash && window.history && history.replaceState) {
+      history.replaceState(null, '', key === 'all' ? '#all' : ('#cat=' + key));
+    }
+    store(key);
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click', function(){ apply(ch.getAttribute('data-filter'), {hash:true}); });
+  });
+  window.addEventListener('hashchange', function(){
+    var k = readHash();
+    apply(k || 'all', {hash:false});
+  });
+  var initial = readHash();
+  if (!initial) { var saved = load(); initial = validKey(saved) ? saved : 'all'; }
+  apply(initial, {hash:false});
+})();
+</script>
 </body>
 </html>
